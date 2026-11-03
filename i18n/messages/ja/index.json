@@ -621,7 +621,8 @@
     "copyright": "© {year} CyqleLabs. 無断転載を禁じます。",
     "privacyPolicy": "プライバシーポリシー",
     "termsOfService": "利用規約",
-    "cookies": "Cookieポリシー"
+    "cookies": "Cookieポリシー",
+    "cookieSettings": "Cookie設定"
   },
   "aboutPage": {
     "metaTitle": "Cyqleについて：デスクトップを大勢のために作り直した理由",
@@ -750,7 +751,7 @@
   "privacyPolicy": {
     "title": "プライバシーポリシー",
     "lastUpdated": "最終更新日",
-    "effectiveDate": "2026年1月14日",
+    "effectiveDate": "2026年11月3日",
     "introduction": "Cyqleは、お客様のプライバシーの保護に努めるとともに、データの収集、利用、保護の方法について透明性のある情報を提供いたします。本プライバシーポリシーは、GDPR、CCPA、EU AI法を含む2026年のプライバシー規制に準拠しています。",
     "privacy3Banner": "Privacy 3.0準拠 — 完全な透明性とユーザーコントロール",
     "quickOverview": {
@@ -956,14 +957,14 @@
       "cookies": {
         "title": "8. Cookieおよびトラッキング技術",
         "badge": "トラッキングの開示",
-        "intro": "Cyqleは、最小限のCookieおよびトラッキング技術のみを使用します。サードパーティの広告トラッカーは使用せず、お客様のデータをデータブローカーに販売することもありません。",
+        "intro": "Cyqleは、サービスの運営に必須のCookieに加え、訪問数と新規登録につながった広告を測定するために、Google Analytics、Google Ads、X（Twitter）のタグを使用しています。EU、EEA、英国、スイスでは、お客様が許可するまで、これらのタグはCookieを設定せず、識別子も送信しません。これらのタグをリマーケティングに使用することは一切なく、お客様のデータを販売することもありません。",
         "essential": {
           "title": "必須Cookie（必要）",
           "description": "セッション認証トークン（httpOnly、secure、sameSite=strict）— 30日後またはログアウト時に失効"
         },
         "analytics": {
-          "title": "分析Cookie（任意）",
-          "description": "個々のユーザーを追跡せず、Cookieも使用しないプライバシー重視の分析（Plausible Analytics）を使用しています。ブラウザのDo Not Track（DNT）ヘッダーによりオプトアウトできます。"
+          "title": "分析と広告効果測定（任意）",
+          "description": "Google Analytics、およびGoogle AdsとXのタグは、訪問数と、新規登録などのコンバージョンを計測します。これらはCookieバーまたはフッターの「Cookie設定」から拒否でき、Global Privacy Controlのシグナルによって無効になります。当社はお客様の選択をCookieに保存し、ログインしている場合はお客様のアカウントにも保存します。"
         }
       },
       "changes": {
@@ -980,14 +981,14 @@
   "cookiesPolicy": {
     "title": "Cookieポリシー",
     "lastUpdated": "最終更新日",
-    "effectiveDate": "2026年1月14日",
+    "effectiveDate": "2026年11月3日",
     "introduction": "本Cookieポリシーは、CyqleがCookieおよび類似のトラッキング技術をどのように使用するかを説明するものです。当社は、透明性を確保し、お客様にプライバシー設定の完全なコントロールを提供することに努めています。",
     "complianceBanner": "2026年基準準拠 — GPCシグナル対応と対等な選択肢の設計",
     "quickOverview": {
       "title": "Cookieの概要",
       "minimal": {
         "title": "最小限のトラッキング",
-        "description": "必須Cookieとプライバシー重視の分析のみを使用します"
+        "description": "必須Cookieに加え、EU、EEA、英国、スイスでは事前に許可を求める分析・広告効果測定タグ"
       },
       "gpc": {
         "title": "GPCシグナル対応",
@@ -1012,7 +1013,7 @@
       "cookiesWeUse": {
         "title": "2. 当社が使用するCookie",
         "badge": "完全なリスト",
-        "intro": "Cyqleは、最小限のCookieのみを使用します。本マーケティングサイト（cyqle.in）では、必須Cookieと任意の分析を使用しています。プラットフォームアプリケーション内では、必須のセッションCookieのみを使用します。広告Cookieは使用せず、お客様のデータを第三者に販売することもありません。",
+        "intro": "Cyqleは、本Webサイト（cyqle.in）およびプラットフォームアプリケーション（app.cyqle.in）で必須Cookieを使用し、さらに両方で分析・広告効果測定タグを使用しています。リマーケティングCookieは使用せず、お客様のデータを第三者に販売することもありません。",
         "duration": "有効期間",
         "type": "種類",
         "essential": {
@@ -1027,20 +1028,20 @@
           "note": "法的根拠：これらのCookieは、サービス提供に厳密に必要であるため、ePrivacy指令に基づく同意要件の適用対象外です。"
         },
         "analytics": {
-          "title": "分析Cookie（任意 — マーケティングサイトのみ）",
-          "intro": "お客様の同意のもと、本マーケティングサイトでは、訪問者の行動を理解しコンテンツを改善するため、プライバシー重視の分析を使用しています。分析はCyqleプラットフォームアプリケーション内では使用されません：",
-          "plausible": {
-            "name": "Plausible Analytics（cyqle.inのみ）",
-            "purpose": "個々のユーザーを特定することなく、マーケティングサイトの集計利用統計を追跡します。Cookieを使用せず、サイトをまたいだ追跡も行いません。プラットフォームアプリケーションでは使用されません。",
-            "duration": "Cookieの保存なし（24時間で失効するローカルストレージを使用）",
-            "type": "ファーストパーティ、プライバシー重視"
-          },
-          "note": "重要：分析はcyqle.in（本マーケティングサイト）でのみ有効です。Cyqleプラットフォームアプリケーションの使用中は、分析Cookieやトラッキングは一切使用されません。マーケティングサイトの分析は、いつでもオプトアウトできます。"
+          "title": "分析と広告効果測定（任意）",
+          "intro": "これらのタグにより、ユーザーがどのようにCyqleを見つけ、どの広告が新規登録につながったかを把握します。EU、EEA、英国、スイスでは、お客様が許可するまで、Cookieを設定せず、識別子も送信しません：",
+          "note": "重要：これらのタグは、Cookieバーまたはフッターの「Cookie設定」から拒否できます。Global Privacy Controlのシグナルを受信すると、自動的に無効になります。",
+          "tags": {
+            "name": "Google Analytics、Google Ads、X（Twitter）のタグ（cyqle.inおよびapp.cyqle.in）",
+            "purpose": "訪問数と、新規登録や初回の作業セッションなどのコンバージョンを計測し、訪問者を呼び込んだ広告と関連付けます。リマーケティングや広告オーディエンスの作成に使用されることは一切ありません。",
+            "duration": "最長2年",
+            "type": "サードパーティ、分析・広告効果測定"
+          }
         },
         "noTracking": {
           "title": "当社が使用しないもの",
-          "item1": "サードパーティの広告Cookie（Google Ads、Facebook Pixelなど）は使用しません",
-          "item2": "クロスサイトトラッキングやリターゲティングCookieは使用しません",
+          "item1": "リマーケティングやリターゲティングは行いません：広告タグはコンバージョンの計測にのみ使用します",
+          "item2": "EU、EEA、英国、スイスでは、同意前に広告Cookieを使用しません",
           "item3": "ユーザーを識別するフィンガープリンティング技術は使用しません",
           "item4": "データブローカーへのデータの販売・共有は行いません"
         }
@@ -1070,22 +1071,22 @@
       "cookieBanner": {
         "title": "4. Cookieバナーのデザイン（選択の対称性）",
         "badge": "同等の扱い",
-        "intro": "2026年の規制により、Cookie同意バナーは、Cookieの許可と拒否の両方に同等の視覚的な扱いを与える必要があります。当社のバナーは、これらの要件に準拠しています。",
+        "intro": "法律で事前の同意が義務付けられている地域（EU、EEA、英国、スイス）では、小さなCookieバーを表示します。許可と拒否は同じ手軽さで選べます。",
         "symmetry": {
           "title": "選択の対称性の要件",
-          "description": "「すべて許可」と「すべて拒否」のボタンを、同等の視覚的な扱い（同じサイズ、色の強さ、配置）で提供します。いずれの選択肢も事前に選択されておらず、お客様の選択を誘導するようなデザインもありません。",
+          "description": "「許可」と「拒否」のボタンを、同等の視覚的な扱い（同じサイズ、色の強さ、配置）で提供します。いずれの選択肢も事前に選択されておらず、お客様が選択するまで任意のCookieは設定されません。",
           "exampleTitle": "Cookieバナーの例：",
-          "exampleText": "当社は、体験向上のためにCookieを使用しています。任意のCookieについて、許可または拒否を選択できます。",
-          "acceptButton": "✓ すべて許可",
-          "rejectButton": "✗ すべて拒否",
-          "customizeButton": "設定をカスタマイズ"
+          "exampleText": "どの広告がCyqleへの訪問につながったかを測定するため、Cookieを使用しています。",
+          "acceptButton": "許可",
+          "rejectButton": "拒否",
+          "customizeButton": "Cookieポリシー"
         },
         "requirements": {
           "title": "満たしているデザイン要件",
           "item1": "許可と拒否の選択肢に、同等のボタンサイズと視覚的な重み付け",
           "item2": "ダークパターンの排除（例：拒否ボタンの隠蔽、罪悪感を誘う文言の使用）",
           "item3": "各選択肢の意味の明確な説明",
-          "item4": "詳細な設定のカスタマイズへの容易なアクセス"
+          "item4": "Webサイトのフッターに、いつでも選択を変更できる「Cookie設定」リンクを設置"
         }
       },
       "managing": {
@@ -1094,7 +1095,7 @@
         "intro": "お客様は、Cookie設定を完全にコントロールでき、いつでも変更できます。",
         "changeMind": {
           "title": "いつでも変更可能",
-          "description": "当社Webサイトのフッターにある「Cookie設定」リンクをクリックすることで、いつでもCookie設定を更新できます。新しい設定は直ちに有効になります。"
+          "description": "当社Webサイトのフッターにある「Cookie設定」リンクから、いつでも選択を変更できます。新しい選択は、本Webサイトでは直ちに、プラットフォームアプリケーションでは次回開いたときに適用されます。"
         },
         "browserSettings": {
           "title": "ブラウザレベルのCookie管理",
@@ -1113,11 +1114,16 @@
       "thirdParty": {
         "title": "6. サードパーティサービス",
         "badge": "透明性",
-        "intro": "当社は、マーケティングサイトにおいて、信頼できる最小限のサードパーティサービスを使用しています。プラットフォームアプリケーション自体では、サードパーティの分析やトラッキングサービスは一切使用していません。",
-        "plausible": {
-          "title": "Plausible Analytics（マーケティングサイトのみ）",
-          "description": "プライバシー重視の分析のため、cyqle.in（本マーケティングサイト）に限りPlausible Analyticsを使用しています。PlausibleはCookieを使用せず、サイトをまたいでユーザーを追跡せず、GDPRに完全準拠しています。このサービスは、プラットフォームアプリケーション内では使用されません。",
-          "link": "Plausibleのプライバシーポリシーを見る →"
+        "intro": "当社は、本Webサイトおよびプラットフォームアプリケーションで、以下のサードパーティサービスを使用しています：",
+        "google": {
+          "title": "Google AnalyticsとGoogle Ads",
+          "description": "訪問数と、どのGoogle広告が新規登録につながったかを測定します。EU、EEA、英国、スイスでは、Googleの同意モードにより、お客様が許可するまでCookieの設定や識別子の送信は行われません。広告のパーソナライズは常に無効です。",
+          "link": "Googleのプライバシーポリシーを見る →"
+        },
+        "x": {
+          "title": "X（Twitter）コンバージョンタグ",
+          "description": "どのX広告が新規登録につながったかを測定します。EU、EEA、英国、スイスでは、お客様が許可した後にのみ読み込まれます。",
+          "link": "Xのプライバシーポリシーを見る →"
         }
       },
       "changes": {
@@ -1298,5 +1304,12 @@
       "description": "本利用規約についてご質問がある場合は、下記までご連絡ください：",
       "email": "legal@cyqle.in"
     }
+  },
+  "consent": {
+    "label": "Cookieの選択",
+    "text": "どの広告がCyqleへの訪問につながったかを測定するため、Cookieを使用しています。",
+    "accept": "許可",
+    "decline": "拒否",
+    "policy": "Cookieポリシー"
   }
 }

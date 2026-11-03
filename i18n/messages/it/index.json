@@ -621,7 +621,8 @@
     "copyright": "© {year} CyqleLabs. Tutti i diritti riservati.",
     "privacyPolicy": "Informativa sulla privacy",
     "termsOfService": "Termini di servizio",
-    "cookies": "Cookie"
+    "cookies": "Cookie",
+    "cookieSettings": "Impostazioni Cookie"
   },
   "aboutPage": {
     "metaTitle": "Chi siamo: perché abbiamo ricostruito il desktop per molti utenti",
@@ -750,7 +751,7 @@
   "privacyPolicy": {
     "title": "Informativa sulla privacy",
     "lastUpdated": "Ultimo aggiornamento",
-    "effectiveDate": "14 gennaio 2026",
+    "effectiveDate": "3 novembre 2026",
     "introduction": "In Cyqle ci impegniamo a proteggere la privacy degli utenti e a fornire informazioni trasparenti su come raccogliamo, utilizziamo e proteggiamo i dati. La presente Informativa sulla Privacy è conforme alle normative sulla privacy del 2026, tra cui GDPR, CCPA e l'EU AI Act.",
     "privacy3Banner": "Conforme a Privacy 3.0 - trasparenza totale e controllo dell'utente",
     "quickOverview": {
@@ -956,14 +957,14 @@
       "cookies": {
         "title": "8. Cookie e tecnologie di tracciamento",
         "badge": "Informativa sul tracciamento",
-        "intro": "Cyqle utilizza un numero minimo di cookie e tecnologie di tracciamento. Non utilizziamo tracker pubblicitari di terze parti né vendiamo i dati a data broker.",
+        "intro": "Cyqle utilizza cookie essenziali per il funzionamento del servizio e tag di Google Analytics, Google Ads e X (Twitter) per misurare le visite e quali annunci portano a registrazioni. Nell'UE, nel SEE, nel Regno Unito e in Svizzera questi tag non installano cookie né inviano identificatori finché l'utente non li accetta. Non li utilizziamo mai per il remarketing e non vendiamo i dati degli utenti.",
         "essential": {
           "title": "Cookie essenziali (obbligatori)",
           "description": "Token di autenticazione della sessione (httpOnly, secure, sameSite=strict) - scade dopo 30 giorni o al logout"
         },
         "analytics": {
-          "title": "Cookie analitici (opzionali)",
-          "description": "Utilizziamo un sistema di analisi rispettoso della privacy (Plausible Analytics) che non traccia i singoli utenti né utilizza cookie. È possibile disattivarlo tramite l'intestazione Do Not Track (DNT) del browser."
+          "title": "Analisi e misurazione degli annunci (opzionali)",
+          "description": "Google Analytics e i tag di Google Ads e X contano le visite e le conversioni, come le registrazioni. È possibile rifiutarli nella barra dei cookie o tramite \"Impostazioni Cookie\" nel footer, e un segnale Global Privacy Control li disattiva. Salviamo la scelta dell'utente in un cookie e, se l'utente ha effettuato l'accesso, nel suo account."
         }
       },
       "changes": {
@@ -980,14 +981,14 @@
   "cookiesPolicy": {
     "title": "Informativa sui cookie",
     "lastUpdated": "Ultimo aggiornamento",
-    "effectiveDate": "14 gennaio 2026",
+    "effectiveDate": "3 novembre 2026",
     "introduction": "La presente Informativa sui Cookie spiega come Cyqle utilizza i cookie e tecnologie di tracciamento simili. Ci impegniamo alla trasparenza e a garantire all'utente il pieno controllo sulle proprie preferenze in materia di privacy.",
     "complianceBanner": "Conforme alle norme 2026 - supporto al segnale GPC e scelta paritaria",
     "quickOverview": {
       "title": "I cookie in sintesi",
       "minimal": {
         "title": "Tracciamento minimo",
-        "description": "Utilizziamo solo cookie essenziali e sistemi di analisi rispettosi della privacy"
+        "description": "Cookie essenziali, più tag di analisi e misurazione degli annunci che nell'UE, nel SEE, nel Regno Unito e in Svizzera chiedono prima il consenso"
       },
       "gpc": {
         "title": "Supporto al segnale GPC",
@@ -1012,7 +1013,7 @@
       "cookiesWeUse": {
         "title": "2. I cookie che utilizziamo",
         "badge": "Elenco completo",
-        "intro": "Cyqle utilizza un insieme minimo di cookie. Su questo sito di marketing (cyqle.in) utilizziamo cookie essenziali e strumenti di analisi opzionali. All'interno dell'applicazione della piattaforma utilizziamo ESCLUSIVAMENTE cookie di sessione essenziali. NON utilizziamo cookie pubblicitari né vendiamo i dati a terzi.",
+        "intro": "Cyqle utilizza cookie essenziali su questo sito web (cyqle.in) e nell'applicazione della piattaforma (app.cyqle.in), oltre a tag di analisi e misurazione degli annunci su entrambi. NON utilizziamo cookie di remarketing né vendiamo i dati a terzi.",
         "duration": "Durata",
         "type": "Tipo",
         "essential": {
@@ -1027,20 +1028,20 @@
           "note": "Base Giuridica: questi cookie sono esenti dai requisiti di consenso ai sensi della Direttiva ePrivacy in quanto strettamente necessari alla fornitura del servizio."
         },
         "analytics": {
-          "title": "Cookie analitici (opzionali - solo sito di marketing)",
-          "intro": "Con il consenso dell'utente, su questo sito di marketing utilizziamo strumenti di analisi rispettosi della privacy per comprendere il comportamento dei visitatori e migliorare i contenuti. Le analisi NON vengono utilizzate all'interno dell'applicazione della piattaforma Cyqle:",
-          "plausible": {
-            "name": "Plausible Analytics (solo cyqle.in)",
-            "purpose": "Rileva statistiche di utilizzo aggregate sul nostro sito di marketing senza identificare i singoli utenti. Non utilizza cookie né effettua tracciamenti tra siti diversi. NON viene utilizzato nell'applicazione della piattaforma.",
-            "duration": "Nessun cookie memorizzato (utilizza il local storage con scadenza di 24 ore)",
-            "type": "Di prima parte, orientato alla privacy"
-          },
-          "note": "Importante: le analisi sono attive solo su cyqle.in (questo sito di marketing). Quando si utilizza l'applicazione della piattaforma Cyqle, NON vengono utilizzati cookie analitici né tracciamenti. È possibile disattivare le analisi del sito di marketing in qualsiasi momento."
+          "title": "Analisi e misurazione degli annunci (opzionali)",
+          "intro": "Questi tag ci indicano come le persone scoprono Cyqle e quali annunci portano a registrazioni. Nell'UE, nel SEE, nel Regno Unito e in Svizzera non installano cookie né inviano identificatori finché l'utente non li accetta:",
+          "note": "Importante: è possibile rifiutare questi tag nella barra dei cookie o tramite \"Impostazioni Cookie\" nel footer. Un segnale Global Privacy Control li disattiva automaticamente.",
+          "tags": {
+            "name": "Tag di Google Analytics, Google Ads e X (Twitter) (cyqle.in e app.cyqle.in)",
+            "purpose": "Contano le visite e le conversioni, come le registrazioni e una prima sessione di lavoro, e le collegano all'annuncio che ha portato il visitatore. Mai utilizzati per il remarketing o per creare segmenti di pubblico pubblicitari.",
+            "duration": "Fino a 2 anni",
+            "type": "Di terze parti, analisi e misurazione degli annunci"
+          }
         },
         "noTracking": {
           "title": "Cosa NON utilizziamo",
-          "item1": "Nessun cookie pubblicitario di terze parti (Google Ads, Facebook Pixel, ecc.)",
-          "item2": "Nessun cookie di tracciamento tra siti o di retargeting",
+          "item1": "Nessun remarketing né retargeting: i tag pubblicitari misurano solo le conversioni",
+          "item2": "Nessun cookie pubblicitario prima del consenso nell'UE, nel SEE, nel Regno Unito e in Svizzera",
           "item3": "Nessuna tecnica di fingerprinting per identificare gli utenti",
           "item4": "Nessuna vendita o condivisione di dati con data broker"
         }
@@ -1070,22 +1071,22 @@
       "cookieBanner": {
         "title": "4. Design del banner dei cookie (simmetria di scelta)",
         "badge": "Pari rilevanza",
-        "intro": "Ai sensi delle normative del 2026, i banner di consenso ai cookie devono dare pari rilevanza sia all'accettazione sia al rifiuto dei cookie. Il nostro banner è conforme a questi requisiti.",
+        "intro": "Dove la legge richiede il consenso preventivo (UE, SEE, Regno Unito e Svizzera), mostriamo una piccola barra dei cookie. Accettare e rifiutare è ugualmente semplice.",
         "symmetry": {
           "title": "Requisito di simmetria di scelta",
-          "description": "Forniamo pulsanti \"Accetta tutto\" e \"Rifiuta tutto\" con pari rilevanza visiva (stessa dimensione, intensità di colore e posizionamento). Nessuna opzione è preselezionata o progettata per condizionare la scelta dell'utente.",
+          "description": "Forniamo i pulsanti \"Accetta\" e \"Rifiuta\" con pari rilevanza visiva (stessa dimensione, intensità di colore e posizionamento). Nessuna opzione è preselezionata e, finché l'utente non sceglie, non viene installato alcun cookie opzionale.",
           "exampleTitle": "Esempio di banner dei cookie:",
-          "exampleText": "Utilizziamo i cookie per migliorare l'esperienza di navigazione. È possibile scegliere se accettare o rifiutare i cookie opzionali.",
-          "acceptButton": "✓ Accetta tutto",
-          "rejectButton": "✗ Rifiuta tutto",
-          "customizeButton": "Personalizza preferenze"
+          "exampleText": "Utilizziamo i cookie per misurare quali annunci portano le persone su Cyqle.",
+          "acceptButton": "Accetta",
+          "rejectButton": "Rifiuta",
+          "customizeButton": "Informativa sui cookie"
         },
         "requirements": {
           "title": "Requisiti di design soddisfatti",
           "item1": "Pulsanti di pari dimensione e peso visivo per le opzioni Accetta e Rifiuta",
           "item2": "Nessun dark pattern (ad es. nascondere il pulsante di rifiuto o usare un linguaggio colpevolizzante)",
           "item3": "Spiegazione chiara del significato di ciascuna opzione",
-          "item4": "Accesso facilitato alla personalizzazione granulare delle preferenze"
+          "item4": "Un link \"Impostazioni Cookie\" nel footer del sito web per modificare la propria scelta in qualsiasi momento"
         }
       },
       "managing": {
@@ -1094,7 +1095,7 @@
         "intro": "L'utente ha il pieno controllo sulle proprie preferenze sui cookie e può modificarle in qualsiasi momento.",
         "changeMind": {
           "title": "Cambiare idea in qualsiasi momento",
-          "description": "È possibile aggiornare le preferenze sui cookie in qualsiasi momento cliccando sul link \"Impostazioni Cookie\" nel footer del nostro sito. Le nuove preferenze avranno effetto immediato."
+          "description": "È possibile modificare la propria scelta in qualsiasi momento tramite il link \"Impostazioni Cookie\" nel footer del nostro sito web. La nuova scelta si applica immediatamente su questo sito e alla successiva apertura dell'applicazione della piattaforma."
         },
         "browserSettings": {
           "title": "Controlli dei cookie a livello di browser",
@@ -1113,11 +1114,16 @@
       "thirdParty": {
         "title": "6. Servizi di terze parti",
         "badge": "Trasparenza",
-        "intro": "Sul nostro sito di marketing utilizziamo un numero minimo di servizi di terze parti affidabili. L'applicazione della piattaforma non utilizza alcun servizio di analisi o tracciamento di terze parti.",
-        "plausible": {
-          "title": "Plausible Analytics (solo sito di marketing)",
-          "description": "Utilizziamo Plausible Analytics esclusivamente su cyqle.in (questo sito di marketing) per analisi rispettose della privacy. Plausible non utilizza cookie, non traccia gli utenti tra siti diversi ed è pienamente conforme al GDPR. Questo servizio NON viene utilizzato all'interno dell'applicazione della piattaforma.",
-          "link": "Consulta l'informativa sulla privacy di Plausible →"
+        "intro": "Utilizziamo questi servizi di terze parti su questo sito web e nell'applicazione della piattaforma:",
+        "google": {
+          "title": "Google Analytics e Google Ads",
+          "description": "Misurano le visite e quali annunci Google portano a registrazioni. Nell'UE, nel SEE, nel Regno Unito e in Svizzera la modalità di consenso di Google impedisce loro di installare cookie o inviare identificatori finché l'utente non accetta. La personalizzazione degli annunci è sempre disattivata.",
+          "link": "Consulta l'informativa sulla privacy di Google →"
+        },
+        "x": {
+          "title": "Tag di conversione di X (Twitter)",
+          "description": "Misura quali annunci X portano a registrazioni. Nell'UE, nel SEE, nel Regno Unito e in Svizzera viene caricato solo dopo che l'utente lo ha accettato.",
+          "link": "Consulta l'informativa sulla privacy di X →"
         }
       },
       "changes": {
@@ -1298,5 +1304,12 @@
       "description": "Per qualsiasi domanda sui presenti Termini di Servizio, contattare:",
       "email": "legal@cyqle.in"
     }
+  },
+  "consent": {
+    "label": "Scelta dei cookie",
+    "text": "Utilizziamo i cookie per misurare quali annunci portano le persone su Cyqle.",
+    "accept": "Accetta",
+    "decline": "Rifiuta",
+    "policy": "Informativa sui cookie"
   }
 }

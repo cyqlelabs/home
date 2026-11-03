@@ -193,19 +193,19 @@ export default async function CookiesPage({ params: { locale } }: Props) {
                   <div className="space-y-3">
                     <div className="bg-black/40 p-4 rounded border border-gray-600">
                       <p className="font-medium text-white text-sm mb-1">
-                        {t('sections.cookiesWeUse.analytics.plausible.name')}
+                        {t('sections.cookiesWeUse.analytics.tags.name')}
                       </p>
                       <p className="text-xs mb-2">
-                        {t('sections.cookiesWeUse.analytics.plausible.purpose')}
+                        {t('sections.cookiesWeUse.analytics.tags.purpose')}
                       </p>
                       <div className="flex gap-4 text-xs">
                         <span>
                           <strong>{t('sections.cookiesWeUse.duration')}:</strong>{' '}
-                          {t('sections.cookiesWeUse.analytics.plausible.duration')}
+                          {t('sections.cookiesWeUse.analytics.tags.duration')}
                         </span>
                         <span>
                           <strong>{t('sections.cookiesWeUse.type')}:</strong>{' '}
-                          {t('sections.cookiesWeUse.analytics.plausible.type')}
+                          {t('sections.cookiesWeUse.analytics.tags.type')}
                         </span>
                       </div>
                     </div>
@@ -446,20 +446,29 @@ export default async function CookiesPage({ params: { locale } }: Props) {
               <div className="space-y-4 text-gray-300">
                 <p>{t('sections.thirdParty.intro')}</p>
 
-                <div className="bg-black/40 p-6 rounded-lg border border-gray-700">
-                  <h3 className="font-semibold text-white mb-3">
-                    {t('sections.thirdParty.plausible.title')}
-                  </h3>
-                  <p className="text-sm mb-2">{t('sections.thirdParty.plausible.description')}</p>
-                  <a
-                    href="https://plausible.io/privacy"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#FF7600] hover:text-[#FF8C33] text-sm underline"
-                  >
-                    {t('sections.thirdParty.plausible.link')}
-                  </a>
-                </div>
+                {(
+                  [
+                    ['google', 'https://policies.google.com/privacy'],
+                    ['x', 'https://x.com/privacy'],
+                  ] as const
+                ).map(([service, privacyUrl]) => (
+                  <div key={service} className="bg-black/40 p-6 rounded-lg border border-gray-700">
+                    <h3 className="font-semibold text-white mb-3">
+                      {t(`sections.thirdParty.${service}.title`)}
+                    </h3>
+                    <p className="text-sm mb-2">
+                      {t(`sections.thirdParty.${service}.description`)}
+                    </p>
+                    <a
+                      href={privacyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#FF7600] hover:text-[#FF8C33] text-sm underline"
+                    >
+                      {t(`sections.thirdParty.${service}.link`)}
+                    </a>
+                  </div>
+                ))}
               </div>
             </div>
 

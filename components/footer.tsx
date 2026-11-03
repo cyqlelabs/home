@@ -4,6 +4,7 @@ import { useTranslations } from '@/components/language-provider';
 import { useParams } from 'next/navigation';
 import Link from 'next/link';
 import TrackedLink from '@/components/tracked-link';
+import { OPEN_CONSENT_EVENT } from '@/components/consent-banner';
 
 export default function Footer() {
   const t = useTranslations();
@@ -71,6 +72,15 @@ export default function Footer() {
                 >
                   {t('footer.cookies')}
                 </TrackedLink>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {t('footer.cookieSettings')}
+                </button>
               </li>
             </ul>
           </div>

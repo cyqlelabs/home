@@ -621,7 +621,8 @@
     "copyright": "© {year} CyqleLabs. 保留所有权利。",
     "privacyPolicy": "隐私政策",
     "termsOfService": "服务条款",
-    "cookies": "Cookie"
+    "cookies": "Cookie",
+    "cookieSettings": "Cookie 设置"
   },
   "aboutPage": {
     "metaTitle": "关于 Cyqle：我们为什么为多人重建了桌面",
@@ -750,7 +751,7 @@
   "privacyPolicy": {
     "title": "隐私政策",
     "lastUpdated": "最后更新",
-    "effectiveDate": "2026年1月14日",
+    "effectiveDate": "2026年11月3日",
     "introduction": "在 Cyqle，我们致力于保护您的隐私，并就我们如何收集、使用和保护您的数据提供透明的信息。本隐私政策符合 2026 年各项隐私法规，包括 GDPR、CCPA 以及欧盟《人工智能法案》。",
     "privacy3Banner": "符合 Privacy 3.0 标准——完全透明与用户自主控制",
     "quickOverview": {
@@ -956,14 +957,14 @@
       "cookies": {
         "title": "8. Cookie 与追踪技术",
         "badge": "追踪信息披露",
-        "intro": "Cyqle 仅使用极少量的 Cookie 和追踪技术。我们不使用第三方广告追踪器，也不会将您的数据出售给数据经纪商。",
+        "intro": "Cyqle 使用必要 Cookie 来运行服务，并使用 Google Analytics、Google Ads 和 X（Twitter）的代码来衡量访问量以及哪些广告带来了注册。在欧盟、欧洲经济区、英国和瑞士，在您接受之前，这些代码不会设置 Cookie，也不会发送任何标识符。我们绝不会将其用于再营销，也不会出售您的数据。",
         "essential": {
           "title": "必要 Cookie（必需）",
           "description": "会话身份验证令牌（httpOnly、secure、sameSite=strict）——30 天后或退出登录时失效"
         },
         "analytics": {
-          "title": "分析 Cookie（可选）",
-          "description": "我们使用尊重隐私的分析工具（Plausible Analytics），它不追踪个人用户，也不使用 Cookie。您可以通过浏览器的 Do Not Track（DNT）标头选择退出。"
+          "title": "分析与广告效果衡量（可选）",
+          "description": "Google Analytics 以及 Google Ads 和 X 的代码会统计访问量和转化（例如注册）。您可以在 Cookie 栏中或通过页脚的“Cookie 设置”拒绝它们，Global Privacy Control 信号也会将其关闭。我们会将您的选择保存在 Cookie 中；如果您已登录，还会将其保存在您的账户中。"
         }
       },
       "changes": {
@@ -980,14 +981,14 @@
   "cookiesPolicy": {
     "title": "Cookie 政策",
     "lastUpdated": "最后更新",
-    "effectiveDate": "2026年1月14日",
+    "effectiveDate": "2026年11月3日",
     "introduction": "本 Cookie 政策说明 Cyqle 如何使用 Cookie 及类似追踪技术。我们致力于保持透明，并让您对自己的隐私偏好拥有完全的控制权。",
     "complianceBanner": "符合 2026 年要求——支持 GPC 信号与同等选择设计",
     "quickOverview": {
       "title": "Cookie 速览",
       "minimal": {
         "title": "最小化追踪",
-        "description": "我们仅使用必要 Cookie 和尊重隐私的分析工具"
+        "description": "必要 Cookie，以及在欧盟、欧洲经济区、英国和瑞士会先征求同意的分析与广告效果衡量代码"
       },
       "gpc": {
         "title": "支持 GPC 信号",
@@ -1012,7 +1013,7 @@
       "cookiesWeUse": {
         "title": "2. 我们使用的 Cookie",
         "badge": "完整清单",
-        "intro": "Cyqle 仅使用极少量的 Cookie。在本营销网站（cyqle.in）上，我们使用必要 Cookie 和可选的分析工具。在平台应用内部，我们仅使用必要的会话 Cookie。我们不使用广告 Cookie，也不会将您的数据出售给第三方。",
+        "intro": "Cyqle 在本网站（cyqle.in）和平台应用（app.cyqle.in）中使用必要 Cookie，并在两者中使用分析与广告效果衡量代码。我们不使用再营销 Cookie，也不会将您的数据出售给第三方。",
         "duration": "有效期",
         "type": "类型",
         "essential": {
@@ -1027,20 +1028,20 @@
           "note": "法律依据：根据《电子隐私指令》，此类 Cookie 为提供服务所严格必需，因此免于同意要求。"
         },
         "analytics": {
-          "title": "分析 Cookie（可选——仅限营销网站）",
-          "intro": "在征得您同意的前提下，我们在本营销网站上使用尊重隐私的分析工具，以了解访客行为并改进内容。Cyqle 平台应用内部不使用任何分析工具：",
-          "plausible": {
-            "name": "Plausible Analytics（仅限 cyqle.in）",
-            "purpose": "在我们的营销网站上统计聚合使用数据，不识别个人用户，不使用 Cookie，也不进行跨网站追踪。平台应用内不使用该服务。",
-            "duration": "不存储 Cookie（使用 24 小时过期的本地存储）",
-            "type": "第一方，隐私优先"
-          },
-          "note": "重要提示：分析工具仅在 cyqle.in（本营销网站）上启用。当您使用 Cyqle 平台应用时，不会使用任何分析 Cookie 或追踪。您可以随时选择退出营销网站的分析。"
+          "title": "分析与广告效果衡量（可选）",
+          "intro": "这些代码帮助我们了解用户如何找到 Cyqle，以及哪些广告带来了注册。在欧盟、欧洲经济区、英国和瑞士，在您接受之前，它们不会设置 Cookie，也不会发送任何标识符：",
+          "note": "重要提示：您可以在 Cookie 栏中或通过页脚的“Cookie 设置”拒绝这些代码。Global Privacy Control 信号会自动将其关闭。",
+          "tags": {
+            "name": "Google Analytics、Google Ads 和 X（Twitter）代码（cyqle.in 和 app.cyqle.in）",
+            "purpose": "统计访问量和转化（例如注册和首次工作会话），并将其与带来该访客的广告关联起来。绝不用于再营销或建立广告受众群体。",
+            "duration": "最长 2 年",
+            "type": "第三方，分析与广告效果衡量"
+          }
         },
         "noTracking": {
           "title": "我们不使用的技术",
-          "item1": "不使用第三方广告 Cookie（Google Ads、Facebook Pixel 等）",
-          "item2": "不使用跨站追踪或再营销 Cookie",
+          "item1": "不进行再营销或重定向：广告代码仅用于衡量转化",
+          "item2": "在欧盟、欧洲经济区、英国和瑞士，征得同意前不使用广告 Cookie",
           "item3": "不使用指纹识别技术来识别用户",
           "item4": "不向数据经纪商出售或共享数据"
         }
@@ -1070,22 +1071,22 @@
       "cookieBanner": {
         "title": "4. Cookie 横幅设计（选择对称性）",
         "badge": "同等显著性",
-        "intro": "根据 2026 年法规，Cookie 同意横幅必须让“接受”与“拒绝”选项具有同等显著性。我们的横幅符合这些要求。",
+        "intro": "在法律要求事先征得同意的地区（欧盟、欧洲经济区、英国和瑞士），我们会显示一个小型 Cookie 栏。接受和拒绝同样简单。",
         "symmetry": {
           "title": "选择对称性要求",
-          "description": "我们提供的“全部接受”与“全部拒绝”按钮在视觉上具有同等显著性（相同的大小、颜色强度和位置）。任何选项都不会被预先选中，也不存在操纵您选择的设计。",
+          "description": "我们提供的“接受”与“拒绝”按钮在视觉上具有同等显著性（相同的大小、颜色强度和位置）。任何选项都不会被预先选中，在您做出选择之前，不会设置任何可选 Cookie。",
           "exampleTitle": "Cookie 横幅示例：",
-          "exampleText": "我们使用 Cookie 来改善您的体验。您可以选择接受或拒绝可选 Cookie。",
-          "acceptButton": "✓ 全部接受",
-          "rejectButton": "✗ 全部拒绝",
-          "customizeButton": "自定义偏好"
+          "exampleText": "我们使用 Cookie 来衡量哪些广告为 Cyqle 带来了访客。",
+          "acceptButton": "接受",
+          "rejectButton": "拒绝",
+          "customizeButton": "Cookie 政策"
         },
         "requirements": {
           "title": "已满足的设计要求",
           "item1": "“接受”与“拒绝”选项的按钮大小和视觉权重相同",
           "item2": "无任何诱导性设计（例如隐藏拒绝按钮、使用令人内疚的措辞）",
           "item3": "清楚解释每个选项的含义",
-          "item4": "可轻松进入细粒度偏好自定义"
+          "item4": "网站页脚中的“Cookie 设置”链接，可让您随时更改选择"
         }
       },
       "managing": {
@@ -1094,7 +1095,7 @@
         "intro": "您对自己的 Cookie 偏好拥有完全控制权，并可随时更改。",
         "changeMind": {
           "title": "随时改变主意",
-          "description": "您可以随时点击我们网站页脚的“Cookie 设置”链接来更新您的 Cookie 偏好。新的偏好将立即生效。"
+          "description": "您可以随时通过我们网站页脚的“Cookie 设置”链接更改您的选择。新的选择会立即在本网站生效，并在您下次打开平台应用时生效。"
         },
         "browserSettings": {
           "title": "浏览器级 Cookie 控制",
@@ -1113,11 +1114,16 @@
       "thirdParty": {
         "title": "6. 第三方服务",
         "badge": "透明度",
-        "intro": "我们在营销网站上仅使用极少量可信赖的第三方服务。平台应用本身不使用任何第三方分析或追踪服务。",
-        "plausible": {
-          "title": "Plausible Analytics（仅限营销网站）",
-          "description": "我们仅在 cyqle.in（本营销网站）上使用 Plausible Analytics 进行尊重隐私的统计分析。Plausible 不使用 Cookie，不跨网站追踪用户，且完全符合 GDPR。平台应用内不使用该服务。",
-          "link": "查看 Plausible 的隐私政策 →"
+        "intro": "我们在本网站和平台应用中使用以下第三方服务：",
+        "google": {
+          "title": "Google Analytics 和 Google Ads",
+          "description": "衡量访问量以及哪些 Google 广告带来了注册。在欧盟、欧洲经济区、英国和瑞士，Google 意见征求模式会确保它们在您接受之前不设置 Cookie，也不发送标识符。广告个性化始终处于关闭状态。",
+          "link": "查看 Google 的隐私政策 →"
+        },
+        "x": {
+          "title": "X（Twitter）转化代码",
+          "description": "衡量哪些 X 广告带来了注册。在欧盟、欧洲经济区、英国和瑞士，它仅在您接受后才会加载。",
+          "link": "查看 X 的隐私政策 →"
         }
       },
       "changes": {
@@ -1298,5 +1304,12 @@
       "description": "如果您对本服务条款有任何疑问，请联系我们：",
       "email": "legal@cyqle.in"
     }
+  },
+  "consent": {
+    "label": "Cookie 选择",
+    "text": "我们使用 Cookie 来衡量哪些广告为 Cyqle 带来了访客。",
+    "accept": "接受",
+    "decline": "拒绝",
+    "policy": "Cookie 政策"
   }
 }

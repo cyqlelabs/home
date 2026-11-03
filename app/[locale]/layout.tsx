@@ -9,6 +9,7 @@ import { ThemeProvider } from '@/components/theme-provider';
 import { LanguageProvider } from '@/components/language-provider';
 import SchemaJsonLd from '@/components/schema-jsonld';
 import ScrollbarReveal from '@/components/scrollbar-reveal';
+import ConsentBanner from '@/components/consent-banner';
 import {
   formatDetection,
   localeTags,
@@ -113,6 +114,7 @@ export default async function RootLayout({ children, params: { locale } }: Props
         <ThemeProvider>
           <LanguageProvider messages={messages} locale={locale}>
             {children}
+            <ConsentBanner />
           </LanguageProvider>
         </ThemeProvider>
       </body>

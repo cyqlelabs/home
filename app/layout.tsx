@@ -4,6 +4,7 @@ import './globals.css';
 import { type Metadata } from 'next';
 import localFont from 'next/font/local';
 import Script from 'next/script';
+import { CONSENT_SNIPPET } from '@/lib/consent-snippet';
 import {
   formatDetection,
   languageAlternates,
@@ -80,6 +81,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang={siteMetadata.defaultLocale} className="dark">
       <head>
+        <Script id="consent" strategy="beforeInteractive">
+          {CONSENT_SNIPPET}
+        </Script>
         <Script
           async
           src="https://www.googletagmanager.com/gtag/js?id=G-49YSLV4EWB"
@@ -92,14 +96,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             gtag('js', new Date());
             gtag('config', 'G-49YSLV4EWB');
             gtag('config', 'AW-17931048610');
-          `}
-        </Script>
-        <Script id="x-pixel" strategy="afterInteractive">
-          {`
-            !function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
-            },s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
-            a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
-            twq('config','ppfx0');
           `}
         </Script>
       </head>
