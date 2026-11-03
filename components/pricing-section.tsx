@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { trackCTA } from '@/lib/analytics';
+import { appendUtmParams } from '@/components/tracked-link';
 import {
   Card,
   CardContent,
@@ -261,9 +262,12 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
                 >
                   <a
                     href="https://app.cyqle.in/signup"
-                    onClick={() =>
-                      trackCTA.pricingPlan(plan, pricingMode, plan === 'pro' ? proTier : undefined)
-                    }
+                    onClick={(e) => {
+                      trackCTA.pricingPlan(plan, pricingMode, plan === 'pro' ? proTier : undefined);
+                      // Carry the ad's UTMs to signup, as TrackedLink does; the browser
+                      // follows the href as it stands once this handler returns.
+                      e.currentTarget.href = appendUtmParams('https://app.cyqle.in/signup');
+                    }}
                   >
                     {t(`plans.${plan}.cta`)}
                   </a>

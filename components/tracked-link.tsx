@@ -5,7 +5,7 @@ import { type ReactNode } from 'react';
 
 const UTM_PARAMS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
 
-function appendUtmParams(href: string): string {
+export function appendUtmParams(href: string): string {
   // An in-page anchor keeps the current URL, UTMs included.
   if (href.startsWith('#')) return href;
   try {
