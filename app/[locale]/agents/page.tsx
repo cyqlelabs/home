@@ -580,7 +580,10 @@ export default async function AgentsPage({ params: { locale } }: Props) {
                   </li>
                 </ul>
                 <Button asChild className={`mt-8 ${PRIMARY_CTA}`}>
-                  <TrackedLink href="https://app.cyqle.in/signup" trackingKey="agentsPricingSignup">
+                  <TrackedLink
+                    href="https://app.cyqle.in/signup?next=/agents"
+                    trackingKey="agentsPricingSignup"
+                  >
                     {t('pricing.free.cta')}
                   </TrackedLink>
                 </Button>
@@ -662,7 +665,10 @@ export default async function AgentsPage({ params: { locale } }: Props) {
               {t('finalCta.description')}
             </p>
             <Button asChild size="lg" className={PRIMARY_CTA}>
-              <TrackedLink href="https://app.cyqle.in/signup" trackingKey="agentsFinalCta">
+              <TrackedLink
+                href="https://app.cyqle.in/signup?next=/agents"
+                trackingKey="agentsFinalCta"
+              >
                 {t('finalCta.button')}
               </TrackedLink>
             </Button>
