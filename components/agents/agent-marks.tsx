@@ -73,12 +73,12 @@ const Cursor = ({ className }: MarkProps) => (
   </svg>
 );
 
-const MCP_URL = 'https://api-us.cyqle.in/mcp';
+const MCP_URL = 'https://api.cyqle.in/mcp';
 const KEY = 'cyq_…';
 const cliAdd = (cli: string) =>
   `${cli} mcp add --scope user --transport http cyqle \\\n  ${MCP_URL} \\\n  --header "Authorization: Bearer ${KEY}"`;
 
-// Example setup per agent; the app fills in the user's own region and key.
+// Example setup per agent; the app's Connect screen fills in the user's own key.
 export const AGENT_MARKS = [
   { id: 'claude-code', name: 'Claude Code', Mark: ClaudeCode, setup: cliAdd('claude') },
   {
