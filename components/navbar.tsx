@@ -78,6 +78,13 @@ export default function Navbar() {
               {t('navbar.useCases')}
             </TrackedLink>
             <TrackedLink
+              href={`/${locale}/agents`}
+              trackingKey="navbarAgents"
+              className="text-slate-300 hover:text-white transition-colors"
+            >
+              {t('navbar.agents')}
+            </TrackedLink>
+            <TrackedLink
               href={`/${locale}/factor`}
               trackingKey="navbarFactor"
               className="text-sky-400 hover:text-sky-300 transition-colors"
@@ -171,6 +178,14 @@ export default function Navbar() {
                 onClick={closeMobileMenu}
               >
                 {t('navbar.useCases')}
+              </TrackedLink>
+              <TrackedLink
+                href={`/${locale}/agents`}
+                trackingKey="navbarAgents"
+                className="text-slate-300 hover:text-white transition-colors py-2"
+                onClick={closeMobileMenu}
+              >
+                {t('navbar.agents')}
               </TrackedLink>
               <TrackedLink
                 href={`/${locale}/factor`}

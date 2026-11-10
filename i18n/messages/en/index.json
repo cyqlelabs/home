@@ -12,7 +12,8 @@
     "about": "About",
     "tryForFree": "Try for Free",
     "logIn": "Log in",
-    "changeLanguage": "Change language"
+    "changeLanguage": "Change language",
+    "agents": "Agents"
   },
   "hero": {
     "title": "A Cloud Desktop You Actually Share",
@@ -366,7 +367,7 @@
       "eyebrow": "For developers running AI agents",
       "title": "A <box>sandbox</box> for your AI agents",
       "subtitle": "Give every agent its own isolated Linux desktop in the cloud, with a real browser, root access, and an API. Watch it work, and take the controls when it gets stuck.",
-      "ctaPrimary": "Start a free desktop",
+      "ctaPrimary": "Connect your agent",
       "ctaSecondary": "See the API",
       "note": "Free tier: {minutes}-minute sessions, no credit card."
     },
@@ -482,7 +483,7 @@
     },
     "api": {
       "eyebrow": "REST API",
-      "title": "Drive the desktop over HTTP",
+      "title": "Or drive it from your own code",
       "description": "Every desktop is an API endpoint. Your agent reads the screen, moves its own cursor, types, and runs shell commands. Your code decides when to clone a desktop and when to pause or close it.",
       "codeLabel": "agent-run.sh",
       "comments": {
@@ -506,6 +507,10 @@
     "steps": {
       "title": "How a run works",
       "items": [
+        {
+          "title": "Connect your agent",
+          "description": "Copy one command into Claude Code, Codex, Gemini CLI, Qwen Code or Cursor. Your agent can now start and drive desktops."
+        },
         {
           "title": "Set it up once",
           "description": "Open a desktop, install your agent and its tools, and sign in to what it needs. Then take a snapshot."
@@ -577,6 +582,18 @@
         {
           "q": "What does it cost?",
           "a": "The free tier gives you short sessions with API access, at no cost. Paid plans are billed per desktop and add persistent storage, snapshots, unlimited session time, and Factor. The plans are listed above."
+        },
+        {
+          "q": "Which agents work with Cyqle?",
+          "a": "Claude Code, Codex, Gemini CLI, Qwen Code and Cursor connect with one command or one config entry. Any other agent that can make web requests works through a short prompt and the REST API."
+        },
+        {
+          "q": "What can my agent's key do?",
+          "a": "It can start, wake and drive your desktops: run commands, see the screen, type, click, browse and move files. It can't touch billing, sharing or your account, and it can only delete desktops it created. Disconnect it anytime from the app."
+        },
+        {
+          "q": "Can I connect an agent on the free plan?",
+          "a": "Yes. Free gives your agent one desktop and 60 minutes a day. The desktop sleeps after 15 minutes without activity, and your agent can wake it."
         }
       ]
     },
@@ -585,6 +602,15 @@
       "description": "Boot a desktop and install your agent. The free tier needs no credit card.",
       "button": "Start a free desktop",
       "note": "Paid plans from ${from}/month per desktop."
+    },
+    "worksWith": "Works with",
+    "connect": {
+      "eyebrow": "One step",
+      "title": "Connect your agent in one step",
+      "description": "Pick your agent, sign up and copy one command. Cyqle adds itself to your agent with a key that only drives your desktops.",
+      "keyNote": "Your own key and region appear after you sign up. The key can't change billing or your account.",
+      "cta": "Get your command",
+      "otherAgents": "Another agent? Cyqle gives it a prompt with the same access."
     }
   },
   "footer": {

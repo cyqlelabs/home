@@ -4,6 +4,7 @@ import { motion, useReducedMotion, type Variants } from 'framer-motion';
 import { ArrowRight, ChevronRight } from 'lucide-react';
 import FactorMark from '@/components/factor/factor-mark';
 import TrackedLink from '@/components/tracked-link';
+import { AGENT_MARKS } from '@/components/agents/agent-marks';
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 const VIEWPORT = { once: true, margin: '0px 0px -80px 0px' } as const;
@@ -65,6 +66,14 @@ export default function AiPaths({
       >
         <h3 className="text-xl font-semibold text-gray-100">{byoTitle}</h3>
         <p className="mt-2 text-gray-300">{byoDescription}</p>
+        <ul className="mt-4 flex flex-wrap gap-3 text-gray-400">
+          {AGENT_MARKS.map(({ id, name, Mark }) => (
+            <li key={id} title={name}>
+              <Mark className="h-5 w-5" />
+              <span className="sr-only">{name}</span>
+            </li>
+          ))}
+        </ul>
         <TrackedLink
           href={byoHref}
           trackingKey="aiSectionAgents"

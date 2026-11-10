@@ -12,7 +12,8 @@
     "about": "Nosotros",
     "tryForFree": "Probar gratis",
     "logIn": "Iniciar sesión",
-    "changeLanguage": "Cambiar idioma"
+    "changeLanguage": "Cambiar idioma",
+    "agents": "Agentes"
   },
   "hero": {
     "title": "Un escritorio cloud que podés compartir de verdad",
@@ -366,7 +367,7 @@
       "eyebrow": "Para desarrolladores que usan agentes de IA",
       "title": "Un <box>sandbox</box> para tus agentes de IA",
       "subtitle": "Dale a cada agente su propio escritorio Linux aislado en la nube, con un navegador de verdad, acceso root y una API. Mirá cómo trabaja y tomá el control cuando se traba.",
-      "ctaPrimary": "Probá un escritorio gratis",
+      "ctaPrimary": "Conectá tu agente",
       "ctaSecondary": "Ver la API",
       "note": "Nivel gratis: sesiones de {minutes} minutos, sin tarjeta de crédito."
     },
@@ -482,7 +483,7 @@
     },
     "api": {
       "eyebrow": "API REST",
-      "title": "Manejá el escritorio por HTTP",
+      "title": "O manejalo desde tu propio código",
       "description": "Cada escritorio es un endpoint de la API. Tu agente lee la pantalla, mueve su propio cursor, escribe y ejecuta comandos de shell. Tu código decide cuándo clonar un escritorio y cuándo pausarlo o cerrarlo.",
       "codeLabel": "agent-run.sh",
       "comments": {
@@ -506,6 +507,10 @@
     "steps": {
       "title": "Cómo funciona una ejecución",
       "items": [
+        {
+          "title": "Conectá tu agente",
+          "description": "Copiá un comando en Claude Code, Codex, Gemini CLI, Qwen Code o Cursor. Tu agente ya puede iniciar y manejar escritorios."
+        },
         {
           "title": "Configuralo una vez",
           "description": "Abrí un escritorio, instalá tu agente y sus herramientas, e iniciá sesión donde lo necesite. Después sacale un snapshot."
@@ -577,6 +582,18 @@
         {
           "q": "¿Cuánto cuesta?",
           "a": "El nivel gratis te da sesiones cortas con acceso a la API, sin costo. Los planes de pago se cobran por escritorio y suman almacenamiento persistente, snapshots, sesiones sin límite de tiempo y Factor. Los planes están más arriba."
+        },
+        {
+          "q": "¿Qué agentes funcionan con Cyqle?",
+          "a": "Claude Code, Codex, Gemini CLI, Qwen Code y Cursor se conectan con un comando o una entrada de configuración. Cualquier otro agente que pueda hacer pedidos web funciona con un prompt corto y la API REST."
+        },
+        {
+          "q": "¿Qué puede hacer la clave de mi agente?",
+          "a": "Puede iniciar, despertar y manejar tus escritorios: ejecutar comandos, ver la pantalla, escribir, hacer clic, navegar y mover archivos. No puede tocar la facturación, lo que compartís ni tu cuenta, y solo puede borrar los escritorios que creó. Desconectala cuando quieras desde la app."
+        },
+        {
+          "q": "¿Puedo conectar un agente en el plan gratuito?",
+          "a": "Sí. El plan gratuito le da a tu agente un escritorio y 60 minutos por día. El escritorio se duerme tras 15 minutos sin actividad, y tu agente puede despertarlo."
         }
       ]
     },
@@ -585,6 +602,15 @@
       "description": "Arrancá un escritorio e instalá tu agente. El nivel gratis no pide tarjeta de crédito.",
       "button": "Probá un escritorio gratis",
       "note": "Planes de pago desde ${from} al mes por escritorio."
+    },
+    "worksWith": "Funciona con",
+    "connect": {
+      "eyebrow": "Un paso",
+      "title": "Conectá tu agente en un paso",
+      "description": "Elegí tu agente, registrate y copiá un comando. Cyqle se agrega a tu agente con una clave que solo maneja tus escritorios.",
+      "keyNote": "Tu clave y tu región aparecen después de registrarte. La clave no puede cambiar la facturación ni tu cuenta.",
+      "cta": "Obtené tu comando",
+      "otherAgents": "¿Otro agente? Cyqle le da un prompt con el mismo acceso."
     }
   },
   "footer": {

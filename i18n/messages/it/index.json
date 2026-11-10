@@ -12,7 +12,8 @@
     "about": "Chi siamo",
     "tryForFree": "Prova gratis",
     "logIn": "Accedi",
-    "changeLanguage": "Cambia lingua"
+    "changeLanguage": "Cambia lingua",
+    "agents": "Agenti"
   },
   "hero": {
     "title": "Un desktop cloud che puoi davvero condividere",
@@ -366,7 +367,7 @@
       "eyebrow": "Per chi sviluppa con agenti AI",
       "title": "Una <box>sandbox</box> per i tuoi agenti AI",
       "subtitle": "Dai a ogni agente il suo desktop Linux isolato nel cloud, con un vero browser, accesso root e una API. Guardalo lavorare e prendi il controllo quando si blocca.",
-      "ctaPrimary": "Avvia un desktop gratis",
+      "ctaPrimary": "Collega il tuo agente",
       "ctaSecondary": "Vedi l'API",
       "note": "Piano gratuito: sessioni da {minutes} minuti, senza carta di credito."
     },
@@ -482,7 +483,7 @@
     },
     "api": {
       "eyebrow": "API REST",
-      "title": "Guida il desktop via HTTP",
+      "title": "Oppure guidalo dal tuo codice",
       "description": "Ogni desktop è un endpoint dell'API. Il tuo agente legge lo schermo, muove il suo cursore, scrive ed esegue comandi shell. Il tuo codice decide quando clonare un desktop e quando metterlo in pausa o chiuderlo.",
       "codeLabel": "agent-run.sh",
       "comments": {
@@ -506,6 +507,10 @@
     "steps": {
       "title": "Come funziona un'esecuzione",
       "items": [
+        {
+          "title": "Collega il tuo agente",
+          "description": "Copia un comando in Claude Code, Codex, Gemini CLI, Qwen Code o Cursor. Ora il tuo agente può avviare e guidare i desktop."
+        },
         {
           "title": "Preparalo una volta",
           "description": "Apri un desktop, installa il tuo agente e i suoi strumenti, e accedi a ciò che gli serve. Poi crea uno snapshot."
@@ -577,6 +582,18 @@
         {
           "q": "Quanto costa?",
           "a": "Il piano gratuito offre sessioni brevi con accesso all'API, senza costi. I piani a pagamento si pagano per desktop e aggiungono archiviazione persistente, snapshot, sessioni senza limiti di durata e Factor. I piani sono descritti più sopra."
+        },
+        {
+          "q": "Quali agenti funzionano con Cyqle?",
+          "a": "Claude Code, Codex, Gemini CLI, Qwen Code e Cursor si collegano con un comando o una voce di configurazione. Qualsiasi altro agente che possa fare richieste web funziona con un breve prompt e l'API REST."
+        },
+        {
+          "q": "Cosa può fare la chiave del mio agente?",
+          "a": "Può avviare, riattivare e guidare i tuoi desktop: eseguire comandi, vedere lo schermo, digitare, cliccare, navigare e spostare file. Non può toccare la fatturazione, la condivisione o il tuo account, e può eliminare solo i desktop che ha creato. Scollegala quando vuoi dall'app."
+        },
+        {
+          "q": "Posso collegare un agente con il piano gratuito?",
+          "a": "Sì. Il piano gratuito dà al tuo agente un desktop e 60 minuti al giorno. Il desktop va in sospensione dopo 15 minuti di inattività, e il tuo agente può riattivarlo."
         }
       ]
     },
@@ -585,6 +602,15 @@
       "description": "Avvia un desktop e installa il tuo agente. Il piano gratuito non chiede la carta di credito.",
       "button": "Avvia un desktop gratis",
       "note": "Piani a pagamento da ${from}/mese per desktop."
+    },
+    "worksWith": "Funziona con",
+    "connect": {
+      "eyebrow": "Un passaggio",
+      "title": "Collega il tuo agente in un passaggio",
+      "description": "Scegli il tuo agente, registrati e copia un comando. Cyqle si aggiunge al tuo agente con una chiave che guida solo i tuoi desktop.",
+      "keyNote": "La tua chiave e la tua regione compaiono dopo la registrazione. La chiave non può cambiare la fatturazione né il tuo account.",
+      "cta": "Ottieni il tuo comando",
+      "otherAgents": "Un altro agente? Cyqle gli fornisce un prompt con lo stesso accesso."
     }
   },
   "footer": {

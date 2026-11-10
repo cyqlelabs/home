@@ -273,10 +273,31 @@ export const trackCTA = {
   agentsHeroSignup: (callback?: () => void) => {
     trackEvent('click', {
       event_category: 'Agents',
-      event_label: 'Agents Hero - Start a free desktop',
+      event_label: 'Agents Hero - Connect your agent',
       button_location: 'agents_hero',
-      button_text: 'Start a free desktop',
-      destination: 'https://app.cyqle.in/signup',
+      button_text: 'Connect your agent',
+      destination: 'https://app.cyqle.in/signup?next=/agents',
+      event_callback: callback,
+    });
+  },
+
+  agentsConnectSignup: (callback?: () => void) => {
+    trackEvent('click', {
+      event_category: 'Agents',
+      event_label: 'Agents Connect - Get your command',
+      button_location: 'agents_connect',
+      button_text: 'Get your command',
+      destination: 'https://app.cyqle.in/signup?next=/agents',
+      event_callback: callback,
+    });
+  },
+
+  navbarAgents: (callback?: () => void) => {
+    trackEvent('click', {
+      event_category: 'Navigation',
+      event_label: 'Navbar - Agents',
+      button_location: 'navbar',
+      button_text: 'Agents',
       event_callback: callback,
     });
   },

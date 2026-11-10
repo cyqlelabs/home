@@ -57,6 +57,8 @@ interface TrackedLinkProps {
     | 'factorFinalCta'
     | 'aiSectionAgents'
     | 'agentsHeroSignup'
+    | 'agentsConnectSignup'
+    | 'navbarAgents'
     | 'agentsHeroApi'
     | 'agentsApiDocs'
     | 'agentsMeetFactor'

@@ -12,7 +12,8 @@
     "about": "Über uns",
     "tryForFree": "Kostenlos testen",
     "logIn": "Anmelden",
-    "changeLanguage": "Sprache ändern"
+    "changeLanguage": "Sprache ändern",
+    "agents": "Agenten"
   },
   "hero": {
     "title": "Ein Cloud‑Desktop, den du wirklich teilen kannst",
@@ -366,7 +367,7 @@
       "eyebrow": "Für Entwickler, die KI-Agenten betreiben",
       "title": "Eine <box>Sandbox</box> für deine KI-Agenten",
       "subtitle": "Gib jedem Agenten seinen eigenen isolierten Linux-Desktop in der Cloud, mit echtem Browser, Root-Zugriff und einer API. Sieh ihm bei der Arbeit zu und übernimm, wenn er hängen bleibt.",
-      "ctaPrimary": "Kostenlosen Desktop starten",
+      "ctaPrimary": "Agent verbinden",
       "ctaSecondary": "Zur API",
       "note": "Kostenloser Tarif: {minutes}-Minuten-Sessions, keine Kreditkarte."
     },
@@ -482,7 +483,7 @@
     },
     "api": {
       "eyebrow": "REST-API",
-      "title": "Steuere den Desktop per HTTP",
+      "title": "Oder steuere ihn aus deinem eigenen Code",
       "description": "Jeder Desktop ist ein API-Endpoint. Dein Agent liest den Bildschirm, bewegt seinen eigenen Cursor, tippt und führt Shell-Befehle aus. Dein Code entscheidet, wann ein Desktop geklont, pausiert oder geschlossen wird.",
       "codeLabel": "agent-run.sh",
       "comments": {
@@ -506,6 +507,10 @@
     "steps": {
       "title": "So läuft ein Lauf ab",
       "items": [
+        {
+          "title": "Verbinde deinen Agenten",
+          "description": "Kopier einen Befehl in Claude Code, Codex, Gemini CLI, Qwen Code oder Cursor. Dein Agent kann jetzt Desktops starten und steuern."
+        },
         {
           "title": "Einmal einrichten",
           "description": "Öffne einen Desktop, installiere deinen Agenten und seine Tools und melde dich dort an, wo er es braucht. Dann mach einen Snapshot."
@@ -577,6 +582,18 @@
         {
           "q": "Was kostet das?",
           "a": "Der kostenlose Tarif bietet kurze Sessions mit API-Zugriff, ohne Kosten. Bezahlte Tarife werden pro Desktop abgerechnet und bringen dauerhaften Speicher, Snapshots, Sessions ohne Zeitlimit und Factor mit. Die Tarife stehen weiter oben."
+        },
+        {
+          "q": "Welche Agenten funktionieren mit Cyqle?",
+          "a": "Claude Code, Codex, Gemini CLI, Qwen Code und Cursor verbinden sich mit einem Befehl oder einem Konfigurationseintrag. Jeder andere Agent, der Webanfragen stellen kann, funktioniert mit einem kurzen Prompt und der REST-API."
+        },
+        {
+          "q": "Was kann der Schlüssel meines Agenten?",
+          "a": "Er kann deine Desktops starten, aufwecken und steuern: Befehle ausführen, den Bildschirm sehen, tippen, klicken, surfen und Dateien verschieben. Abrechnung, Freigaben und dein Konto kann er nicht anfassen, und er kann nur Desktops löschen, die er selbst erstellt hat. Trenn ihn jederzeit in der App."
+        },
+        {
+          "q": "Kann ich im Gratis-Tarif einen Agenten verbinden?",
+          "a": "Ja. Der Gratis-Tarif gibt deinem Agenten einen Desktop und 60 Minuten pro Tag. Der Desktop schläft nach 15 Minuten ohne Aktivität ein, und dein Agent kann ihn aufwecken."
         }
       ]
     },
@@ -585,6 +602,15 @@
       "description": "Starte einen Desktop und installiere deinen Agenten. Der kostenlose Tarif braucht keine Kreditkarte.",
       "button": "Kostenlosen Desktop starten",
       "note": "Bezahlte Tarife ab ${from}/Monat pro Desktop."
+    },
+    "worksWith": "Funktioniert mit",
+    "connect": {
+      "eyebrow": "Ein Schritt",
+      "title": "Verbinde deinen Agenten in einem Schritt",
+      "description": "Wähl deinen Agenten, registrier dich und kopier einen Befehl. Cyqle trägt sich bei deinem Agenten ein, mit einem Schlüssel, der nur deine Desktops steuert.",
+      "keyNote": "Deinen eigenen Schlüssel und deine Region siehst du nach der Registrierung. Der Schlüssel kann Abrechnung und Konto nicht ändern.",
+      "cta": "Befehl holen",
+      "otherAgents": "Ein anderer Agent? Cyqle gibt ihm einen Prompt mit demselben Zugriff."
     }
   },
   "footer": {

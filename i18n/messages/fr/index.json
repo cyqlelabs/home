@@ -12,7 +12,8 @@
     "about": "À propos",
     "tryForFree": "Essayer gratuitement",
     "logIn": "Se connecter",
-    "changeLanguage": "Changer de langue"
+    "changeLanguage": "Changer de langue",
+    "agents": "Agents"
   },
   "hero": {
     "title": "Un bureau cloud que vous pouvez vraiment partager",
@@ -366,7 +367,7 @@
       "eyebrow": "Pour les développeurs qui font tourner des agents IA",
       "title": "Un <box>sandbox</box> pour vos agents IA",
       "subtitle": "Donnez à chaque agent son propre bureau Linux isolé dans le cloud, avec un vrai navigateur, l'accès root et une API. Regardez-le travailler et reprenez la main quand il bloque.",
-      "ctaPrimary": "Lancer un bureau gratuit",
+      "ctaPrimary": "Connecter votre agent",
       "ctaSecondary": "Voir l'API",
       "note": "Formule gratuite : sessions de {minutes} minutes, sans carte bancaire."
     },
@@ -482,7 +483,7 @@
     },
     "api": {
       "eyebrow": "API REST",
-      "title": "Pilotez le bureau en HTTP",
+      "title": "Ou pilotez-le depuis votre propre code",
       "description": "Chaque bureau est un endpoint d'API. Votre agent lit l'écran, déplace son propre curseur, tape du texte et exécute des commandes shell. Votre code décide quand cloner un bureau, et quand le mettre en pause ou le fermer.",
       "codeLabel": "agent-run.sh",
       "comments": {
@@ -506,6 +507,10 @@
     "steps": {
       "title": "Comment se déroule une exécution",
       "items": [
+        {
+          "title": "Connectez votre agent",
+          "description": "Copiez une commande dans Claude Code, Codex, Gemini CLI, Qwen Code ou Cursor. Votre agent peut alors démarrer et piloter des bureaux."
+        },
         {
           "title": "Préparez-le une fois",
           "description": "Ouvrez un bureau, installez votre agent et ses outils, et connectez-vous à ce dont il a besoin. Puis prenez un snapshot."
@@ -577,6 +582,18 @@
         {
           "q": "Combien ça coûte ?",
           "a": "La formule gratuite offre des sessions courtes avec un accès à l'API, sans frais. Les formules payantes sont facturées par bureau et ajoutent le stockage persistant, les snapshots, des sessions sans limite de durée et Factor. Les formules sont détaillées plus haut."
+        },
+        {
+          "q": "Quels agents fonctionnent avec Cyqle ?",
+          "a": "Claude Code, Codex, Gemini CLI, Qwen Code et Cursor se connectent avec une commande ou une entrée de configuration. Tout autre agent capable d'envoyer des requêtes web fonctionne avec un court prompt et l'API REST."
+        },
+        {
+          "q": "Que peut faire la clé de mon agent ?",
+          "a": "Elle peut démarrer, réveiller et piloter vos bureaux : exécuter des commandes, voir l'écran, taper, cliquer, naviguer et déplacer des fichiers. Elle ne peut toucher ni à la facturation, ni au partage, ni à votre compte, et ne peut supprimer que les bureaux qu'elle a créés. Déconnectez-la à tout moment depuis l'app."
+        },
+        {
+          "q": "Puis-je connecter un agent avec l'offre gratuite ?",
+          "a": "Oui. L'offre gratuite donne à votre agent un bureau et 60 minutes par jour. Le bureau se met en veille après 15 minutes d'inactivité, et votre agent peut le réveiller."
         }
       ]
     },
@@ -585,6 +602,15 @@
       "description": "Lancez un bureau et installez votre agent. La formule gratuite ne demande pas de carte bancaire.",
       "button": "Lancer un bureau gratuit",
       "note": "Formules payantes dès ${from}/mois par bureau."
+    },
+    "worksWith": "Compatible avec",
+    "connect": {
+      "eyebrow": "Une étape",
+      "title": "Connectez votre agent en une étape",
+      "description": "Choisissez votre agent, inscrivez-vous et copiez une commande. Cyqle s'ajoute à votre agent avec une clé qui ne pilote que vos bureaux.",
+      "keyNote": "Votre clé et votre région apparaissent après l'inscription. La clé ne peut modifier ni la facturation ni votre compte.",
+      "cta": "Obtenir votre commande",
+      "otherAgents": "Un autre agent ? Cyqle lui fournit un prompt avec le même accès."
     }
   },
   "footer": {

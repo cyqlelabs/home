@@ -15,6 +15,8 @@ import {
 import { Reveal, Stagger, StaggerItem } from '@/components/about/reveal';
 import FactorMark from '@/components/factor/factor-mark';
 import SandboxDemo, { type SandboxLabels } from '@/components/agents/sandbox-demo';
+import { AGENT_MARKS, WorksWith } from '@/components/agents/agent-marks';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { getSEOAlternates, localeTags, siteMetadata, type SiteLocale } from '@/lib/site-metadata';
 import { getPricing } from '@/lib/pricing';
 
@@ -133,7 +135,10 @@ export default async function AgentsPage({ params: { locale } }: Props) {
             <div className="reveal-on-load [animation-delay:0.28s]">
               <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
                 <Button asChild size="lg" className={PRIMARY_CTA}>
-                  <TrackedLink href="https://app.cyqle.in/signup" trackingKey="agentsHeroSignup">
+                  <TrackedLink
+                    href="https://app.cyqle.in/signup?next=/agents"
+                    trackingKey="agentsHeroSignup"
+                  >
                     {t('hero.ctaPrimary')}
                   </TrackedLink>
                 </Button>
@@ -151,6 +156,7 @@ export default async function AgentsPage({ params: { locale } }: Props) {
               <p className="mt-6 text-sm text-gray-400">
                 {t('hero.note', { minutes: free.sessionMinutes })}
               </p>
+              <WorksWith label={t('worksWith')} />
             </div>
           </div>
           <div className="reveal-on-load [animation-delay:0.35s]">
@@ -275,6 +281,58 @@ export default async function AgentsPage({ params: { locale } }: Props) {
               </StaggerItem>
             ))}
           </Stagger>
+        </div>
+      </section>
+
+      {/* Connect your agent */}
+      <section id="connect" className="relative z-10 py-24">
+        <div className="container mx-auto max-w-4xl px-4">
+          <Reveal>
+            <p className="mb-3 text-center font-mono text-xs uppercase tracking-[0.2em] text-teal-300">
+              {t('connect.eyebrow')}
+            </p>
+            <h2 className="mb-4 text-center text-3xl font-bold text-white [text-wrap:balance] md:text-4xl">
+              {t('connect.title')}
+            </h2>
+            <p className="mx-auto mb-10 max-w-2xl text-center text-lg text-gray-400">
+              {t('connect.description')}
+            </p>
+          </Reveal>
+          <Reveal delay={0.1}>
+            <Tabs defaultValue="claude-code" className="w-full">
+              <TabsList className="mb-4 flex h-auto flex-wrap justify-center gap-2 bg-transparent p-0">
+                {AGENT_MARKS.map(({ id, name, Mark }) => (
+                  <TabsTrigger
+                    key={id}
+                    value={id}
+                    className="gap-2 rounded-lg border border-gray-800 bg-gray-950/60 px-3 py-2 text-gray-300 data-[state=active]:border-teal-400/60 data-[state=active]:bg-teal-400/10 data-[state=active]:text-white"
+                  >
+                    <Mark className="h-4 w-4" />
+                    {name}
+                  </TabsTrigger>
+                ))}
+              </TabsList>
+              {AGENT_MARKS.map(({ id, setup }) => (
+                <TabsContent key={id} value={id}>
+                  <pre className="overflow-x-auto rounded-xl border border-gray-800 bg-black/60 p-5 font-mono text-sm leading-relaxed text-gray-200">
+                    {setup}
+                  </pre>
+                </TabsContent>
+              ))}
+            </Tabs>
+            <p className="mt-4 text-center text-sm text-gray-400">{t('connect.keyNote')}</p>
+            <div className="mt-8 flex flex-col items-center gap-3">
+              <Button asChild size="lg" className={PRIMARY_CTA}>
+                <TrackedLink
+                  href="https://app.cyqle.in/signup?next=/agents"
+                  trackingKey="agentsConnectSignup"
+                >
+                  {t('connect.cta')}
+                </TrackedLink>
+              </Button>
+              <p className="text-sm text-gray-500">{t('connect.otherAgents')}</p>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -430,7 +488,7 @@ export default async function AgentsPage({ params: { locale } }: Props) {
             <h2 className="mb-14 text-center text-3xl font-bold md:text-4xl">{t('steps.title')}</h2>
           </Reveal>
           <Reveal delay={0.1}>
-            <ol className="grid grid-cols-1 gap-10 md:grid-cols-3">
+            <ol className="grid grid-cols-1 gap-10 md:grid-cols-4">
               {steps.map((step, index) => (
                 <li key={step.title} className="relative flex gap-5 md:block">
                   {index < steps.length - 1 && (

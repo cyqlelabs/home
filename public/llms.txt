@@ -1,0 +1,16 @@
+# Cyqle
+
+> Cloud Linux desktops for AI agents and the people working with them: a shell, a browser, a mouse and a keyboard, driven over an API or watched and shared live.
+
+## For AI agents
+
+- [Agent guide](https://api.cyqle.in/v1/agent-guide.md): how an agent finds, wakes and drives a desktop with an API key, with the error table
+- [API reference](https://api.cyqle.in/docs/): every REST endpoint
+- [OpenAPI spec](https://api.cyqle.in/v1/openapi.json)
+- [Connect your agent](https://app.cyqle.in/agents): one-step setup for Claude Code, Codex, Gemini CLI, Qwen Code and Cursor
+
+## Product
+
+- [Agents](https://cyqle.in/en/agents): a sandbox desktop for your own AI agents
+- [Factor](https://cyqle.in/en/factor): Cyqle's built-in agent
+- [Pricing](https://cyqle.in/en#pricing)
