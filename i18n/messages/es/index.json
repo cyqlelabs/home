@@ -1,131 +1,26 @@
 {
   "metadata": {
-    "title": "El escritorio cloud P2P para colaborar en tiempo real",
-    "description": "Una computadora en la nube donde todo tu equipo trabaja al mismo tiempo. Desarrollá, probá y automatizá con IA. Empezá gratis, sin tarjeta."
+    "title": "Una computadora en la nube para tu agente de IA",
+    "description": "Dale a Claude Code, Codex o cualquier agente de IA su propio escritorio en la nube, lejos de tu laptop. Míralo trabajar en vivo y toma el control en un inicio de sesión o un código 2FA. Empieza gratis, sin tarjeta."
   },
   "navbar": {
     "features": "Qué hace",
-    "useCases": "Para qué sirve",
-    "factor": "Factor",
     "pricing": "Precios",
     "api": "API",
     "about": "Nosotros",
     "tryForFree": "Probar gratis",
     "logIn": "Iniciar sesión",
     "changeLanguage": "Cambiar idioma",
-    "agents": "Agentes"
-  },
-  "hero": {
-    "title": "Un escritorio cloud que podés compartir de verdad",
-    "titlePhrase1": "Tu escritorio cloud",
-    "titlePhrase2": "Tu espacio de trabajo compartido",
-    "titlePhrase3": "La computadora de tu equipo",
-    "descriptionLine1": "Levantalo en segundos.",
-    "descriptionLine2": "Invitá a tu equipo.",
-    "descriptionLine3": "Todos tienen el control.",
-    "getStarted": "Empezar",
-    "trialInfo": "Plan gratis disponible. Sin tarjeta de crédito.",
-    "powerOnLabel": "Empezar — es gratis",
-    "moreInfo": "Más info"
-  },
-  "features": {
-    "title": "Un escritorio completo, reinventado",
-    "multiplayerDesktop": {
-      "title": "Escritorio multijugador real",
-      "description": "**Múltiples cursores, múltiples teclados**, control en tiempo real. Todo el equipo controla el escritorio a la vez vía **streaming P2P**. **Videollamadas integradas**, **archivos al instante**, sesiones compartidas—basta de preguntar '¿están viendo mi pantalla?'"
-    },
-    "ephemeralEnvironments": {
-      "title": "Entornos efímeros al instante",
-      "description": "Levantá escritorios configurados en segundos. Por defecto son **efímeros**, pero podés persistirlos o clonarlos desde **snapshots**. **Fijá** tu setup preferido para mantenerlo **precalentado** y arrancarlo sin espera, o **pausá** una sesión para congelarla en el acto y reanudarla justo donde la dejaste."
-    },
-    "unrestrictedAccess": {
-      "title": "Control y acceso total",
-      "description": "**Acceso root** para instalar lo que quieras. **API** para automatizar todo: meté **escritorios precalentados en tus pipelines de CI/CD**, listos en segundos y controlados de forma remota. Es tu máquina: configurala, automatizala y controlala como necesites."
-    },
-    "workflowAutomation": {
-      "title": "Automatización con IA",
-      "description": "Grabá flujos de trabajo en el navegador una vez y replicalos siempre. Delegale las tareas repetitivas a **agentes de IA** y enfocate en lo importante."
-    },
-    "zeroKnowledgeSecurity": {
-      "title": "Seguridad Zero-Knowledge",
-      "description": "Tu filesystem se **encripta** con claves de sesión únicas. Al cerrar una sesión efímera, la data se **borra criptográficamente**—es irrecuperable, incluso para nosotros."
-    },
-    "mobileAccess": {
-      "title": "Experiencia móvil nativa",
-      "description": "Acceso completo desde tu celular o tablet con **gestos táctiles nativos**—**pellizcá para redimensionar ventanas, arrastrá para moverlas, deslizá para navegar**. Solucioná errores en el transporte, revisá código en reuniones, chequeá logs en un incidente. Tu escritorio poderoso se adapta a tus dedos."
-    }
-  },
-  "useCases": {
-    "title": "Un espacio de trabajo para cada necesidad",
-    "engineering": {
-      "title": "Construir y depurar juntos",
-      "description": "Hacé pair programming en un entorno en la nube persistente. Reproducí errores en un sandbox compartido y llamá a los devs a tu sesión para depurar al instante."
-    },
-    "aiAgents": {
-      "title": "Espacio para agentes de IA",
-      "description": "Dejá que tus agentes controlen un escritorio Linux real — o delegá en Factor, el agente que ya viene integrado. Tomá un snapshot, cloná para correr en paralelo—y que un humano se sume a la misma sesión cuando el agente necesite ayuda."
-    },
-    "customerSupport": {
-      "title": "Soporte colaborativo",
-      "description": "No le digas al usuario qué hacer—mostrale. Lanzá una sesión compartida para guiarlo o automatizar flujos de onboarding web complejos en tiempo real."
-    },
-    "operations": {
-      "title": "Operaciones seguras",
-      "description": "Accedé a herramientas internas y dashboards desde un escritorio aislado y seguro, sin exponer tu red local."
-    },
-    "admin": {
-      "title": "Oficina virtual",
-      "description": "Colaborá en sheets, docs y tareas administrativas en un mismo escritorio. Modificá múltiples ventanas a la vez durante las calls."
-    }
-  },
-  "aiSection": {
-    "title": "Conocé a Factor",
-    "description": "Cyqle no es solo un escritorio. Es una plataforma de automatización — con un agente de IA residente, y lugar para los tuyos.",
-    "byo": {
-      "title": "Traé tus propios agentes",
-      "description": "Cada escritorio es una computadora de verdad bajo tu control. Corré tus propios agentes, arquitecturas y herramientas: lo que funciona en un escritorio, funciona acá.",
-      "learnMore": "Conocé el sandbox para agentes"
-    },
-    "inHouse": {
-      "title": "Factor — el agente con cursor propio",
-      "description": "El agente de IA de Cyqle trabaja a tu lado, en tu propio escritorio. Ves cada clic en vivo, intervenís cuando quieras y le devolvés el control con la misma facilidad.",
-      "items": [
-        "Dale una tarea y miralo trabajar, clic a clic",
-        "Alcance total del escritorio: aplicaciones, archivos, terminal, navegador",
-        "Interrumpí, corregí, retomá — el clic final es tuyo",
-        "Créditos de IA prepagos — las ejecuciones se detienen, nunca hay facturas sorpresa"
-      ],
-      "learnMore": "Conocé a Factor"
-    },
-    "cta": "Probalo gratis"
-  },
-  "apiTeaser": {
-    "eyebrow": "API REST para agentes de IA",
-    "title": "Un POST. Una computadora real.",
-    "description": "Cada escritorio de Cyqle es un endpoint REST. Autenticate, booteá una sesión, controlala, snapshoteala, apagala. Todo por HTTP.",
-    "bullets": [
-      "Auth con bearer token. Spec OpenAPI 3.0 que mapea limpio a cualquier cliente.",
-      "Controlá ventanas, shell, navegador, archivos y screenshots como primitivas.",
-      "Snapshoteá escritorios configurados y cloná miles para agentes en paralelo."
-    ],
-    "codeLabel": "booteá una sesión",
-    "cta": "Ver los docs de la API"
-  },
-  "cta": {
-    "title": "Un link. Un escritorio. Todo el equipo adentro.",
-    "description": "Un link de invitación. Todo tu equipo está en el mismo escritorio, con su propio cursor, en menos de 10 segundos.",
-    "startTrial": "Empezar ahora",
-    "trialInfo": "Sesiones gratis de 60 min. Sin tarjeta de crédito."
+    "howItWorks": "Cómo funciona"
   },
   "pricing": {
-    "title": "Precios que escalan con vos",
-    "descriptionMonthly": "Empezá gratis. Planes mensuales desde ${from}/mes por escritorio — con créditos de IA incluidos.",
-    "descriptionPayAsYouGo": "Empezá gratis. Pagá desde ${from}/crédito — {hours} horas de escritorio cloud por menos que un café. Con créditos de IA incluidos.",
+    "title": "Precios que escalan contigo",
+    "descriptionMonthly": "Empieza gratis. Planes mensuales desde ${from}/mes por escritorio — con créditos de IA incluidos.",
+    "descriptionPayAsYouGo": "Empieza gratis. Paga desde ${from}/crédito — {hours} horas de escritorio cloud por menos que un café. Con créditos de IA incluidos.",
     "monthly": "/mes",
     "credit": "/crédito",
     "monthlyLabel": "Mensual",
-    "payAsYouGoLabel": "Pagás lo que usás",
-    "popular": "Más elegido",
+    "payAsYouGoLabel": "Pagas lo que usas",
     "billingLegend": "Se cobra a diario, solo por uso real",
     "perDesktop": "por escritorio",
     "plans": {
@@ -136,7 +31,6 @@
           "time": "Sesiones de {minutes} minutos",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "Hasta {mbps}mb/s",
-          "priority": "Prioridad baja",
           "persistence": "No se guarda nada",
           "snapshots": "Snapshots públicos"
         },
@@ -149,11 +43,10 @@
           "time": "Sesiones ilimitadas",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "{mbps}mb/s",
-          "priority": "Prioridad estándar",
           "persistence": "{gb} GB para guardar",
           "snapshots": "Creación de snapshots",
           "api": "Acceso a la API",
-          "aiAgent": "Agente de IA Factor",
+          "aiAgent": "Agente de IA integrado",
           "aiCredits": "{credits} créditos / mes"
         },
         "cta": "Empezar"
@@ -165,11 +58,10 @@
           "time": "Sesiones ilimitadas",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "{mbps}mb/s",
-          "priority": "Prioridad alta",
           "persistence": "{gb} GB para guardar",
           "snapshots": "Creación de snapshots",
           "api": "Acceso a la API",
-          "aiAgent": "Agente de IA Factor",
+          "aiAgent": "Agente de IA integrado",
           "aiCredits": "{credits} créditos / mes"
         },
         "cta": "Ir a Pro"
@@ -196,10 +88,10 @@
       }
     },
     "creditEqualsHours": "1 crédito = {hours} hs de escritorio",
-    "aiCreditsTooltip": "Créditos mensuales para Factor, el agente de IA de Cyqle. Recargá cuando quieras con packs de créditos.",
+    "aiCreditsTooltip": "Créditos mensuales para el agente de IA integrado de Cyqle. Recarga cuando quieras con packs de créditos.",
     "creditPacks": {
-      "title": "Packs de créditos para Factor",
-      "description": "Todos los planes de pago incluyen créditos de IA para Factor, el agente de IA integrado de Cyqle. Recargá cuando necesites más.",
+      "title": "Packs de créditos de IA",
+      "description": "Todos los planes de pago incluyen créditos de IA para el agente de IA integrado de Cyqle. Recarga cuando necesites más.",
       "bestValue": "Mejor valor",
       "packs": {
         "starter": {
@@ -218,56 +110,41 @@
       "note": "Los créditos comprados no vencen mientras tu cuenta esté activa."
     },
     "customQuote": {
-      "heading": "¿Necesitás más puestos?",
+      "heading": "¿Necesitas más puestos?",
       "description": "Precios por volumen adaptados a tu equipo.",
       "cta": "Pedir cotización",
       "dialogTitle": "Cotización personalizada",
-      "dialogDescription": "Contanos sobre tu equipo y te armamos un plan a medida.",
-      "seatsLabel": "¿Cuántos puestos necesitás?",
+      "dialogDescription": "Cuéntanos sobre tu equipo y te armamos un plan a medida.",
+      "seatsLabel": "¿Cuántos puestos necesitas?",
       "seatsPlaceholder": "ej. 10",
       "emailLabel": "Tu email de trabajo",
-      "emailPlaceholder": "vos@empresa.com",
+      "emailPlaceholder": "tu@empresa.com",
       "submit": "Pedir cotización",
       "sending": "Enviando...",
       "successTitle": "¡Cotización solicitada!",
       "successDescription": "Te respondemos muy pronto con un plan a medida.",
-      "errorMessage": "Algo salió mal. Intentá de nuevo.",
+      "errorMessage": "Algo salió mal. Intenta de nuevo.",
       "close": "Cerrar"
     }
   },
-  "howItWorks": {
-    "title": "Listo en segundos",
-    "step1": {
-      "title": "Lanzar",
-      "description": "Un clic y listo. Tu escritorio Linux completo está disponible en el navegador en segundos. Sin instalar nada."
-    },
-    "step2": {
-      "title": "Invitar",
-      "description": "Compartí un link. Todo tu equipo se une al instante — cada uno con su propio cursor y teclado."
-    },
-    "step3": {
-      "title": "Trabajar juntos",
-      "description": "Escribí, hacé clic y navegá al mismo tiempo en el mismo escritorio. Resolvé bugs en equipo. Shippeá más rápido."
-    }
-  },
   "factorPage": {
-    "metaTitle": "Factor — El agente de IA que trabaja con vos",
+    "metaTitle": "Factor — El agente de IA que trabaja contigo",
     "metaDescription": "Factor es el agente de IA de cada escritorio cloud de Cyqle: su propio cursor al lado del tuyo, control total del escritorio y el navegador, toma de control en vivo, ejecuciones reproducibles. Créditos prepagos, sin costo por puesto.",
     "hero": {
       "eyebrow": "Incluido en cada escritorio de pago",
       "title": "El agente con cursor propio.",
-      "subtitle": "Factor es el agente de IA de cada escritorio cloud de Cyqle. Trabaja a tu lado en aplicaciones, archivos, terminal y navegador. Miralo trabajar. Tomá el control.",
-      "ctaPrimary": "Encendé un escritorio",
-      "ctaSecondary": "Miralo en acción",
+      "subtitle": "Factor es el agente de IA de cada escritorio cloud de Cyqle. Trabaja a tu lado en aplicaciones, archivos, terminal y navegador. Míralo trabajar. Toma el control.",
+      "ctaPrimary": "Enciende un escritorio",
+      "ctaSecondary": "Míralo en acción",
       "endorsement": "by Cyqle",
       "creditsNote": "Funciona con créditos de IA prepagos. Cuando se acaban, las ejecuciones se detienen — nunca se te factura después."
     },
     "demo": {
-      "title": "Miralo trabajar. Tomá el control.",
-      "caption": "Un patrón que vemos todos los días: Factor trabaja, llega a un login que no le corresponde y pregunta. Intervenís con tu propio cursor y después le devolvés el control. Mismo escritorio, sin ceremonia.",
+      "title": "Míralo trabajar. Toma el control.",
+      "caption": "Un patrón que vemos todos los días: Factor trabaja, llega a un login que no le corresponde y pregunta. Intervienes con tu propio cursor y después le devuelves el control. Mismo escritorio, sin ceremonia.",
       "labels": {
         "agent": "Factor",
-        "human": "vos",
+        "human": "tú",
         "task": "Cargar las facturas del trimestre en el portal de proveedores",
         "portalTitle": "vendor-portal.example.com",
         "filesTitle": "Archivos",
@@ -279,18 +156,18 @@
         "success": "Factura enviada",
         "statusWorking": "Factor está trabajando",
         "statusAsk": "Factor te necesita — código 2FA",
-        "statusHuman": "Controlás vos",
+        "statusHuman": "Tú controlas",
         "statusHandback": "Control devuelto a Factor",
         "statusDone": "Listo — ejecución grabada",
-        "replay": "Ejecución grabada · reproducila cuando quieras"
+        "replay": "Ejecución grabada · reprodúcela cuando quieras"
       }
     },
     "pillars": {
-      "title": "Delegá el trabajo. Nunca lo pierdas de vista.",
+      "title": "Delega el trabajo. Nunca lo pierdas de vista.",
       "items": [
         {
-          "title": "Trabaja donde podés verlo",
-          "description": "Factor tiene su propio cursor y teclado en tu escritorio en vivo. Cada clic pasa frente a tus ojos — interrumpí, corregí o tomá el control en cualquier momento, sin ceremonia."
+          "title": "Trabaja donde puedes verlo",
+          "description": "Factor tiene su propio cursor y teclado en tu escritorio en vivo. Cada clic pasa frente a tus ojos — interrumpe, corrige o toma el control en cualquier momento, sin ceremonia."
         },
         {
           "title": "Una computadora entera, no una pestaña del navegador",
@@ -298,11 +175,11 @@
         },
         {
           "title": "Sesiones que persisten y dejan constancia",
-          "description": "Pausá y retomá a mitad de una tarea. Sacá un snapshot de un escritorio configurado y clonalo. Grabá una ejecución y reproducila para revisiones y auditorías. Los trabajos largos sobreviven; cada ejecución rinde cuentas."
+          "description": "Pausa y retoma a mitad de una tarea. Saca un snapshot de un escritorio configurado y clónalo. Graba una ejecución y reprodúcela para revisiones y auditorías. Los trabajos largos sobreviven; cada ejecución rinde cuentas."
         },
         {
           "title": "Prepago y predecible",
-          "description": "Todos los planes de pago de Cyqle incluyen créditos de IA para Factor. Recargá con packs de compra única. Cuando los créditos se acaban, las ejecuciones se rechazan — nunca se factura después."
+          "description": "Todos los planes de pago de Cyqle incluyen créditos de IA para Factor. Recarga con packs de compra única. Cuando los créditos se acaban, las ejecuciones se rechazan — nunca se factura después."
         }
       ]
     },
@@ -311,7 +188,7 @@
       "items": [
         {
           "title": "QA y testing",
-          "description": "Recorré flujos de regresión en un navegador y un escritorio reales. Mirá los fallos en vivo, tomá el control para hacer triage y reproducí la ejecución para el ticket."
+          "description": "Recorre flujos de regresión en un navegador y un escritorio reales. Mira los fallos en vivo, toma el control para hacer triage y reproduce la ejecución para el ticket."
         },
         {
           "title": "Operaciones de back-office",
@@ -319,21 +196,21 @@
         },
         {
           "title": "Aplicaciones legacy",
-          "description": "¿No hay API? Factor trabaja en la pantalla, igual que tu equipo. Automatizá las herramientas que nadie logró integrar."
+          "description": "¿No hay API? Factor trabaja en la pantalla, igual que tu equipo. Automatiza las herramientas que nadie logró integrar."
         }
       ]
     },
     "oversight": {
       "title": "Supervisión humana por diseño",
-      "description": "Factor está hecho para la delegación supervisada: visibilidad en vivo de cada acción, toma de control en cualquier momento y registros de sesión reproducibles — el patrón de trabajo detrás de los requisitos modernos de supervisión humana, incluida la Ley de IA de la UE. Vos seguís siendo la autoridad en tu máquina.",
-      "byoNote": "Cyqle también es un sandbox para tus propios agentes — traelos cuando quieras y combinalos con Factor."
+      "description": "Factor está hecho para la delegación supervisada: visibilidad en vivo de cada acción, toma de control en cualquier momento y registros de sesión reproducibles — el patrón de trabajo detrás de los requisitos modernos de supervisión humana, incluida la Ley de IA de la UE. Tú sigues siendo la autoridad en tu máquina.",
+      "byoNote": "Cyqle también es un sandbox para tus propios agentes — tráelos cuando quieras y combínalos con Factor."
     },
     "faq": {
       "title": "Preguntas, respondidas",
       "items": [
         {
           "q": "¿Qué pasa cuando Factor se traba?",
-          "a": "Pregunta. Cuando necesita un login, un código o una decisión de criterio, se detiene y te pregunta. También podés agarrar tu propio cursor y tomar el control en cualquier momento, y después devolvérselo."
+          "a": "Pregunta. Cuando necesita un login, un código o una decisión de criterio, se detiene y te pregunta. También puedes usar tu propio cursor y tomar el control en cualquier momento, y después devolvérselo."
         },
         {
           "q": "¿Qué puede controlar Factor exactamente?",
@@ -341,7 +218,7 @@
         },
         {
           "q": "¿Cuánto cuesta?",
-          "a": "Factor viene incluido en todos los planes de pago de Cyqle con una asignación mensual de créditos de IA. ¿Necesitás más? Los packs de créditos de compra única te recargan. Sin créditos, las ejecuciones se rechazan, no se facturan."
+          "a": "Factor viene incluido en todos los planes de pago de Cyqle con una asignación mensual de créditos de IA. ¿Necesitas más? Los packs de créditos de compra única te recargan. Sin créditos, las ejecuciones se rechazan, no se facturan."
         },
         {
           "q": "¿Mi sesión es privada?",
@@ -349,33 +226,33 @@
         },
         {
           "q": "¿Puedo usar mis propios agentes en su lugar?",
-          "a": "Sí. Cada escritorio de Cyqle es una computadora real — traé tus propios agentes y herramientas cuando prefieras, y combinalos con Factor."
+          "a": "Sí. Cada escritorio de Cyqle es una computadora real — trae tus propios agentes y herramientas cuando prefieras, y combínalos con Factor."
         }
       ]
     },
     "finalCta": {
-      "title": "Poné un segundo cursor a trabajar",
+      "title": "Pon un segundo cursor a trabajar",
       "description": "Un escritorio en segundos. Factor en todos los planes de pago.\nPlan gratis para mirar — sin tarjeta de crédito.",
-      "button": "Encendé un escritorio",
+      "button": "Enciende un escritorio",
       "trialInfo": "Plan gratis disponible. Sin tarjeta de crédito."
     }
   },
   "agentsPage": {
     "metaTitle": "Un sandbox para tus agentes de IA: escritorios aislados en la nube",
-    "metaDescription": "Dale a cada agente de IA su propio escritorio Linux aislado en la nube, con navegador real, acceso root, snapshots y una API REST. Mirá cada clic y tomá el control cuando se traba. Nivel gratis disponible.",
+    "metaDescription": "Dale a cada agente de IA su propio escritorio Linux aislado en la nube, con navegador real, acceso root, snapshots y una API REST. Mira cada clic y toma el control cuando se atasca. Nivel gratis disponible.",
     "hero": {
       "eyebrow": "Para desarrolladores que usan agentes de IA",
-      "title": "Un <box>sandbox</box> para tus agentes de IA",
-      "subtitle": "Dale a cada agente su propio escritorio Linux aislado en la nube, con un navegador de verdad, acceso root y una API. Mirá cómo trabaja y tomá el control cuando se traba.",
-      "ctaPrimary": "Conectá tu agente",
+      "title": "Una <box>computadora</box> propia para tu agente",
+      "subtitle": "Un escritorio en la nube donde Claude Code, Codex, OpenClaw o Hermes trabaja lejos de tu laptop. Míralo en vivo y toma el control cuando se atasque en un inicio de sesión.",
+      "ctaPrimary": "Conecta tu agente gratis",
       "ctaSecondary": "Ver la API",
-      "note": "Nivel gratis: sesiones de {minutes} minutos, sin tarjeta de crédito."
+      "note": "Plan gratis: {minutes} minutos al día. Sin tarjeta."
     },
     "demo": {
       "summary": "Animación: un agente de IA inicia sesión en el portal de un proveedor dentro de un escritorio aislado de Cyqle y se detiene ante un código de verificación. Una persona escribe el código con su propio cursor y le devuelve el control. El agente exporta un archivo y después el mismo snapshot arranca tres ejecuciones en paralelo.",
       "labels": {
         "agent": "tu agente",
-        "human": "vos",
+        "human": "tú",
         "task": "Exportar los pedidos del mes pasado desde el portal del proveedor",
         "boundary": "escritorio aislado",
         "network": "red propia",
@@ -398,7 +275,7 @@
         "statusBoot": "Arrancando desde tu snapshot",
         "statusWorking": "Tu agente está trabajando",
         "statusAsk": "En pausa: necesita un código 2FA",
-        "statusHuman": "Controlás vos",
+        "statusHuman": "Tú controlas",
         "statusHandback": "Control devuelto a tu agente",
         "statusDone": "Listo, archivo guardado",
         "statusClone": "El mismo snapshot, tres ejecuciones a la vez",
@@ -418,19 +295,19 @@
           "label": "A qué puede llegar",
           "laptop": "Tus archivos, tus cuentas abiertas, tu red",
           "headless": "Un navegador y nada más",
-          "cyqle": "Un escritorio propio, con solo lo que vos pongas ahí"
+          "cyqle": "Un escritorio propio, con solo lo que tú pongas ahí"
         },
         {
           "label": "Cuando se traba",
-          "laptop": "Dejás lo que estás haciendo para destrabarlo",
+          "laptop": "Dejas lo que estás haciendo para desatascarlo",
           "headless": "Leer logs, adivinar, volver a correrlo",
-          "cyqle": "Abrís el mismo escritorio y tomás el control"
+          "cyqle": "Abres el mismo escritorio y tomas el control"
         },
         {
           "label": "Punto de partida",
           "laptop": "Lo que haya hoy en tu máquina",
           "headless": "Limpio, pero solo navegador",
-          "cyqle": "Un snapshot que configurás una vez, idéntico en cada ejecución"
+          "cyqle": "Un snapshot que configuras una vez, idéntico en cada ejecución"
         },
         {
           "label": "Diez ejecuciones a la vez",
@@ -442,7 +319,7 @@
           "label": "Cuando una ejecución sale mal",
           "laptop": "Salió mal en tu máquina",
           "headless": "Queda contenida",
-          "cyqle": "Queda contenida. La cerrás y arrancás una copia limpia"
+          "cyqle": "Queda contenida. La cierras y inicias una copia limpia"
         }
       ]
     },
@@ -452,48 +329,48 @@
         {
           "label": "aislamiento",
           "title": "Su propia red y su propio disco",
-          "description": "Cada escritorio tiene su propia red y su propio almacenamiento, cifrado con claves creadas para esa sesión. Nada de tu notebook viaja con él, salvo lo que vos mandes."
+          "description": "Cada escritorio tiene su propia red y su propio almacenamiento, cifrado con claves creadas para esa sesión. Nada de tu notebook viaja con él, salvo lo que tú envíes."
         },
         {
           "label": "escritorio completo",
           "title": "Root en un escritorio Linux de verdad",
-          "description": "Navegador, terminal y acceso root completo. Instalá tu agente y las apps que tenga que manejar. Si corre en Linux, corre acá."
+          "description": "Navegador, terminal y acceso root completo. Instala tu agente y las apps que tenga que manejar. Si corre en Linux, corre aquí."
         },
         {
           "label": "snapshots",
           "title": "El mismo punto de partida, siempre",
-          "description": "Configurá un escritorio una vez, como lo necesita tu agente, y sacale un snapshot. Cada ejecución arranca una copia limpia, así una ejecución fallida nunca contamina la siguiente."
+          "description": "Configura un escritorio una vez, como lo necesita tu agente, y sácale un snapshot. Cada ejecución arranca una copia limpia, así una ejecución fallida nunca contamina la siguiente."
         },
         {
           "label": "ejecuciones en paralelo",
           "title": "Un snapshot, muchas ejecuciones",
-          "description": "Arrancá un clon por tarea desde tu código. Cada clon es un escritorio separado, así que las ejecuciones nunca comparten estado."
+          "description": "Inicia un clon por tarea desde tu código. Cada clon es un escritorio separado, así que las ejecuciones nunca comparten estado."
         },
         {
           "label": "pausa y reanudación",
-          "title": "Frená a mitad de camino y seguí después",
+          "title": "Detente a mitad de camino y sigue después",
           "description": "Pausar congela el escritorio exactamente donde está. Al reanudarlo vuelven las mismas ventanas, a mitad de la tarea."
         },
         {
           "label": "humano en el circuito",
           "title": "Una persona puede intervenir",
-          "description": "Tu agente maneja con su propio cursor. Abrí el mismo escritorio en tu navegador para mirarlo trabajar, o agarrá tu propio cursor y tomá el control."
+          "description": "Tu agente maneja con su propio cursor. Abre el mismo escritorio en tu navegador para mirarlo trabajar, o usa tu propio cursor y toma el control."
         }
       ]
     },
     "api": {
       "eyebrow": "API REST",
-      "title": "O manejalo desde tu propio código",
+      "title": "O manéjalo desde tu propio código",
       "description": "Cada escritorio es un endpoint de la API. Tu agente lee la pantalla, mueve su propio cursor, escribe y ejecuta comandos de shell. Tu código decide cuándo clonar un escritorio y cuándo pausarlo o cerrarlo.",
       "codeLabel": "agent-run.sh",
       "comments": {
-        "boot": "Arrancá una copia limpia de tu snapshot",
-        "act": "Hacé clic con el cursor propio de tu agente",
-        "pause": "Congelalo a mitad de camino y retomalo después"
+        "boot": "Inicia una copia limpia de tu snapshot",
+        "act": "Haz clic con el cursor propio de tu agente",
+        "pause": "Congélalo a mitad de camino y retómalo después"
       },
       "endpointsTitle": "Las llamadas que más usa tu agente",
       "endpoints": {
-        "boot": "Arrancar un escritorio, desde un snapshot si querés",
+        "boot": "Arrancar un escritorio, desde un snapshot si quieres",
         "capture": "Capturar cualquier región de la pantalla",
         "mouse": "Mover, hacer clic, arrastrar, scrollear",
         "keyboard": "Escribir texto o apretar combinaciones de teclas",
@@ -508,31 +385,25 @@
       "title": "Cómo funciona una ejecución",
       "items": [
         {
-          "title": "Conectá tu agente",
-          "description": "Copiá un comando en Claude Code, Codex, Gemini CLI, Qwen Code o Cursor. Tu agente ya puede iniciar y manejar escritorios."
+          "title": "Conecta tu agente",
+          "description": "Copia un comando en Claude Code, Codex, Gemini CLI, Qwen Code o Cursor. Tu agente ya puede iniciar y manejar escritorios."
         },
         {
-          "title": "Configuralo una vez",
-          "description": "Abrí un escritorio, instalá tu agente y sus herramientas, e iniciá sesión donde lo necesite. Después sacale un snapshot."
+          "title": "Configúralo una vez",
+          "description": "Abre un escritorio, instala tu agente y sus herramientas, e inicia sesión donde lo necesite. Después sácale un snapshot."
         },
         {
-          "title": "Correlo desde tu código",
-          "description": "Arrancá una copia del snapshot para cada tarea. Tu agente trabaja por la API, con su propio cursor."
+          "title": "Ejecútalo desde tu código",
+          "description": "Inicia una copia del snapshot para cada tarea. Tu agente trabaja por la API, con su propio cursor."
         },
         {
-          "title": "Intervení cuando te lo pida",
-          "description": "Cuando tu agente necesita a una persona, por un código 2FA o una decisión, abrí el escritorio y hacé ese paso vos. Después devolvele el control."
+          "title": "Intervén cuando te lo pida",
+          "description": "Cuando tu agente necesita a una persona, por un código 2FA o una decisión, abre el escritorio y haz ese paso tú. Después devuélvele el control."
         }
       ]
     },
-    "factor": {
-      "eyebrow": "Incluido en cada escritorio de pago",
-      "title": "¿Preferís no armar el agente vos?",
-      "description": "Factor, el agente de IA de Cyqle que trabaja a tu lado, funciona en los mismos escritorios. Describí la tarea con tus palabras y miralo trabajar con su propio cursor.",
-      "link": "Conocé a Factor"
-    },
     "pricing": {
-      "title": "Empezá gratis. Pagá por escritorio.",
+      "title": "Empieza gratis. Paga por escritorio.",
       "free": {
         "name": "Gratis",
         "price": "${price}",
@@ -542,8 +413,8 @@
         "api": "Acceso a la API",
         "fresh": "Arranca limpio en cada sesión",
         "snapshots": "Sin snapshots",
-        "factor": "Sin Factor",
-        "cta": "Probá un escritorio gratis"
+        "factor": "Sin el agente de IA integrado",
+        "cta": "Prueba un escritorio gratis"
       },
       "paid": {
         "name": "Planes de pago",
@@ -552,7 +423,7 @@
         "time": "Sin límite de tiempo por sesión",
         "storage": "Almacenamiento persistente y snapshots",
         "specs": "Hasta {vcpu} vCPU · {ram} GB de RAM",
-        "factor": "Factor, con créditos de IA mensuales",
+        "factor": "Agente de IA integrado, con créditos de IA mensuales",
         "cta": "Comparar planes"
       }
     },
@@ -561,27 +432,27 @@
       "items": [
         {
           "q": "¿Qué tan aislado está un escritorio?",
-          "a": "Cada escritorio corre en su propio entorno aislado, con su propia red y su propio almacenamiento, cifrado con claves creadas para esa sesión. Tu agente llega a internet y a lo que instales ahí, no a tu notebook ni a los archivos de tus otros escritorios."
+          "a": "Cada escritorio corre en su propio entorno aislado, con su propia red y su propio almacenamiento, cifrado con claves creadas para esa sesión. Tu agente llega a internet y a lo que instales ahí, no a tu notebook ni a los archivos de tus otros escritorios. La pantalla y lo que escribes viajan por nuestros servidores hasta tu navegador, cifrados en tránsito."
         },
         {
           "q": "¿Puedo usar mi propio framework de agentes?",
-          "a": "Sí. Funciona todo lo que corre en Linux: tu propio código, frameworks de agentes open source, scripts de automatización del navegador. Instalalo dentro del escritorio con acceso root, o dejá tu agente afuera y manejá el escritorio por la API."
+          "a": "Sí. Funciona todo lo que corre en Linux: tu propio código, frameworks de agentes open source, scripts de automatización del navegador. Instálalo dentro del escritorio con acceso root, o deja tu agente afuera y maneja el escritorio por la API."
         },
         {
           "q": "¿Qué pasa con los archivos cuando termina una ejecución?",
-          "a": "En el nivel gratis, cada sesión arranca limpia y no se guarda nada. Los planes de pago conservan el almacenamiento del escritorio entre sesiones, y los snapshots guardan un escritorio que podés arrancar una y otra vez."
+          "a": "En el nivel gratis, cada sesión arranca limpia y no se guarda nada. Los planes de pago conservan el almacenamiento del escritorio entre sesiones, y los snapshots guardan un escritorio que puedes arrancar una y otra vez."
         },
         {
           "q": "¿Una persona puede tomar el control a mitad de una ejecución?",
-          "a": "Sí. Abrí el escritorio en tu navegador y tenés tu propio cursor y teclado al lado de los de tu agente. Hacé ese paso y dejá que el agente siga. Tus compañeros también pueden sumarse al mismo escritorio."
+          "a": "Sí. Abre el escritorio en tu navegador y tienes tu propio cursor y teclado al lado de los de tu agente. Haz ese paso y deja que el agente siga. Tus compañeros también pueden sumarse al mismo escritorio."
         },
         {
           "q": "¿Cómo corro agentes en paralelo?",
-          "a": "Sacale un snapshot a un escritorio configurado y arrancá un clon por tarea desde la API. Cada clon es su propio escritorio, y podés correr a la vez tantos como escritorios tengas en tu cuenta."
+          "a": "Sácale un snapshot a un escritorio configurado y inicia un clon por tarea desde la API. Cada clon es su propio escritorio, y puedes correr a la vez tantos como escritorios tengas en tu cuenta."
         },
         {
           "q": "¿Cuánto cuesta?",
-          "a": "El nivel gratis te da sesiones cortas con acceso a la API, sin costo. Los planes de pago se cobran por escritorio y suman almacenamiento persistente, snapshots, sesiones sin límite de tiempo y Factor. Los planes están más arriba."
+          "a": "El nivel gratis te da sesiones cortas con acceso a la API, sin costo. Los planes de pago se cobran por escritorio y suman almacenamiento persistente, snapshots, sesiones sin límite de tiempo y un agente de IA integrado. Los planes están más arriba."
         },
         {
           "q": "¿Qué agentes funcionan con Cyqle?",
@@ -589,7 +460,7 @@
         },
         {
           "q": "¿Qué puede hacer la clave de mi agente?",
-          "a": "Puede iniciar, despertar y manejar tus escritorios: ejecutar comandos, ver la pantalla, escribir, hacer clic, navegar y mover archivos. No puede tocar la facturación, lo que compartís ni tu cuenta, y solo puede borrar los escritorios que creó. Desconectala cuando quieras desde la app."
+          "a": "Puede iniciar, despertar y manejar tus escritorios: ejecutar comandos, ver la pantalla, escribir, hacer clic, navegar y mover archivos. No puede tocar la facturación, lo que compartes ni tu cuenta, y solo puede borrar los escritorios que creó. Desconéctala cuando quieras desde la app."
         },
         {
           "q": "¿Puedo conectar un agente en el plan gratuito?",
@@ -599,22 +470,22 @@
     },
     "finalCta": {
       "title": "Dale a tu agente su propia computadora",
-      "description": "Arrancá un escritorio e instalá tu agente. El nivel gratis no pide tarjeta de crédito.",
-      "button": "Probá un escritorio gratis",
+      "description": "Inicia un escritorio e instala tu agente. El nivel gratis no pide tarjeta de crédito.",
+      "button": "Prueba un escritorio gratis",
       "note": "Planes de pago desde ${from} al mes por escritorio."
     },
     "worksWith": "Funciona con",
     "connect": {
       "eyebrow": "Un paso",
-      "title": "Conectá tu agente en un paso",
-      "description": "Elegí tu agente, registrate y copiá un comando. Cyqle se agrega a tu agente con una clave que solo maneja tus escritorios.",
+      "title": "Conecta tu agente en un paso",
+      "description": "Elige tu agente, regístrate y copia un comando. Cyqle se agrega a tu agente con una clave que solo maneja tus escritorios.",
       "keyNote": "Tu clave y tu región aparecen después de registrarte. La clave no puede cambiar la facturación ni tu cuenta.",
-      "cta": "Obtené tu comando",
+      "cta": "Obtén tu comando",
       "otherAgents": "¿Otro agente? Cyqle le da un prompt con el mismo acceso."
     }
   },
   "footer": {
-    "description": "El escritorio cloud P2P para colaboración multijugador y automatización con IA.",
+    "description": "La computadora en la nube de tu agente de IA. Mira cómo trabaja y toma el control cuando se atasca.",
     "product": {
       "title": "Producto",
       "features": "Qué hace",
@@ -634,7 +505,7 @@
     "company": {
       "title": "Empresa",
       "about": "Nosotros",
-      "careers": "Trabajá con nosotros",
+      "careers": "Trabaja con nosotros",
       "contact": "Contacto",
       "privacy": "Privacidad",
       "terms": "Términos"
@@ -652,7 +523,7 @@
   },
   "aboutPage": {
     "metaTitle": "Sobre Cyqle: por qué reconstruimos el escritorio para muchos usuarios",
-    "metaDescription": "Cyqle es un escritorio en la nube hecho para muchos usuarios simultáneos: personas y agentes de IA. Leé por qué rompimos el supuesto de una persona por computadora y qué hizo falta para lograrlo.",
+    "metaDescription": "Cyqle es un escritorio en la nube hecho para muchos usuarios simultáneos: personas y agentes de IA. Lee por qué rompimos el supuesto de una persona por computadora y qué hizo falta para lograrlo.",
     "hero": {
       "titleLine1": "Las computadoras se hicieron para <s>una sola persona</s>.",
       "titleLine2": "Nosotros hicimos una para <accent>muchas</accent>.",
@@ -670,7 +541,7 @@
       "solution": "Así que rompimos el supuesto."
     },
     "story": {
-      "badge": "Cómo llegamos acá",
+      "badge": "Cómo llegamos aquí",
       "title": "Creado por gente cansada de turnarse",
       "yearLabel": "2020",
       "paragraph1": "Somos desarrolladores. Vivimos cada versión del dolor de esta página: pair programming por pantalla compartida, entornos que se desvían, fallas de CI que nadie podía reproducir, operaciones en producción hechas por encima del hombro de alguien.",
@@ -681,14 +552,14 @@
     "humans": {
       "badge": "Para personas",
       "title": "Una máquina que todo tu equipo puede habitar",
-      "intro": "Un escritorio Linux completo, vivo en tu navegador en segundos. Compartí un enlace y tu equipo está adentro: cada persona con su propio cursor y teclado, todos actuando a la vez.",
+      "intro": "Un escritorio Linux completo, vivo en tu navegador en segundos. Comparte un enlace y tu equipo está adentro: cada persona con su propio cursor y teclado, todos actuando a la vez.",
       "items": [
         "Todos trabajan en simultáneo: sin turnos ni espectadores",
-        "Efímero por defecto: lo cerrás y desaparece, de forma demostrable",
-        "Sacá un snapshot de un escritorio configurado y reutilizalo para siempre",
-        "Pausá una sesión y la facturación se detiene; retomá exactamente donde quedaste",
-        "Grabá sesiones y reproducilas para revisiones, auditorías o capacitación",
-        "Usá el escritorio completo desde el teléfono, con gestos táctiles nativos"
+        "Efímero por defecto: lo cierras y desaparece, de forma demostrable",
+        "Saca un snapshot de un escritorio configurado y reutilízalo para siempre",
+        "Pausa una sesión y la facturación se detiene; retoma exactamente donde quedaste",
+        "Graba sesiones y reprodúcelas para revisiones, auditorías o capacitación",
+        "Usa el escritorio completo desde el teléfono, con gestos táctiles nativos"
       ],
       "note": "La colaboración está en todos los planes, incluido el gratuito. No es el upsell. Es la idea."
     },
@@ -696,12 +567,12 @@
       "badge": "Para agentes de IA",
       "title": "Resulta que los agentes necesitaban lo mismo",
       "paragraph1": "Un agente encerrado en un chat solo puede hablar del trabajo. Dale una computadora y puede hacerlo: abrir aplicaciones, ejecutar comandos, navegar, administrar archivos.",
-      "paragraph2": "En Cyqle, cada agente tiene un escritorio real. Arrancá una máquina limpia por ejecución. Configurá una vez, sacá un snapshot y clonalo para corridas en paralelo. Meté escritorios precalentados en tus pipelines de CI. Tiralo todo abajo cuando el trabajo termina.",
-      "paragraph3": "Y como el escritorio es multijugador, el agente es un usuario más en la máquina. Ves su cursor moverse en tiempo real. Si se traba, agarrás tu propio cursor y tomás el control: misma sesión, sin ceremonia.",
+      "paragraph2": "En Cyqle, cada agente tiene un escritorio real. Inicia una máquina limpia por ejecución. Configura una vez, saca un snapshot y clónalo para corridas en paralelo. Usa escritorios precalentados en tus pipelines de CI. Elimínalo todo cuando el trabajo termina.",
+      "paragraph3": "Y como el escritorio es multijugador, el agente es un usuario más en la máquina. Ves su cursor moverse en tiempo real. Si se atasca, usas tu propio cursor y tomas el control: misma sesión, sin ceremonia.",
       "proof": "Hay equipos que ya usan así a Factor, nuestro agente propio, y que traen sus propios agentes también.",
       "demo": {
         "agentLabel": "agente",
-        "humanLabel": "vos",
+        "humanLabel": "tú",
         "takeover": "tomaste el control · misma sesión"
       }
     },
@@ -720,16 +591,6 @@
           "built": "Dispositivos de entrada reales para cada participante, inyectados a nivel del sistema operativo"
         },
         {
-          "layer": "Transporte",
-          "shortcut": "Un servidor de relevo en medio de cada sesión",
-          "built": "Streaming de sesiones peer-to-peer, sin ningún servidor en el camino de tus datos"
-        },
-        {
-          "layer": "Borrado",
-          "shortcut": "Un botón de eliminar y una promesa",
-          "built": "Cada sesión cifrada con su propia clave, destruida al cerrar: borrado criptográfico"
-        },
-        {
           "layer": "Aislamiento",
           "shortcut": "Un aislamiento que la propia sesión se impone",
           "built": "Aislamiento hermético alrededor de cada escritorio, impuesto fuera del alcance de la sesión"
@@ -745,16 +606,16 @@
     },
     "principles": {
       "badge": "En qué creemos",
-      "title": "Tu sesión es tuya. De forma demostrable.",
+      "title": "Tu escritorio es tuyo.",
       "items": [
-        "Efímero por defecto. Cuando una sesión se cierra, su clave se destruye y los datos se vuelven irrecuperables: para atacantes y para nosotros.",
-        "Conocimiento cero, en sentido literal: no podemos ver dentro de tu sesión.",
-        "La persistencia es una decisión tuya, cifrada de punta a punta. Nunca un default que activamos en silencio.",
+        "Aislado por defecto. Cada escritorio tiene su propia red y su propio almacenamiento, cifrado con una clave creada para él.",
+        "Claros sobre el camino: la pantalla y lo que escribes pasan por nuestros servidores, cifrados en tránsito.",
+        "Los escritorios de pago conservan sus archivos entre sesiones, cifrados en reposo.",
         "Todos los usuarios son iguales en la máquina: humano o agente, plan gratuito o pago."
       ],
       "erasure": {
         "running": "cifrada · en ejecución",
-        "destroyed": "clave destruida · irrecuperable"
+        "destroyed": "escritorio eliminado"
       }
     },
     "vision": {
@@ -769,9 +630,9 @@
       ]
     },
     "cta": {
-      "title": "Miralo con tus propios ojos",
-      "description": "Un escritorio en segundos. Invitá a alguien del equipo, o mandá un agente.\nPlan gratis. Sin tarjeta.",
-      "button": "Arrancá un escritorio gratis"
+      "title": "Míralo con tus propios ojos",
+      "description": "Un escritorio en segundos. Invita a alguien del equipo, o manda un agente.\nPlan gratis. Sin tarjeta.",
+      "button": "Inicia un escritorio gratis"
     }
   },
   "privacyPolicy": {
@@ -870,7 +731,7 @@
           },
           "allocation": {
             "title": "Asignación de sesiones:",
-            "description": "Un balanceador de carga automatizado asigna su sesión a nodos de infraestructura disponibles según la capacidad actual, proximidad geográfica y prioridad del nivel de suscripción."
+            "description": "Un balanceador de carga automatizado asigna su sesión a nodos de infraestructura disponibles según la capacidad actual y la proximidad geográfica."
           },
           "abuse": {
             "title": "Detección de abuso:",
@@ -903,7 +764,7 @@
         },
         "accountability": {
           "title": "Su control sobre la ubicación de datos",
-          "description": "Si bien no podemos garantizar la ruta geográfica exacta de los datos enrutados P2P, puede controlar dónde se almacenan sus datos de sesión persistentes seleccionando su región preferida de centro de datos en la configuración de su cuenta (disponible para usuarios de nivel Pro y Power)."
+          "description": "No podemos garantizar la ruta geográfica exacta de los datos enrutados P2P; las salvaguardas anteriores se aplican a cada transferencia."
         }
       },
       "retention": {
@@ -919,7 +780,7 @@
         },
         "persistent": {
           "title": "Sesiones persistentes (opcional, solo niveles pagados)",
-          "description": "Si habilita la persistencia (disponible en niveles Lite, Pro y Power), sus datos de sesión se retienen de la siguiente manera:",
+          "description": "Si habilita la persistencia (disponible en los planes de pago), sus datos de sesión se retienen de la siguiente manera:",
           "item1": "Duración de Almacenamiento: Los datos persistentes se retienen durante la duración especificada por su nivel de suscripción (por ejemplo, 30 días para Lite, 90 días para Pro)",
           "item2": "Almacenamiento Cifrado: Los datos persistentes se almacenan en almacenamiento de bloques cifrado con claves de cifrado únicas por usuario gestionadas a través de AWS KMS",
           "item3": "Eliminación Manual: Puede eliminar manualmente sesiones persistentes en cualquier momento a través de su panel de control"
@@ -972,7 +833,6 @@
           "item1": "Cifrado: Todos los datos se cifran en tránsito (TLS 1.3) y en reposo (AES-256)",
           "item2": "Aislamiento: Cada sesión se ejecuta en un entorno aislado con estricto aislamiento de procesos y sistema de archivos (ver SESSION_ENVIRONMENT.md)",
           "item3": "Controles de Acceso: Controles de acceso basados en roles (RBAC) limitan el acceso de empleados a datos de producción",
-          "item4": "Auditorías de Seguridad: Realizamos auditorías de seguridad anuales de terceros y pruebas de penetración",
           "item5": "Respuesta a Incidentes: Mantenemos un equipo de respuesta a incidentes 24/7 para eventos de seguridad"
         },
         "breach": {
@@ -1224,11 +1084,11 @@
           "title": "Niveles de suscripción",
           "free": {
             "name": "Nivel Gratuito:",
-            "description": "Proporciona acceso limitado con límites de sesión de 60 minutos, 1 vCPU, 1 GB RAM, sin persistencia, acceso a cola de baja prioridad y acceso a snapshots públicos. La creación de snapshots no está disponible en este nivel. Destinado solo a fines de evaluación."
+            "description": "Proporciona acceso limitado con límites de sesión de 60 minutos, 1 vCPU, 1 GB RAM, sin persistencia y acceso a snapshots públicos. La creación de snapshots no está disponible en este nivel. Destinado solo a fines de evaluación."
           },
           "paid": {
-            "name": "Niveles de Pago (Lite, Pro, Power):",
-            "description": "Ofrecen duraciones de sesión extendidas o ilimitadas, recursos computacionales aumentados, almacenamiento persistente con períodos de retención, acceso a cola de alta prioridad, acceso API, acceso a snapshots públicos y creación de snapshots (los límites varían según el nivel). Los créditos se consumen según el tiempo de uso activo. Los niveles de pago incluyen además una asignación de créditos para uso de IA específica de cada nivel, en cualquier modelo de facturación."
+            "name": "Planes de pago (Lite, Pro):",
+            "description": "Ofrecen duraciones de sesión extendidas o ilimitadas, recursos computacionales aumentados, almacenamiento persistente con períodos de retención, acceso API, acceso a snapshots públicos y creación de snapshots (los límites varían según el nivel). Los créditos se consumen según el tiempo de uso activo. Los niveles de pago incluyen además una asignación de créditos para uso de IA específica de cada nivel, en cualquier modelo de facturación."
           }
         },
         "billing": {
@@ -1300,7 +1160,7 @@
         },
         "dataRetention": {
           "title": "Retención y eliminación de datos",
-          "description": "Por defecto, todas las sesiones son efímeras - los datos se eliminan permanentemente al terminar la sesión y no se pueden recuperar. Los niveles de pago (Lite, Pro, Power) incluyen la opción de habilitar persistencia. Cuando elige persistir una sesión, sus datos se retienen en almacenamiento seguro según el período de retención y los límites de almacenamiento de su nivel de suscripción. Las sesiones del nivel gratuito son siempre efímeras sin opción de persistencia. Después de que expire el período de retención, o tras la terminación de la cuenta, todos los datos persistentes se eliminan permanentemente. Cyqle no es responsable de la pérdida de datos debido a la eliminación según estas políticas."
+          "description": "Por defecto, todas las sesiones son efímeras - los datos se eliminan permanentemente al terminar la sesión y no se pueden recuperar. Los niveles de pago (Lite, Pro) incluyen la opción de habilitar persistencia. Cuando elige persistir una sesión, sus datos se retienen en almacenamiento seguro según el período de retención y los límites de almacenamiento de su nivel de suscripción. Las sesiones del nivel gratuito son siempre efímeras sin opción de persistencia. Después de que expire el período de retención, o tras la terminación de la cuenta, todos los datos persistentes se eliminan permanentemente. Cyqle no es responsable de la pérdida de datos debido a la eliminación según estas políticas."
         }
       },
       "termination": {

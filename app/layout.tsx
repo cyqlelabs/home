@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   category: 'technology',
   formatDetection,
   alternates: {
-    canonical: '/',
+    canonical: '/en/',
     languages: languageAlternates,
   },
   icons: siteIcons,

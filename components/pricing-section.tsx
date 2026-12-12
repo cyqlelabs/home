@@ -181,13 +181,6 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
                   : 'hover:border-gray-700'
               }`}
             >
-              {plan === 'lite' && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                  <Badge className="bg-[#FF7600] text-white hover:bg-[#FF7600]/90">
-                    {t('popular')}
-                  </Badge>
-                </div>
-              )}
               <CardHeader>
                 <CardTitle className="text-2xl text-white">{t(`plans.${plan}.name`)}</CardTitle>
                 <CardDescription className="text-gray-400">

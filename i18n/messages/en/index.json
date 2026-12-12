@@ -1,121 +1,17 @@
 {
   "metadata": {
-    "title": "The P2P Cloud Desktop for Instant Collaboration",
-    "description": "A persistent cloud computer for instant team collaboration. Build, test, and automate together with AI-powered workflows. Try it free."
+    "title": "Your AI Agent's Own Cloud Computer",
+    "description": "Give Claude Code, Codex or any AI agent its own cloud desktop, away from your laptop. Watch it work live and take over at a login or 2FA code. Free to start, no card."
   },
   "navbar": {
     "features": "Features",
-    "useCases": "Use Cases",
-    "factor": "Factor",
     "pricing": "Pricing",
     "api": "API",
     "about": "About",
     "tryForFree": "Try for Free",
     "logIn": "Log in",
     "changeLanguage": "Change language",
-    "agents": "Agents"
-  },
-  "hero": {
-    "title": "A Cloud Desktop You Actually Share",
-    "titlePhrase1": "Your Cloud Desktop",
-    "titlePhrase2": "Your Shared Workspace",
-    "titlePhrase3": "Your Team Computer",
-    "descriptionLine1": "Spin up in seconds.",
-    "descriptionLine2": "Invite your team.",
-    "descriptionLine3": "Everyone drives.",
-    "getStarted": "Get Started",
-    "trialInfo": "Free tier available. No credit card required.",
-    "powerOnLabel": "Power On — It's Free",
-    "moreInfo": "More Info"
-  },
-  "features": {
-    "title": "A Full Desktop, Reimagined",
-    "multiplayerDesktop": {
-      "title": "True Multiplayer Desktop",
-      "description": "**Multiple cursors, multiple keyboards**, real-time control. Every team member drives the desktop simultaneously through **P2P streaming**. **Built-in video calls**, **instant file drops**, and shared sessions—no more 'can you see my screen?'"
-    },
-    "ephemeralEnvironments": {
-      "title": "Instant Ephemeral Environments",
-      "description": "Spin up configured desktops in seconds. Default to **ephemeral**, persist when needed, or clone from **snapshots**. **Pin** your go-to setup to keep it **pre-warmed** for zero-cold-start access, or **pause** a session to freeze it in place and resume right where you left off."
-    },
-    "unrestrictedAccess": {
-      "title": "Unrestricted Access & Control",
-      "description": "**Full root access** to install anything. **Programmatic API** for automation—drop **pre-warmed desktops into CI/CD pipelines**, spun up in seconds and driven remotely. It's your machine—configure it, script it, control it however you need."
-    },
-    "workflowAutomation": {
-      "title": "AI Workflow Automation",
-      "description": "Record browser workflows once, replay them forever. Delegate repetitive web tasks to **AI agents** so you focus on what matters."
-    },
-    "zeroKnowledgeSecurity": {
-      "title": "Zero-Knowledge Security",
-      "description": "Your filesystem is **encrypted** with unique session keys. When you close an ephemeral session, the data is **cryptographically erased**—we couldn't recover it even if we wanted to."
-    },
-    "mobileAccess": {
-      "title": "Native Mobile Experience",
-      "description": "Full desktop access from your phone or tablet with **native touch gestures**—**pinch to resize windows, drag to move them, swipe to navigate**. Fix bugs on the train, review code during meetings, check logs during incidents. Your powerful desktop adapts to your thumbs."
-    }
-  },
-  "useCases": {
-    "title": "Your Workspace for Every Workflow",
-    "engineering": {
-      "title": "Build & Debug Together",
-      "description": "Pair program in a persistent cloud environment. Reproduce bugs in a shared sandbox and pull devs into your session to debug instantly."
-    },
-    "aiAgents": {
-      "title": "AI Agent Workspace",
-      "description": "Let your agents drive a real Linux desktop — or delegate to Factor, the agent built in. Snapshot once, clone for parallel runs—and have a human jump into the same session whenever the agent needs help."
-    },
-    "customerSupport": {
-      "title": "Collaborative Support",
-      "description": "Don't just tell customers what to do—show them. Launch a shared session to automate complex web onboarding flows or guide users through issues in real-time."
-    },
-    "operations": {
-      "title": "Secure Operations",
-      "description": "Access internal tools and dashboards from a secure, isolated cloud desktop without exposing local networks."
-    },
-    "admin": {
-      "title": "Virtual Office",
-      "description": "Collaborate on sheets, docs, and admin tasks in a shared desktop. Modify multiple windows simultaneously during calls."
-    }
-  },
-  "aiSection": {
-    "title": "Meet Factor",
-    "description": "Cyqle isn't just a desktop. It's an automation platform — with a resident AI agent, and room for your own.",
-    "byo": {
-      "title": "Bring your own agents",
-      "description": "Every desktop is a real computer under your control. Run your own agents, architectures, and tools — whatever works at a desktop works here.",
-      "learnMore": "See the agent sandbox"
-    },
-    "inHouse": {
-      "title": "Factor — the agent with its own cursor",
-      "description": "Cyqle's co-driving AI agent works right beside you, on your desktop. You watch every click live, step in anytime, and hand control back just as easily.",
-      "items": [
-        "Give it a task and watch it work, click by click",
-        "Full desktop reach: apps, files, terminal, browser",
-        "Interrupt, correct, resume — you keep the final click",
-        "Prepaid AI credits — runs stop, they never surprise-bill"
-      ],
-      "learnMore": "Meet Factor"
-    },
-    "cta": "Try It Free"
-  },
-  "apiTeaser": {
-    "eyebrow": "REST API for AI agents",
-    "title": "One POST. A real computer.",
-    "description": "Every Cyqle desktop is a REST endpoint. Authenticate, boot a session, drive it, snapshot it, shut it down. All over HTTP.",
-    "bullets": [
-      "Bearer token auth. OpenAPI 3.0 spec that maps cleanly to any client.",
-      "Drive windows, shell, browser, files, and screenshots as primitives.",
-      "Snapshot configured desktops, clone thousands for parallel agent runs."
-    ],
-    "codeLabel": "boot a session",
-    "cta": "See the API docs"
-  },
-  "cta": {
-    "title": "One Link. One Desktop. Whole Team Inside.",
-    "description": "One invite link. Everyone on your team is in the same desktop, with their own cursor, in under 10 seconds.",
-    "startTrial": "Get Started Now",
-    "trialInfo": "60-minute free sessions. No credit card required."
+    "howItWorks": "How it works"
   },
   "pricing": {
     "title": "Pricing That Scales With You",
@@ -125,7 +21,6 @@
     "credit": "/credit",
     "monthlyLabel": "Monthly",
     "payAsYouGoLabel": "Pay as You Go",
-    "popular": "Most Popular",
     "billingLegend": "Billed daily for actual usage",
     "perDesktop": "per desktop",
     "plans": {
@@ -136,7 +31,6 @@
           "time": "{minutes} Minute Session Limit",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "Up to {mbps}mb/s bandwidth",
-          "priority": "Low Priority Queue",
           "persistence": "No Persistence",
           "snapshots": "Public Snapshots"
         },
@@ -149,11 +43,10 @@
           "time": "Unlimited Session Time",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "{mbps}mb/s bandwidth",
-          "priority": "Standard Priority",
           "persistence": "{gb} GB persistence",
           "snapshots": "Snapshot Creation",
           "api": "API Access",
-          "aiAgent": "Factor AI Agent",
+          "aiAgent": "Built-in AI Agent",
           "aiCredits": "{credits} credits / month"
         },
         "cta": "Get Started"
@@ -165,11 +58,10 @@
           "time": "Unlimited Session Time",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "{mbps}mb/s bandwidth",
-          "priority": "High Priority Queue",
           "persistence": "{gb} GB persistence",
           "snapshots": "Snapshot Creation",
           "api": "API Access",
-          "aiAgent": "Factor AI Agent",
+          "aiAgent": "Built-in AI Agent",
           "aiCredits": "{credits} credits / month"
         },
         "cta": "Go Pro"
@@ -196,10 +88,10 @@
       }
     },
     "creditEqualsHours": "1 credit = {hours} hrs of desktop time",
-    "aiCreditsTooltip": "Monthly credits for Factor, Cyqle's AI agent. Top up anytime with credit packs.",
+    "aiCreditsTooltip": "Monthly credits for Cyqle's built-in AI agent. Top up anytime with credit packs.",
     "creditPacks": {
-      "title": "Credit packs for Factor",
-      "description": "Every paid plan includes AI credits for Factor, Cyqle's built-in AI agent. Top up when you need more.",
+      "title": "AI credit packs",
+      "description": "Every paid plan includes AI credits for Cyqle's built-in AI agent. Top up when you need more.",
       "bestValue": "Best value",
       "packs": {
         "starter": {
@@ -233,21 +125,6 @@
       "successDescription": "We'll get back to you very soon with a tailored pricing plan.",
       "errorMessage": "Something went wrong. Please try again.",
       "close": "Close"
-    }
-  },
-  "howItWorks": {
-    "title": "Up and Running in Seconds",
-    "step1": {
-      "title": "Launch",
-      "description": "Click to start. Your full Linux desktop is live in your browser in seconds. No install, no config."
-    },
-    "step2": {
-      "title": "Invite",
-      "description": "Share one link. Your whole team joins instantly — everyone gets their own cursor and keyboard."
-    },
-    "step3": {
-      "title": "Work Together",
-      "description": "Type, click, and navigate simultaneously on the same desktop. Fix bugs together. Ship faster."
     }
   },
   "factorPage": {
@@ -365,11 +242,11 @@
     "metaDescription": "Give each AI agent its own isolated Linux desktop in the cloud, with a real browser, root access, snapshots, and a REST API. Watch every click and take over when it gets stuck. Free tier available.",
     "hero": {
       "eyebrow": "For developers running AI agents",
-      "title": "A <box>sandbox</box> for your AI agents",
-      "subtitle": "Give every agent its own isolated Linux desktop in the cloud, with a real browser, root access, and an API. Watch it work, and take the controls when it gets stuck.",
-      "ctaPrimary": "Connect your agent",
+      "title": "Your agent's own <box>computer</box>",
+      "subtitle": "A cloud desktop where Claude Code, Codex, OpenClaw or Hermes works away from your laptop. Watch it live, and step in when it gets stuck at a login.",
+      "ctaPrimary": "Connect your agent, free",
       "ctaSecondary": "See the API",
-      "note": "Free tier: {minutes}-minute sessions, no credit card."
+      "note": "Free plan: {minutes} minutes a day. No card needed."
     },
     "demo": {
       "summary": "Animation: an AI agent signs in to a supplier portal inside an isolated Cyqle desktop and stops at a verification code. A person types the code with their own cursor and hands back. The agent exports a file, and the same snapshot then boots three runs in parallel.",
@@ -525,12 +402,6 @@
         }
       ]
     },
-    "factor": {
-      "eyebrow": "Included in every paid desktop",
-      "title": "Rather not build the agent yourself?",
-      "description": "Factor, Cyqle's co-driving AI agent, works in the same desktops. Describe the task in plain words and watch it work at its own cursor.",
-      "link": "Meet Factor"
-    },
     "pricing": {
       "title": "Start free. Pay per desktop.",
       "free": {
@@ -542,7 +413,7 @@
         "api": "API access",
         "fresh": "Starts clean every session",
         "snapshots": "No snapshots",
-        "factor": "Factor not included",
+        "factor": "Built-in AI agent not included",
         "cta": "Start a free desktop"
       },
       "paid": {
@@ -552,7 +423,7 @@
         "time": "No session time limit",
         "storage": "Persistent storage and snapshots",
         "specs": "Up to {vcpu} vCPU · {ram} GB RAM",
-        "factor": "Factor, with monthly AI credits",
+        "factor": "Built-in AI agent, with monthly AI credits",
         "cta": "Compare plans"
       }
     },
@@ -561,7 +432,7 @@
       "items": [
         {
           "q": "How isolated is a desktop?",
-          "a": "Each desktop runs in its own isolated environment, with its own network and its own storage, encrypted with keys created for that session. Your agent can reach the internet and whatever you install there, not your laptop or the files on your other desktops."
+          "a": "Each desktop runs in its own isolated environment, with its own network and its own storage, encrypted with keys created for that session. Your agent can reach the internet and whatever you install there, not your laptop or the files on your other desktops. The screen and your input travel through our servers to your browser, encrypted in transit."
         },
         {
           "q": "Can I bring my own agent framework?",
@@ -581,7 +452,7 @@
         },
         {
           "q": "What does it cost?",
-          "a": "The free tier gives you short sessions with API access, at no cost. Paid plans are billed per desktop and add persistent storage, snapshots, unlimited session time, and Factor. The plans are listed above."
+          "a": "The free tier gives you short sessions with API access, at no cost. Paid plans are billed per desktop and add persistent storage, snapshots, unlimited session time, and a built-in AI agent. The plans are listed above."
         },
         {
           "q": "Which agents work with Cyqle?",
@@ -614,7 +485,7 @@
     }
   },
   "footer": {
-    "description": "The P2P cloud desktop for multiplayer collaboration and AI automation.",
+    "description": "Your AI agent's own cloud computer. Watch it work and take over when it gets stuck.",
     "product": {
       "title": "Product",
       "features": "Features",
@@ -720,16 +591,6 @@
           "built": "Real input devices for every participant, injected at the operating-system level"
         },
         {
-          "layer": "Transport",
-          "shortcut": "A relay server in the middle of every session",
-          "built": "Peer-to-peer session streaming — no server in your data path"
-        },
-        {
-          "layer": "Erasure",
-          "shortcut": "A delete button and a promise",
-          "built": "Every session encrypted with its own key, destroyed on close — cryptographic erasure"
-        },
-        {
           "layer": "Isolation",
           "shortcut": "Isolation the session enforces on itself",
           "built": "Airtight isolation around every desktop, enforced beyond the session's reach"
@@ -745,16 +606,16 @@
     },
     "principles": {
       "badge": "What We Believe",
-      "title": "Your session is yours. Provably.",
+      "title": "Your desktop is yours.",
       "items": [
-        "Ephemeral by default. When a session closes, its key is destroyed and the data becomes unrecoverable — by attackers, and by us.",
-        "Zero knowledge, meant literally: we can't see inside your session.",
-        "Persistence is a choice you make, encrypted end to end. Never a default we quietly flip.",
+        "Isolated by default. Every desktop gets its own network and its own storage, encrypted with a key made for it.",
+        "Plain about the path: the screen and your input pass through our servers, encrypted in transit.",
+        "Paid desktops keep their files between sessions, encrypted at rest.",
         "Every user is equal on the machine — human or agent, free tier or paid."
       ],
       "erasure": {
         "running": "encrypted · running",
-        "destroyed": "key destroyed · unrecoverable"
+        "destroyed": "desktop deleted"
       }
     },
     "vision": {
@@ -870,7 +731,7 @@
           },
           "allocation": {
             "title": "Session Allocation:",
-            "description": "An automated load balancer allocates your session to available infrastructure nodes based on current capacity, geographic proximity, and subscription tier priority."
+            "description": "An automated load balancer allocates your session to available infrastructure nodes based on current capacity and geographic proximity."
           },
           "abuse": {
             "title": "Abuse Detection:",
@@ -903,7 +764,7 @@
         },
         "accountability": {
           "title": "Your Control Over Data Location",
-          "description": "While we cannot guarantee the exact geographic path of P2P-routed data, you can control where your persistent session data is stored by selecting your preferred data center region in your account settings (available for Pro and Power tier users)."
+          "description": "We cannot guarantee the exact geographic path of P2P-routed data; the safeguards above apply to every transfer."
         }
       },
       "retention": {
@@ -919,7 +780,7 @@
         },
         "persistent": {
           "title": "Persistent Sessions (Optional, Paid Tiers Only)",
-          "description": "If you enable persistence (available on Lite, Pro, and Power tiers), your session data is retained as follows:",
+          "description": "If you enable persistence (available on paid plans), your session data is retained as follows:",
           "item1": "Storage Duration: Persistent data is retained for the duration specified by your subscription tier (e.g., 30 days for Lite, 90 days for Pro)",
           "item2": "Encrypted Storage: Persistent data is stored in encrypted block storage with unique per-user encryption keys managed via AWS KMS",
           "item3": "Manual Deletion: You can manually delete persistent sessions at any time through your dashboard"
@@ -972,7 +833,6 @@
           "item1": "Encryption: All data is encrypted in transit (TLS 1.3) and at rest (AES-256)",
           "item2": "Isolation: Each session runs in a jailed environment with strict process and filesystem isolation (see SESSION_ENVIRONMENT.md)",
           "item3": "Access Controls: Role-based access controls (RBAC) limit employee access to production data",
-          "item4": "Security Audits: We conduct annual third-party security audits and penetration testing",
           "item5": "Incident Response: We maintain a 24/7 incident response team for security events"
         },
         "breach": {
@@ -1224,11 +1084,11 @@
           "title": "Subscription Tiers",
           "free": {
             "name": "Free Tier:",
-            "description": "Provides limited access with 60-minute session limits, 1 vCPU, 1 GB RAM, no persistence, low priority queue access, and access to public snapshots. Snapshot creation is not available on this tier. Intended for evaluation purposes only."
+            "description": "Provides limited access with 60-minute session limits, 1 vCPU, 1 GB RAM, no persistence, and access to public snapshots. Snapshot creation is not available on this tier. Intended for evaluation purposes only."
           },
           "paid": {
-            "name": "Paid Tiers (Lite, Pro, Power Tiers):",
-            "description": "Offer extended or unlimited session durations, increased computational resources, persistent storage with retention periods, high-priority queue access, API access, access to public snapshots, and snapshot creation (limits vary by tier). Credits are consumed based on active usage time. Paid tiers additionally include a tier-specific allocation of credits for AI usage, on any billing model."
+            "name": "Paid Plans (Lite, Pro):",
+            "description": "Offer extended or unlimited session durations, increased computational resources, persistent storage with retention periods, API access, access to public snapshots, and snapshot creation (limits vary by tier). Credits are consumed based on active usage time. Paid tiers additionally include a tier-specific allocation of credits for AI usage, on any billing model."
           }
         },
         "billing": {
@@ -1300,7 +1160,7 @@
         },
         "dataRetention": {
           "title": "Data Retention & Deletion",
-          "description": "By default, all sessions are ephemeral - data is permanently deleted upon session termination and cannot be recovered. Paid tiers (Lite, Pro, Power) include the option to enable persistence. When you choose to persist a session, your data is retained in secure storage according to your subscription tier's retention period and storage limits. Free tier sessions are always ephemeral with no persistence option. After the retention period expires, or upon account termination, all persistent data is permanently deleted. Cyqle is not responsible for data loss due to deletion according to these policies."
+          "description": "By default, all sessions are ephemeral - data is permanently deleted upon session termination and cannot be recovered. Paid plans (Lite, Pro) include the option to enable persistence. When you choose to persist a session, your data is retained in secure storage according to your subscription tier's retention period and storage limits. Free tier sessions are always ephemeral with no persistence option. After the retention period expires, or upon account termination, all persistent data is permanently deleted. Cyqle is not responsible for data loss due to deletion according to these policies."
         }
       },
       "termination": {

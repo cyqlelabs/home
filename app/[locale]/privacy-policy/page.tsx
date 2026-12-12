@@ -510,7 +510,6 @@ export default async function PrivacyPolicyPage({ params: { locale } }: Props) {
                     <li>{t('sections.security.measures.item1')}</li>
                     <li>{t('sections.security.measures.item2')}</li>
                     <li>{t('sections.security.measures.item3')}</li>
-                    <li>{t('sections.security.measures.item4')}</li>
                     <li>{t('sections.security.measures.item5')}</li>
                   </ul>
                 </div>

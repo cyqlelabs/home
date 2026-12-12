@@ -71,25 +71,11 @@ export default function Navbar() {
               {t('navbar.features')}
             </TrackedLink>
             <TrackedLink
-              href={getLink('useCases')}
-              trackingKey="navbarUseCases"
+              href={getLink('how')}
+              trackingKey="navbarHowItWorks"
               className="text-slate-300 hover:text-white transition-colors"
             >
-              {t('navbar.useCases')}
-            </TrackedLink>
-            <TrackedLink
-              href={`/${locale}/agents`}
-              trackingKey="navbarAgents"
-              className="text-slate-300 hover:text-white transition-colors"
-            >
-              {t('navbar.agents')}
-            </TrackedLink>
-            <TrackedLink
-              href={`/${locale}/factor`}
-              trackingKey="navbarFactor"
-              className="text-sky-400 hover:text-sky-300 transition-colors"
-            >
-              {t('navbar.factor')}
+              {t('navbar.howItWorks')}
             </TrackedLink>
             <TrackedLink
               href={getLink('pricing')}
@@ -134,7 +120,10 @@ export default function Navbar() {
               variant="outline"
               className="border-gray-700 text-gray-300 hover:bg-gray-800 hover:text-white hover:border-gray-600"
             >
-              <TrackedLink href="https://app.cyqle.in/signup" trackingKey="navbarTryForFree">
+              <TrackedLink
+                href="https://app.cyqle.in/signup?next=/agents"
+                trackingKey="navbarTryForFree"
+              >
                 {t('navbar.tryForFree')}
               </TrackedLink>
             </Button>
@@ -172,28 +161,12 @@ export default function Navbar() {
                 {t('navbar.features')}
               </TrackedLink>
               <TrackedLink
-                href={getLink('useCases')}
-                trackingKey="navbarUseCases"
+                href={getLink('how')}
+                trackingKey="navbarHowItWorks"
                 className="text-slate-300 hover:text-white transition-colors py-2"
                 onClick={closeMobileMenu}
               >
-                {t('navbar.useCases')}
-              </TrackedLink>
-              <TrackedLink
-                href={`/${locale}/agents`}
-                trackingKey="navbarAgents"
-                className="text-slate-300 hover:text-white transition-colors py-2"
-                onClick={closeMobileMenu}
-              >
-                {t('navbar.agents')}
-              </TrackedLink>
-              <TrackedLink
-                href={`/${locale}/factor`}
-                trackingKey="navbarFactor"
-                className="text-sky-400 hover:text-sky-300 transition-colors py-2"
-                onClick={closeMobileMenu}
-              >
-                {t('navbar.factor')}
+                {t('navbar.howItWorks')}
               </TrackedLink>
               <TrackedLink
                 href={getLink('pricing')}
@@ -229,7 +202,7 @@ export default function Navbar() {
                   className="w-full justify-center border-gray-700 text-gray-300 hover:bg-gray-800 hover:text-white hover:border-gray-600"
                 >
                   <TrackedLink
-                    href="https://app.cyqle.in/signup"
+                    href="https://app.cyqle.in/signup?next=/agents"
                     trackingKey="navbarTryForFree"
                     onClick={closeMobileMenu}
                   >

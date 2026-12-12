@@ -1,121 +1,17 @@
 {
   "metadata": {
-    "title": "Der P2P-Cloud-Desktop für sofortige Zusammenarbeit",
-    "description": "Ein persistenter Cloud-Computer für sofortige Team-Zusammenarbeit. Gemeinsam entwickeln, testen und automatisieren – mit KI-Workflows. Jetzt kostenlos testen."
+    "title": "Ein eigener Cloud-Computer für deinen KI-Agenten",
+    "description": "Gib Claude Code, Codex oder jedem anderen KI-Agenten einen eigenen Cloud-Desktop, fern von deinem Laptop. Sieh ihm live zu und übernimm bei einem Login oder 2FA-Code. Kostenlos starten, ohne Kreditkarte."
   },
   "navbar": {
     "features": "Features",
-    "useCases": "Anwendungsfälle",
-    "factor": "Factor",
     "pricing": "Preise",
     "api": "API",
     "about": "Über uns",
     "tryForFree": "Kostenlos testen",
     "logIn": "Anmelden",
     "changeLanguage": "Sprache ändern",
-    "agents": "Agenten"
-  },
-  "hero": {
-    "title": "Ein Cloud‑Desktop, den du wirklich teilen kannst",
-    "titlePhrase1": "Dein Cloud-Desktop",
-    "titlePhrase2": "Dein gemeinsamer Arbeitsbereich",
-    "titlePhrase3": "Der Computer deines Teams",
-    "descriptionLine1": "In Sekunden startklar.",
-    "descriptionLine2": "Team einladen.",
-    "descriptionLine3": "Alle steuern mit.",
-    "getStarted": "Loslegen",
-    "trialInfo": "Kostenloser Tarif verfügbar. Keine Kreditkarte erforderlich.",
-    "powerOnLabel": "Einschalten — kostenlos",
-    "moreInfo": "Mehr Infos"
-  },
-  "features": {
-    "title": "Ein vollwertiger Desktop, neu gedacht",
-    "multiplayerDesktop": {
-      "title": "Echter Multiplayer-Desktop",
-      "description": "**Mehrere Cursor, mehrere Tastaturen**, Steuerung in Echtzeit. Das ganze Team bedient den Desktop gleichzeitig per **P2P-Streaming**. **Integrierte Videoanrufe**, **sofortige Dateiübertragung** und geteilte Sessions – Schluss mit „Siehst du meinen Bildschirm?“"
-    },
-    "ephemeralEnvironments": {
-      "title": "Ephemere Umgebungen in Sekunden",
-      "description": "Starte konfigurierte Desktops in Sekunden. Standardmäßig **ephemer**, bei Bedarf persistent oder aus **Snapshots** geklont. **Pinne** dein Lieblings-Setup, um es **vorgewärmt** ohne Kaltstart bereitzuhalten, oder **pausiere** eine Session, um sie einzufrieren und genau dort weiterzumachen, wo du aufgehört hast."
-    },
-    "unrestrictedAccess": {
-      "title": "Uneingeschränkter Zugriff & Kontrolle",
-      "description": "**Voller Root-Zugriff**, um alles zu installieren. **Vollständige API** für Automatisierung – klinke **vorgewärmte Desktops in CI/CD-Pipelines** ein, in Sekunden hochgefahren und aus der Ferne gesteuert. Es ist deine Maschine – konfiguriere sie, skripte sie, steuere sie, wie du willst."
-    },
-    "workflowAutomation": {
-      "title": "KI-Workflow-Automatisierung",
-      "description": "Zeichne Browser-Workflows einmal auf und spiele sie beliebig oft ab. Delegiere repetitive Web-Aufgaben an **KI-Agenten** und konzentriere dich auf das Wesentliche."
-    },
-    "zeroKnowledgeSecurity": {
-      "title": "Zero-Knowledge-Sicherheit",
-      "description": "Dein Dateisystem wird mit einzigartigen Session-Schlüsseln **verschlüsselt**. Wenn du eine ephemere Session schließt, werden die Daten **kryptografisch gelöscht** – wir könnten sie nicht wiederherstellen, selbst wenn wir wollten."
-    },
-    "mobileAccess": {
-      "title": "Natives Mobile-Erlebnis",
-      "description": "Voller Desktop-Zugriff vom Smartphone oder Tablet mit **nativen Touch-Gesten** – **Fenster per Pinch skalieren, per Drag verschieben, per Swipe navigieren**. Behebe Bugs im Zug, reviewe Code im Meeting, prüfe Logs während eines Incidents. Dein leistungsstarker Desktop passt sich deinen Daumen an."
-    }
-  },
-  "useCases": {
-    "title": "Dein Workspace für jeden Workflow",
-    "engineering": {
-      "title": "Gemeinsam bauen & debuggen",
-      "description": "Pair Programming in einer persistenten Cloud-Umgebung. Reproduziere Bugs in einer geteilten Sandbox und hole Devs direkt in deine Session, um sofort zu debuggen."
-    },
-    "aiAgents": {
-      "title": "Workspace für KI-Agenten",
-      "description": "Lass deine Agenten einen echten Linux-Desktop steuern – oder delegiere an Factor, den eingebauten Agenten. Einmal snapshotten, für parallele Läufe klonen – und ein Mensch springt in dieselbe Session, wann immer der Agent Hilfe braucht."
-    },
-    "customerSupport": {
-      "title": "Kollaborativer Support",
-      "description": "Sag Kunden nicht nur, was sie tun sollen – zeig es ihnen. Starte eine geteilte Session, um komplexe Web-Onboarding-Flows zu automatisieren oder Nutzer in Echtzeit durch Probleme zu begleiten."
-    },
-    "operations": {
-      "title": "Sicherer Betrieb",
-      "description": "Greife über einen sicheren, isolierten Cloud-Desktop auf interne Tools und Dashboards zu, ohne lokale Netzwerke offenzulegen."
-    },
-    "admin": {
-      "title": "Virtuelles Büro",
-      "description": "Arbeite gemeinsam an Tabellen, Dokumenten und Admin-Aufgaben in einem geteilten Desktop. Bearbeite mehrere Fenster gleichzeitig – direkt im Call."
-    }
-  },
-  "aiSection": {
-    "title": "Lern Factor kennen",
-    "description": "Cyqle ist nicht nur ein Desktop, sondern eine Automatisierungsplattform – mit einem hauseigenen KI-Agenten und Platz für deine eigenen.",
-    "byo": {
-      "title": "Bring deine eigenen Agenten mit",
-      "description": "Jeder Desktop ist ein echter Computer unter deiner Kontrolle. Nutze deine eigenen Agenten, Architekturen und Tools – was auf einem Desktop läuft, läuft auch hier.",
-      "learnMore": "Zur Sandbox für Agenten"
-    },
-    "inHouse": {
-      "title": "Factor — der Agent mit eigenem Cursor",
-      "description": "Cyqles mitsteuernder KI-Agent arbeitet direkt neben dir auf deinem Desktop. Du siehst jeden Klick live, greifst jederzeit ein und gibst die Steuerung genauso leicht wieder ab.",
-      "items": [
-        "Gib ihm eine Aufgabe und sieh ihm bei der Arbeit zu – Klick für Klick",
-        "Voller Desktop-Zugriff: Apps, Dateien, Terminal, Browser",
-        "Unterbrechen, korrigieren, weiterlaufen lassen – der letzte Klick bleibt bei dir",
-        "Vorausbezahlte KI-Credits – Läufe stoppen, nie eine überraschende Rechnung"
-      ],
-      "learnMore": "Lern Factor kennen"
-    },
-    "cta": "Kostenlos ausprobieren"
-  },
-  "apiTeaser": {
-    "eyebrow": "REST API für KI-Agenten",
-    "title": "Ein POST. Ein echter Computer.",
-    "description": "Jeder Cyqle-Desktop ist ein REST-Endpoint. Authentifizieren, Session booten, steuern, snapshotten, herunterfahren. Alles über HTTP.",
-    "bullets": [
-      "Bearer-Token-Auth. OpenAPI-3.0-Spezifikation, die sauber auf jeden Client mappt.",
-      "Steuere Fenster, Shell, Browser, Dateien und Screenshots als Primitive.",
-      "Snapshotte konfigurierte Desktops, klone Tausende für parallele Agenten-Läufe."
-    ],
-    "codeLabel": "eine Session booten",
-    "cta": "Zur API-Dokumentation"
-  },
-  "cta": {
-    "title": "Ein Link. Ein Desktop. Das ganze Team drin.",
-    "description": "Ein Einladungslink. Dein ganzes Team ist im selben Desktop, mit eigenem Cursor, in unter 10 Sekunden.",
-    "startTrial": "Jetzt loslegen",
-    "trialInfo": "60 Minuten kostenlose Sessions. Keine Kreditkarte erforderlich."
+    "howItWorks": "So funktioniert's"
   },
   "pricing": {
     "title": "Ein Preismodell, das mit dir skaliert",
@@ -125,7 +21,6 @@
     "credit": "/Credit",
     "monthlyLabel": "Monatlich",
     "payAsYouGoLabel": "Pay as you go",
-    "popular": "Am beliebtesten",
     "billingLegend": "Tägliche Abrechnung nach tatsächlicher Nutzung",
     "perDesktop": "pro Desktop",
     "plans": {
@@ -136,7 +31,6 @@
           "time": "{minutes} Minuten Session-Limit",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "Bis zu {mbps}mb/s Bandbreite",
-          "priority": "Warteschlange mit niedriger Priorität",
           "persistence": "Keine Persistenz",
           "snapshots": "Öffentliche Snapshots"
         },
@@ -149,11 +43,10 @@
           "time": "Unbegrenzte Session-Zeit",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "{mbps}mb/s Bandbreite",
-          "priority": "Standard-Priorität",
           "persistence": "{gb} GB Persistenz",
           "snapshots": "Snapshot-Erstellung",
           "api": "API-Zugriff",
-          "aiAgent": "Factor KI-Agent",
+          "aiAgent": "Eingebauter KI-Agent",
           "aiCredits": "{credits} Credits / Monat"
         },
         "cta": "Loslegen"
@@ -165,11 +58,10 @@
           "time": "Unbegrenzte Session-Zeit",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "{mbps}mb/s Bandbreite",
-          "priority": "Warteschlange mit hoher Priorität",
           "persistence": "{gb} GB Persistenz",
           "snapshots": "Snapshot-Erstellung",
           "api": "API-Zugriff",
-          "aiAgent": "Factor KI-Agent",
+          "aiAgent": "Eingebauter KI-Agent",
           "aiCredits": "{credits} Credits / Monat"
         },
         "cta": "Hol dir Pro"
@@ -196,10 +88,10 @@
       }
     },
     "creditEqualsHours": "1 Credit = {hours} Std. Desktop-Zeit",
-    "aiCreditsTooltip": "Monatliche Credits für Factor, den KI-Agenten von Cyqle. Jederzeit mit Credit-Packs aufladen.",
+    "aiCreditsTooltip": "Monatliche Credits für den eingebauten KI-Agenten von Cyqle. Jederzeit mit Credit-Packs aufladen.",
     "creditPacks": {
-      "title": "Credit-Packs für Factor",
-      "description": "Jeder Bezahltarif enthält KI-Credits für Factor, den eingebauten KI-Agenten von Cyqle. Lade auf, wenn du mehr brauchst.",
+      "title": "KI-Credit-Packs",
+      "description": "Jeder Bezahltarif enthält KI-Credits für den eingebauten KI-Agenten von Cyqle. Lade auf, wenn du mehr brauchst.",
       "bestValue": "Bestes Preis-Leistungs-Verhältnis",
       "packs": {
         "starter": {
@@ -233,21 +125,6 @@
       "successDescription": "Wir melden uns in Kürze mit einem maßgeschneiderten Preisangebot bei dir.",
       "errorMessage": "Etwas ist schiefgelaufen. Bitte versuch es erneut.",
       "close": "Schließen"
-    }
-  },
-  "howItWorks": {
-    "title": "In Sekunden startklar",
-    "step1": {
-      "title": "Starten",
-      "description": "Ein Klick genügt. Dein vollwertiger Linux-Desktop läuft in Sekunden im Browser. Keine Installation, keine Konfiguration."
-    },
-    "step2": {
-      "title": "Einladen",
-      "description": "Teile einen Link. Dein ganzes Team ist sofort dabei — alle bekommen einen eigenen Cursor und eine eigene Tastatur."
-    },
-    "step3": {
-      "title": "Zusammenarbeiten",
-      "description": "Gleichzeitig tippen, klicken und navigieren — auf demselben Desktop. Bugs gemeinsam beheben. Schneller shippen."
     }
   },
   "factorPage": {
@@ -365,11 +242,11 @@
     "metaDescription": "Gib jedem KI-Agenten seinen eigenen isolierten Linux-Desktop in der Cloud, mit echtem Browser, Root-Zugriff, Snapshots und einer REST-API. Sieh jeden Klick und übernimm, wenn er hängen bleibt. Kostenloser Tarif verfügbar.",
     "hero": {
       "eyebrow": "Für Entwickler, die KI-Agenten betreiben",
-      "title": "Eine <box>Sandbox</box> für deine KI-Agenten",
-      "subtitle": "Gib jedem Agenten seinen eigenen isolierten Linux-Desktop in der Cloud, mit echtem Browser, Root-Zugriff und einer API. Sieh ihm bei der Arbeit zu und übernimm, wenn er hängen bleibt.",
-      "ctaPrimary": "Agent verbinden",
+      "title": "Ein eigener <box>Computer</box> für deinen Agenten",
+      "subtitle": "Ein Cloud-Desktop, auf dem Claude Code, Codex, OpenClaw oder Hermes fern von deinem Laptop arbeitet. Sieh live zu und übernimm, wenn er an einem Login hängen bleibt.",
+      "ctaPrimary": "Agent kostenlos verbinden",
       "ctaSecondary": "Zur API",
-      "note": "Kostenloser Tarif: {minutes}-Minuten-Sessions, keine Kreditkarte."
+      "note": "Kostenloser Tarif: {minutes} Minuten pro Tag. Keine Kreditkarte nötig."
     },
     "demo": {
       "summary": "Animation: Ein KI-Agent meldet sich in einem isolierten Cyqle-Desktop bei einem Lieferantenportal an und stoppt an einem Bestätigungscode. Eine Person gibt den Code mit ihrem eigenen Cursor ein und gibt die Kontrolle zurück. Der Agent exportiert eine Datei, danach startet derselbe Snapshot drei parallele Läufe.",
@@ -525,12 +402,6 @@
         }
       ]
     },
-    "factor": {
-      "eyebrow": "In jedem bezahlten Desktop enthalten",
-      "title": "Lieber keinen eigenen Agenten bauen?",
-      "description": "Factor, der mitsteuernde KI-Agent von Cyqle, arbeitet in denselben Desktops. Beschreibe die Aufgabe in deinen Worten und sieh ihm an seinem eigenen Cursor bei der Arbeit zu.",
-      "link": "Factor kennenlernen"
-    },
     "pricing": {
       "title": "Kostenlos starten. Pro Desktop zahlen.",
       "free": {
@@ -542,7 +413,7 @@
         "api": "API-Zugriff",
         "fresh": "Startet jede Session frisch",
         "snapshots": "Keine Snapshots",
-        "factor": "Ohne Factor",
+        "factor": "Ohne eingebauten KI-Agenten",
         "cta": "Kostenlosen Desktop starten"
       },
       "paid": {
@@ -552,7 +423,7 @@
         "time": "Kein Zeitlimit pro Session",
         "storage": "Dauerhafter Speicher und Snapshots",
         "specs": "Bis zu {vcpu} vCPU · {ram} GB RAM",
-        "factor": "Factor, mit monatlichen KI-Credits",
+        "factor": "Eingebauter KI-Agent mit monatlichen KI-Credits",
         "cta": "Tarife vergleichen"
       }
     },
@@ -561,7 +432,7 @@
       "items": [
         {
           "q": "Wie isoliert ist ein Desktop?",
-          "a": "Jeder Desktop läuft in seiner eigenen isolierten Umgebung, mit eigenem Netzwerk und eigenem Speicher, verschlüsselt mit Schlüsseln, die für diese Session erzeugt wurden. Dein Agent erreicht das Internet und alles, was du dort installierst, aber weder deinen Laptop noch die Dateien deiner anderen Desktops."
+          "a": "Jeder Desktop läuft in seiner eigenen isolierten Umgebung, mit eigenem Netzwerk und eigenem Speicher, verschlüsselt mit Schlüsseln, die für diese Session erzeugt wurden. Dein Agent erreicht das Internet und alles, was du dort installierst, aber weder deinen Laptop noch die Dateien deiner anderen Desktops. Bildschirm und Eingaben laufen verschlüsselt über unsere Server zu deinem Browser."
         },
         {
           "q": "Kann ich mein eigenes Agenten-Framework nutzen?",
@@ -581,7 +452,7 @@
         },
         {
           "q": "Was kostet das?",
-          "a": "Der kostenlose Tarif bietet kurze Sessions mit API-Zugriff, ohne Kosten. Bezahlte Tarife werden pro Desktop abgerechnet und bringen dauerhaften Speicher, Snapshots, Sessions ohne Zeitlimit und Factor mit. Die Tarife stehen weiter oben."
+          "a": "Der kostenlose Tarif bietet kurze Sessions mit API-Zugriff, ohne Kosten. Bezahlte Tarife werden pro Desktop abgerechnet und bringen dauerhaften Speicher, Snapshots, Sessions ohne Zeitlimit und einen eingebauten KI-Agenten mit. Die Tarife stehen weiter oben."
         },
         {
           "q": "Welche Agenten funktionieren mit Cyqle?",
@@ -614,7 +485,7 @@
     }
   },
   "footer": {
-    "description": "Der P2P-Cloud-Desktop für Multiplayer-Zusammenarbeit und KI-Automatisierung.",
+    "description": "Der eigene Cloud-Computer für deinen KI-Agenten. Sieh ihm zu und übernimm, wenn er hängen bleibt.",
     "product": {
       "title": "Produkt",
       "features": "Features",
@@ -720,16 +591,6 @@
           "built": "Echte Eingabegeräte für jeden Teilnehmer, injiziert auf Betriebssystem-Ebene"
         },
         {
-          "layer": "Transport",
-          "shortcut": "Ein Relay-Server mitten in jeder Session",
-          "built": "Peer-to-Peer-Streaming der Session — kein Server im Datenpfad"
-        },
-        {
-          "layer": "Löschung",
-          "shortcut": "Ein Löschen-Button und ein Versprechen",
-          "built": "Jede Session mit eigenem Schlüssel verschlüsselt, beim Schließen zerstört — kryptografische Löschung"
-        },
-        {
           "layer": "Isolation",
           "shortcut": "Isolation, die die Session sich selbst auferlegt",
           "built": "Lückenlose Isolation um jeden Desktop, durchgesetzt außerhalb der Reichweite der Session"
@@ -745,16 +606,16 @@
     },
     "principles": {
       "badge": "Woran wir glauben",
-      "title": "Deine Session gehört dir. Nachweisbar.",
+      "title": "Dein Desktop gehört dir.",
       "items": [
-        "Standardmäßig ephemer. Wenn eine Session schließt, wird ihr Schlüssel zerstört und die Daten werden unwiederbringlich — für Angreifer und für uns.",
-        "Zero Knowledge, wörtlich gemeint: Wir können nicht in deine Session hineinsehen.",
-        "Persistenz ist deine Entscheidung, Ende-zu-Ende verschlüsselt. Nie ein Default, den wir still umlegen.",
+        "Standardmäßig isoliert. Jeder Desktop hat sein eigenes Netzwerk und seinen eigenen Speicher, verschlüsselt mit einem eigens dafür erzeugten Schlüssel.",
+        "Offen über den Weg: Bildschirm und Eingaben laufen verschlüsselt über unsere Server.",
+        "Bezahlte Desktops behalten ihre Dateien zwischen Sessions, verschlüsselt gespeichert.",
         "Auf der Maschine sind alle Nutzer gleich — Mensch oder Agent, kostenlos oder bezahlt."
       ],
       "erasure": {
         "running": "verschlüsselt · läuft",
-        "destroyed": "Schlüssel zerstört · unwiederbringlich"
+        "destroyed": "Desktop gelöscht"
       }
     },
     "vision": {
@@ -870,7 +731,7 @@
           },
           "allocation": {
             "title": "Sitzungszuweisung:",
-            "description": "Ein automatischer Load Balancer weist Ihre Sitzung verfügbaren Infrastrukturknoten zu – basierend auf aktueller Kapazität, geografischer Nähe und der Priorität Ihrer Abonnementstufe."
+            "description": "Ein automatischer Load Balancer weist Ihre Sitzung verfügbaren Infrastrukturknoten zu – basierend auf aktueller Kapazität und geografischer Nähe."
           },
           "abuse": {
             "title": "Missbrauchserkennung:",
@@ -903,7 +764,7 @@
         },
         "accountability": {
           "title": "Ihre Kontrolle über den Datenstandort",
-          "description": "Auch wenn wir den genauen geografischen Weg P2P-gerouteter Daten nicht garantieren können, können Sie steuern, wo Ihre persistenten Sitzungsdaten gespeichert werden, indem Sie in Ihren Kontoeinstellungen Ihre bevorzugte Rechenzentrumsregion wählen (verfügbar für Nutzer der Pro- und Power-Stufen)."
+          "description": "Wir können den genauen geografischen Weg P2P-gerouteter Daten nicht garantieren; die oben genannten Garantien gelten für jede Übermittlung."
         }
       },
       "retention": {
@@ -919,7 +780,7 @@
         },
         "persistent": {
           "title": "Persistente Sitzungen (optional, nur kostenpflichtige Stufen)",
-          "description": "Wenn Sie Persistenz aktivieren (verfügbar in den Stufen Lite, Pro und Power), werden Ihre Sitzungsdaten wie folgt aufbewahrt:",
+          "description": "Wenn Sie Persistenz aktivieren (verfügbar in den kostenpflichtigen Tarifen), werden Ihre Sitzungsdaten wie folgt aufbewahrt:",
           "item1": "Speicherdauer: Persistente Daten werden für die in Ihrer Abonnementstufe festgelegte Dauer aufbewahrt (z. B. 30 Tage bei Lite, 90 Tage bei Pro)",
           "item2": "Verschlüsselte Speicherung: Persistente Daten werden in verschlüsseltem Blockspeicher mit einzigartigen, nutzerspezifischen Verschlüsselungsschlüsseln gespeichert, die über AWS KMS verwaltet werden",
           "item3": "Manuelle Löschung: Sie können persistente Sitzungen jederzeit über Ihr Dashboard manuell löschen"
@@ -972,7 +833,6 @@
           "item1": "Verschlüsselung: Alle Daten werden bei der Übertragung (TLS 1.3) und im Ruhezustand (AES-256) verschlüsselt",
           "item2": "Isolation: Jede Sitzung läuft in einer abgeschotteten Umgebung mit strikter Prozess- und Dateisystem-Isolation (siehe SESSION_ENVIRONMENT.md)",
           "item3": "Zugriffskontrollen: Rollenbasierte Zugriffskontrollen (RBAC) beschränken den Mitarbeiterzugriff auf Produktionsdaten",
-          "item4": "Sicherheitsaudits: Wir führen jährlich Sicherheitsaudits und Penetrationstests durch unabhängige Dritte durch",
           "item5": "Incident Response: Wir unterhalten ein rund um die Uhr verfügbares Incident-Response-Team für Sicherheitsvorfälle"
         },
         "breach": {
@@ -1224,11 +1084,11 @@
           "title": "Abonnementstufen",
           "free": {
             "name": "Kostenlose Stufe:",
-            "description": "Bietet eingeschränkten Zugang mit 60-Minuten-Sitzungslimit, 1 vCPU, 1 GB RAM, ohne Persistenz, mit Warteschlangenzugang niedriger Priorität und Zugriff auf öffentliche Snapshots. Die Erstellung von Snapshots ist in dieser Stufe nicht verfügbar. Ausschließlich für Evaluierungszwecke gedacht."
+            "description": "Bietet eingeschränkten Zugang mit 60-Minuten-Sitzungslimit, 1 vCPU, 1 GB RAM, ohne Persistenz und mit Zugriff auf öffentliche Snapshots. Die Erstellung von Snapshots ist in dieser Stufe nicht verfügbar. Ausschließlich für Evaluierungszwecke gedacht."
           },
           "paid": {
-            "name": "Kostenpflichtige Stufen (Lite, Pro, Power):",
-            "description": "Bieten verlängerte oder unbegrenzte Sitzungsdauern, erhöhte Rechenressourcen, persistenten Speicher mit Aufbewahrungsfristen, Warteschlangenzugang mit hoher Priorität, API-Zugriff, Zugriff auf öffentliche Snapshots sowie Snapshot-Erstellung (Limits variieren je nach Stufe). Credits werden basierend auf der aktiven Nutzungszeit verbraucht. Kostenpflichtige Stufen enthalten zusätzlich ein stufenspezifisches Kontingent an Credits für KI-Nutzung, unabhängig vom Abrechnungsmodell."
+            "name": "Kostenpflichtige Tarife (Lite, Pro):",
+            "description": "Bieten verlängerte oder unbegrenzte Sitzungsdauern, erhöhte Rechenressourcen, persistenten Speicher mit Aufbewahrungsfristen, API-Zugriff, Zugriff auf öffentliche Snapshots sowie Snapshot-Erstellung (Limits variieren je nach Stufe). Credits werden basierend auf der aktiven Nutzungszeit verbraucht. Kostenpflichtige Stufen enthalten zusätzlich ein stufenspezifisches Kontingent an Credits für KI-Nutzung, unabhängig vom Abrechnungsmodell."
           }
         },
         "billing": {
@@ -1300,7 +1160,7 @@
         },
         "dataRetention": {
           "title": "Datenspeicherung & Löschung",
-          "description": "Standardmäßig sind alle Sitzungen ephemer – Daten werden bei Sitzungsende dauerhaft gelöscht und können nicht wiederhergestellt werden. Kostenpflichtige Stufen (Lite, Pro, Power) beinhalten die Option, Persistenz zu aktivieren. Wenn Sie eine Sitzung persistieren, werden Ihre Daten gemäß der Aufbewahrungsfrist und den Speicherlimits Ihrer Abonnementstufe in sicherem Speicher aufbewahrt. Sitzungen der kostenlosen Stufe sind stets ephemer und ohne Persistenzoption. Nach Ablauf der Aufbewahrungsfrist oder bei Kontokündigung werden alle persistenten Daten dauerhaft gelöscht. Cyqle haftet nicht für Datenverluste durch Löschung gemäß diesen Richtlinien."
+          "description": "Standardmäßig sind alle Sitzungen ephemer – Daten werden bei Sitzungsende dauerhaft gelöscht und können nicht wiederhergestellt werden. Kostenpflichtige Stufen (Lite, Pro) beinhalten die Option, Persistenz zu aktivieren. Wenn Sie eine Sitzung persistieren, werden Ihre Daten gemäß der Aufbewahrungsfrist und den Speicherlimits Ihrer Abonnementstufe in sicherem Speicher aufbewahrt. Sitzungen der kostenlosen Stufe sind stets ephemer und ohne Persistenzoption. Nach Ablauf der Aufbewahrungsfrist oder bei Kontokündigung werden alle persistenten Daten dauerhaft gelöscht. Cyqle haftet nicht für Datenverluste durch Löschung gemäß diesen Richtlinien."
         }
       },
       "termination": {

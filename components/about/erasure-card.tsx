@@ -62,8 +62,8 @@ function drawCard(ctx: CanvasRenderingContext2D, id: string, alpha: number, rise
   ctx.restore();
 }
 
-// Cryptographic erasure, literally: the session card dissolves into particles
-// the moment its key is destroyed. A new session boots fresh — the old one is gone.
+// The session card dissolves into particles when the desktop is deleted, and a
+// new session boots fresh.
 export default function ErasureCard({
   statusRunning,
   statusDestroyed,

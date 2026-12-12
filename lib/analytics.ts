@@ -28,27 +28,6 @@ export const trackXConversion = (params: Record<string, any> = {}) => {
 
 // Predefined event tracking functions for common CTAs
 export const trackCTA = {
-  powerOnButton: (callback?: () => void) => {
-    trackEvent('click', {
-      event_category: 'CTA',
-      event_label: 'Power On Button - Hero',
-      button_location: 'hero_section',
-      button_text: 'Start Engine',
-      destination: 'https://app.cyqle.in/signup',
-      event_callback: callback,
-    });
-    trackXConversion({ conversion_source: 'power_on_button_hero' });
-  },
-
-  moreInfoButton: () => {
-    trackEvent('click', {
-      event_category: 'Navigation',
-      event_label: 'More Info Button - Hero',
-      button_location: 'hero_section',
-      button_text: 'More Info',
-    });
-  },
-
   pricingPlan: (planName: string, pricingMode: string, tier?: string) => {
     trackEvent('click', {
       event_category: 'Pricing',
@@ -85,23 +64,13 @@ export const trackCTA = {
     trackXConversion({ conversion_source: 'custom_quote_submit', seats_requested: seats });
   },
 
-  ctaStartTrial: () => {
-    trackEvent('click', {
-      event_category: 'CTA',
-      event_label: 'Get Started Now - Bottom CTA',
-      button_location: 'bottom_cta_section',
-      button_text: 'Get Started Now',
-    });
-    trackXConversion({ conversion_source: 'cta_start_trial_bottom' });
-  },
-
   navbarTryForFree: (callback?: () => void) => {
     trackEvent('click', {
       event_category: 'CTA',
       event_label: 'Try for Free - Navbar',
       button_location: 'navbar',
       button_text: 'Try for Free',
-      destination: 'https://app.cyqle.in/signup',
+      destination: 'https://app.cyqle.in/signup?next=/agents',
       event_callback: callback,
     });
     trackXConversion({ conversion_source: 'navbar_try_for_free' });
@@ -128,18 +97,6 @@ export const trackCTA = {
       event_callback: callback,
     });
     trackXConversion({ conversion_source: 'about_page_cta' });
-  },
-
-  aiSectionTryFree: (callback?: () => void) => {
-    trackEvent('click', {
-      event_category: 'CTA',
-      event_label: 'Try It Free - AI Section',
-      button_location: 'ai_section',
-      button_text: 'Try It Free',
-      destination: 'https://app.cyqle.in/signup',
-      event_callback: callback,
-    });
-    trackXConversion({ conversion_source: 'ai_section_try_free' });
   },
 
   footerApiDocs: (callback?: () => void) => {
@@ -175,13 +132,13 @@ export const trackCTA = {
     });
   },
 
-  navbarUseCases: (callback?: () => void) => {
+  navbarHowItWorks: (callback?: () => void) => {
     trackEvent('click', {
       event_category: 'Navigation',
-      event_label: 'Use Cases - Navbar',
+      event_label: 'How It Works - Navbar',
       button_location: 'navbar',
-      button_text: 'Use Cases',
-      destination: '#useCases',
+      button_text: 'How it works',
+      destination: '#how',
       event_callback: callback,
     });
   },
@@ -203,26 +160,6 @@ export const trackCTA = {
       event_label: 'About - Navbar',
       button_location: 'navbar',
       button_text: 'About',
-      event_callback: callback,
-    });
-  },
-
-  navbarFactor: (callback?: () => void) => {
-    trackEvent('click', {
-      event_category: 'Navigation',
-      event_label: 'Factor - Navbar',
-      button_location: 'navbar',
-      button_text: 'Factor',
-      event_callback: callback,
-    });
-  },
-
-  aiSectionMeetFactor: (callback?: () => void) => {
-    trackEvent('click', {
-      event_category: 'Landing',
-      event_label: 'AI Section - Meet Factor',
-      button_location: 'landing_ai_section',
-      button_text: 'Meet Factor',
       event_callback: callback,
     });
   },
@@ -260,16 +197,6 @@ export const trackCTA = {
     });
   },
 
-  aiSectionAgents: (callback?: () => void) => {
-    trackEvent('click', {
-      event_category: 'Landing',
-      event_label: 'AI Section - Agent sandbox',
-      button_location: 'landing_ai_section',
-      button_text: 'Agent sandbox',
-      event_callback: callback,
-    });
-  },
-
   agentsHeroSignup: (callback?: () => void) => {
     trackEvent('click', {
       event_category: 'Agents',
@@ -292,16 +219,6 @@ export const trackCTA = {
     });
   },
 
-  navbarAgents: (callback?: () => void) => {
-    trackEvent('click', {
-      event_category: 'Navigation',
-      event_label: 'Navbar - Agents',
-      button_location: 'navbar',
-      button_text: 'Agents',
-      event_callback: callback,
-    });
-  },
-
   agentsHeroApi: (callback?: () => void) => {
     trackEvent('click', {
       event_category: 'Agents',
@@ -320,16 +237,6 @@ export const trackCTA = {
       button_location: 'agents_api',
       button_text: 'Read the API docs',
       destination: 'https://api.cyqle.in/docs/',
-      event_callback: callback,
-    });
-  },
-
-  agentsMeetFactor: (callback?: () => void) => {
-    trackEvent('click', {
-      event_category: 'Agents',
-      event_label: 'Agents Factor band - Meet Factor',
-      button_location: 'agents_factor',
-      button_text: 'Meet Factor',
       event_callback: callback,
     });
   },
@@ -372,17 +279,6 @@ export const trackCTA = {
       event_label: 'API - Navbar',
       button_location: 'navbar',
       button_text: 'API',
-      destination: 'https://api.cyqle.in/docs/',
-      event_callback: callback,
-    });
-  },
-
-  apiTeaserCta: (callback?: () => void) => {
-    trackEvent('click', {
-      event_category: 'Landing',
-      event_label: 'API Teaser - See the API docs',
-      button_location: 'landing_api_teaser',
-      button_text: 'See the API docs',
       destination: 'https://api.cyqle.in/docs/',
       event_callback: callback,
     });

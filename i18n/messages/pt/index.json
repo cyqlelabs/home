@@ -1,121 +1,17 @@
 {
   "metadata": {
-    "title": "O desktop na nuvem P2P para colaboração instantânea",
-    "description": "Um computador na nuvem persistente para colaboração instantânea em equipe. Desenvolva, teste e automatize juntos com fluxos de trabalho com IA. Experimente grátis."
+    "title": "Um computador na nuvem para o seu agente de IA",
+    "description": "Dê ao Claude Code, Codex ou qualquer agente de IA um desktop próprio na nuvem, longe do seu notebook. Acompanhe ao vivo e assuma o controle em um login ou código 2FA. Comece grátis, sem cartão."
   },
   "navbar": {
     "features": "Funcionalidades",
-    "useCases": "Casos de uso",
-    "factor": "Factor",
     "pricing": "Preços",
     "api": "API",
     "about": "Sobre",
     "tryForFree": "Experimente grátis",
     "logIn": "Entrar",
     "changeLanguage": "Alterar idioma",
-    "agents": "Agentes"
-  },
-  "hero": {
-    "title": "Um desktop na nuvem que você compartilha de verdade",
-    "titlePhrase1": "Seu desktop na nuvem",
-    "titlePhrase2": "Seu espaço de trabalho compartilhado",
-    "titlePhrase3": "O computador da sua equipe",
-    "descriptionLine1": "Pronto em segundos.",
-    "descriptionLine2": "Convide sua equipe.",
-    "descriptionLine3": "Todos no controle.",
-    "getStarted": "Começar",
-    "trialInfo": "Plano gratuito disponível. Não precisa de cartão de crédito.",
-    "powerOnLabel": "Ligar — é grátis",
-    "moreInfo": "Mais informações"
-  },
-  "features": {
-    "title": "Um desktop completo, reinventado",
-    "multiplayerDesktop": {
-      "title": "Desktop multiplayer de verdade",
-      "description": "**Vários cursores, vários teclados**, controle em tempo real. Cada membro da equipe comanda o desktop simultaneamente via **streaming P2P**. **Videochamadas integradas**, **envio instantâneo de arquivos** e sessões compartilhadas — chega de 'está vendo minha tela?'"
-    },
-    "ephemeralEnvironments": {
-      "title": "Ambientes efêmeros instantâneos",
-      "description": "Crie desktops configurados em segundos. **Efêmeros** por padrão, persista quando precisar ou clone a partir de **snapshots**. **Fixe** sua configuração favorita para mantê-la **pré-aquecida** e acessá-la sem espera, ou **pause** uma sessão para congelá-la e retomar exatamente de onde parou."
-    },
-    "unrestrictedAccess": {
-      "title": "Acesso e controle sem restrições",
-      "description": "**Acesso root completo** para instalar o que quiser. **API programática** para automação — encaixe **desktops pré-aquecidos em pipelines de CI/CD**, no ar em segundos e controlados remotamente. A máquina é sua — configure, crie scripts e controle como precisar."
-    },
-    "workflowAutomation": {
-      "title": "Automação de fluxos com IA",
-      "description": "Grave fluxos de trabalho no navegador uma vez e reproduza para sempre. Delegue tarefas web repetitivas a **agentes de IA** e foque no que importa."
-    },
-    "zeroKnowledgeSecurity": {
-      "title": "Segurança zero-knowledge",
-      "description": "Seu sistema de arquivos é **criptografado** com chaves de sessão únicas. Ao fechar uma sessão efêmera, os dados são **apagados criptograficamente** — não conseguiríamos recuperá-los nem se quiséssemos."
-    },
-    "mobileAccess": {
-      "title": "Experiência mobile nativa",
-      "description": "Acesso completo ao desktop pelo celular ou tablet com **gestos de toque nativos** — **pince para redimensionar janelas, arraste para movê-las, deslize para navegar**. Corrija bugs no trem, revise código durante reuniões, confira logs durante incidentes. Seu desktop poderoso se adapta aos seus dedos."
-    }
-  },
-  "useCases": {
-    "title": "Seu espaço de trabalho para cada fluxo",
-    "engineering": {
-      "title": "Construa e depure juntos",
-      "description": "Programe em par em um ambiente na nuvem persistente. Reproduza bugs em um sandbox compartilhado e traga os devs para a sua sessão para depurar na hora."
-    },
-    "aiAgents": {
-      "title": "Espaço para agentes de IA",
-      "description": "Deixe seus agentes comandarem um desktop Linux de verdade — ou delegue ao Factor, o agente já integrado. Crie um snapshot, clone para execuções paralelas — e um humano pode entrar na mesma sessão sempre que o agente precisar de ajuda."
-    },
-    "customerSupport": {
-      "title": "Suporte colaborativo",
-      "description": "Não diga apenas o que o cliente deve fazer — mostre. Abra uma sessão compartilhada para automatizar fluxos de onboarding web complexos ou guiar usuários em tempo real."
-    },
-    "operations": {
-      "title": "Operações seguras",
-      "description": "Acesse ferramentas internas e dashboards a partir de um desktop na nuvem seguro e isolado, sem expor redes locais."
-    },
-    "admin": {
-      "title": "Escritório virtual",
-      "description": "Colabore em planilhas, documentos e tarefas administrativas em um desktop compartilhado. Edite várias janelas ao mesmo tempo durante as chamadas."
-    }
-  },
-  "aiSection": {
-    "title": "Conheça o Factor",
-    "description": "O Cyqle não é só um desktop. É uma plataforma de automação — com um agente de IA residente e espaço para os seus.",
-    "byo": {
-      "title": "Traga seus próprios agentes",
-      "description": "Cada desktop é um computador de verdade sob o seu controle. Rode seus próprios agentes, arquiteturas e ferramentas: o que funciona em um desktop, funciona aqui.",
-      "learnMore": "Conheça o sandbox para agentes"
-    },
-    "inHouse": {
-      "title": "Factor — o agente com cursor próprio",
-      "description": "O agente de IA do Cyqle dirige junto com você, no seu próprio desktop. Você acompanha cada clique ao vivo, intervém quando quiser e devolve o controle com a mesma facilidade.",
-      "items": [
-        "Dê uma tarefa e veja o agente trabalhar, clique a clique",
-        "Alcance total do desktop: aplicativos, arquivos, terminal, navegador",
-        "Interrompa, corrija, retome — o clique final é sempre seu",
-        "Créditos de IA pré-pagos — as execuções param, nunca viram surpresa na fatura"
-      ],
-      "learnMore": "Conheça o Factor"
-    },
-    "cta": "Experimente grátis"
-  },
-  "apiTeaser": {
-    "eyebrow": "API REST para agentes de IA",
-    "title": "Um POST. Um computador de verdade.",
-    "description": "Cada desktop Cyqle é um endpoint REST. Autentique, inicie uma sessão, comande, crie um snapshot, encerre. Tudo via HTTP.",
-    "bullets": [
-      "Autenticação com Bearer token. Spec OpenAPI 3.0 que se adapta a qualquer cliente.",
-      "Comande janelas, shell, navegador, arquivos e screenshots como primitivas.",
-      "Crie snapshots de desktops configurados e clone milhares para execuções paralelas de agentes."
-    ],
-    "codeLabel": "inicie uma sessão",
-    "cta": "Ver a documentação da API"
-  },
-  "cta": {
-    "title": "Um link. Um desktop. A equipe inteira dentro.",
-    "description": "Um link de convite. Toda a sua equipe no mesmo desktop, cada um com seu próprio cursor, em menos de 10 segundos.",
-    "startTrial": "Comece agora",
-    "trialInfo": "Sessões gratuitas de 60 minutos. Não precisa de cartão de crédito."
+    "howItWorks": "Como funciona"
   },
   "pricing": {
     "title": "Preços que acompanham o seu crescimento",
@@ -125,7 +21,6 @@
     "credit": "/crédito",
     "monthlyLabel": "Mensal",
     "payAsYouGoLabel": "Pague conforme o uso",
-    "popular": "Mais popular",
     "billingLegend": "Cobrança diária pelo uso real",
     "perDesktop": "por desktop",
     "plans": {
@@ -136,7 +31,6 @@
           "time": "Limite de {minutes} minutos por sessão",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "Até {mbps}mb/s de banda",
-          "priority": "Fila de baixa prioridade",
           "persistence": "Sem persistência",
           "snapshots": "Snapshots públicos"
         },
@@ -149,11 +43,10 @@
           "time": "Tempo de sessão ilimitado",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "{mbps}mb/s de banda",
-          "priority": "Prioridade padrão",
           "persistence": "{gb} GB de persistência",
           "snapshots": "Criação de snapshots",
           "api": "Acesso à API",
-          "aiAgent": "Agente de IA Factor",
+          "aiAgent": "Agente de IA integrado",
           "aiCredits": "{credits} créditos / mês"
         },
         "cta": "Começar"
@@ -165,11 +58,10 @@
           "time": "Tempo de sessão ilimitado",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "{mbps}mb/s de banda",
-          "priority": "Fila de alta prioridade",
           "persistence": "{gb} GB de persistência",
           "snapshots": "Criação de snapshots",
           "api": "Acesso à API",
-          "aiAgent": "Agente de IA Factor",
+          "aiAgent": "Agente de IA integrado",
           "aiCredits": "{credits} créditos / mês"
         },
         "cta": "Seja Pro"
@@ -196,10 +88,10 @@
       }
     },
     "creditEqualsHours": "1 crédito = {hours} horas de desktop",
-    "aiCreditsTooltip": "Créditos mensais para o Factor, o agente de IA do Cyqle. Recarregue quando quiser com pacotes de créditos.",
+    "aiCreditsTooltip": "Créditos mensais para o agente de IA integrado do Cyqle. Recarregue quando quiser com pacotes de créditos.",
     "creditPacks": {
-      "title": "Pacotes de créditos para o Factor",
-      "description": "Todo plano pago inclui créditos de IA para o Factor, o agente de IA integrado do Cyqle. Recarregue quando precisar de mais.",
+      "title": "Pacotes de créditos de IA",
+      "description": "Todo plano pago inclui créditos de IA para o agente de IA integrado do Cyqle. Recarregue quando precisar de mais.",
       "bestValue": "Melhor custo-benefício",
       "packs": {
         "starter": {
@@ -233,21 +125,6 @@
       "successDescription": "Entraremos em contato muito em breve com um plano de preços sob medida.",
       "errorMessage": "Algo deu errado. Tente novamente.",
       "close": "Fechar"
-    }
-  },
-  "howItWorks": {
-    "title": "No ar em segundos",
-    "step1": {
-      "title": "Inicie",
-      "description": "Clique para começar. Seu desktop Linux completo aparece no navegador em segundos. Sem instalação, sem configuração."
-    },
-    "step2": {
-      "title": "Convide",
-      "description": "Compartilhe um link. Toda a sua equipe entra na hora — cada um com seu próprio cursor e teclado."
-    },
-    "step3": {
-      "title": "Trabalhe em equipe",
-      "description": "Digite, clique e navegue ao mesmo tempo no mesmo desktop. Corrija bugs em conjunto. Entregue mais rápido."
     }
   },
   "factorPage": {
@@ -365,11 +242,11 @@
     "metaDescription": "Dê a cada agente de IA seu próprio desktop Linux isolado na nuvem, com navegador de verdade, acesso root, snapshots e uma API REST. Acompanhe cada clique e assuma o controle quando ele travar. Plano gratuito disponível.",
     "hero": {
       "eyebrow": "Para desenvolvedores que rodam agentes de IA",
-      "title": "Um <box>sandbox</box> para seus agentes de IA",
-      "subtitle": "Dê a cada agente seu próprio desktop Linux isolado na nuvem, com um navegador de verdade, acesso root e uma API. Veja-o trabalhar e assuma o controle quando ele travar.",
-      "ctaPrimary": "Conectar seu agente",
+      "title": "Um <box>computador</box> só para o seu agente",
+      "subtitle": "Um desktop na nuvem onde Claude Code, Codex, OpenClaw ou Hermes trabalha longe do seu notebook. Acompanhe ao vivo e assuma o controle quando ele travar em um login.",
+      "ctaPrimary": "Conecte seu agente grátis",
       "ctaSecondary": "Ver a API",
-      "note": "Plano gratuito: sessões de {minutes} minutos, sem cartão de crédito."
+      "note": "Plano gratuito: {minutes} minutos por dia. Sem cartão."
     },
     "demo": {
       "summary": "Animação: um agente de IA entra no portal de um fornecedor dentro de um desktop Cyqle isolado e para diante de um código de verificação. Uma pessoa digita o código com o próprio cursor e devolve o controle. O agente exporta um arquivo e, em seguida, o mesmo snapshot inicia três execuções em paralelo.",
@@ -525,12 +402,6 @@
         }
       ]
     },
-    "factor": {
-      "eyebrow": "Incluso em todo desktop pago",
-      "title": "Prefere não construir o agente?",
-      "description": "Factor, o agente de IA da Cyqle que dirige com você, trabalha nos mesmos desktops. Descreva a tarefa com suas palavras e veja-o trabalhar com o próprio cursor.",
-      "link": "Conheça o Factor"
-    },
     "pricing": {
       "title": "Comece grátis. Pague por desktop.",
       "free": {
@@ -542,7 +413,7 @@
         "api": "Acesso à API",
         "fresh": "Começa do zero a cada sessão",
         "snapshots": "Sem snapshots",
-        "factor": "Factor não incluso",
+        "factor": "Agente de IA integrado não incluso",
         "cta": "Iniciar um desktop grátis"
       },
       "paid": {
@@ -552,7 +423,7 @@
         "time": "Sem limite de tempo por sessão",
         "storage": "Armazenamento persistente e snapshots",
         "specs": "Até {vcpu} vCPU · {ram} GB de RAM",
-        "factor": "Factor, com créditos de IA mensais",
+        "factor": "Agente de IA integrado, com créditos de IA mensais",
         "cta": "Comparar planos"
       }
     },
@@ -561,7 +432,7 @@
       "items": [
         {
           "q": "Quão isolado é um desktop?",
-          "a": "Cada desktop roda em seu próprio ambiente isolado, com rede própria e armazenamento próprio, criptografado com chaves criadas para aquela sessão. Seu agente acessa a internet e o que você instalar ali, não o seu notebook nem os arquivos dos seus outros desktops."
+          "a": "Cada desktop roda em seu próprio ambiente isolado, com rede própria e armazenamento próprio, criptografado com chaves criadas para aquela sessão. Seu agente acessa a internet e o que você instalar ali, não o seu notebook nem os arquivos dos seus outros desktops. A tela e o que você digita passam pelos nossos servidores até o seu navegador, criptografados em trânsito."
         },
         {
           "q": "Posso usar meu próprio framework de agentes?",
@@ -581,7 +452,7 @@
         },
         {
           "q": "Quanto custa?",
-          "a": "O plano gratuito oferece sessões curtas com acesso à API, sem custo. Os planos pagos são cobrados por desktop e adicionam armazenamento persistente, snapshots, sessões sem limite de tempo e o Factor. Os planos estão acima."
+          "a": "O plano gratuito oferece sessões curtas com acesso à API, sem custo. Os planos pagos são cobrados por desktop e adicionam armazenamento persistente, snapshots, sessões sem limite de tempo e um agente de IA integrado. Os planos estão acima."
         },
         {
           "q": "Quais agentes funcionam com o Cyqle?",
@@ -614,7 +485,7 @@
     }
   },
   "footer": {
-    "description": "O desktop na nuvem P2P para colaboração multiplayer e automação com IA.",
+    "description": "O computador na nuvem do seu agente de IA. Veja-o trabalhar e assuma o controle quando ele travar.",
     "product": {
       "title": "Produto",
       "features": "Funcionalidades",
@@ -720,16 +591,6 @@
           "built": "Dispositivos de entrada reais para cada participante, injetados no nível do sistema operacional"
         },
         {
-          "layer": "Transporte",
-          "shortcut": "Um servidor de relay no meio de cada sessão",
-          "built": "Streaming de sessão peer-to-peer — nenhum servidor no caminho dos seus dados"
-        },
-        {
-          "layer": "Apagamento",
-          "shortcut": "Um botão de excluir e uma promessa",
-          "built": "Cada sessão criptografada com a própria chave, destruída ao fechar — apagamento criptográfico"
-        },
-        {
           "layer": "Isolamento",
           "shortcut": "Um isolamento que a própria sessão se impõe",
           "built": "Isolamento hermético em volta de cada desktop, imposto fora do alcance da sessão"
@@ -745,16 +606,16 @@
     },
     "principles": {
       "badge": "No que acreditamos",
-      "title": "A sessão é sua. De forma comprovável.",
+      "title": "Seu desktop é seu.",
       "items": [
-        "Efêmero por padrão. Quando uma sessão fecha, a chave é destruída e os dados se tornam irrecuperáveis — para atacantes e para nós.",
-        "Conhecimento zero, no sentido literal: não conseguimos ver dentro da sua sessão.",
-        "Persistência é uma escolha sua, criptografada de ponta a ponta. Nunca um padrão que ligamos em silêncio.",
+        "Isolado por padrão. Cada desktop tem rede própria e armazenamento próprio, criptografado com uma chave criada para ele.",
+        "Claros sobre o caminho: a tela e o que você digita passam pelos nossos servidores, criptografados em trânsito.",
+        "Desktops pagos mantêm seus arquivos entre sessões, criptografados em repouso.",
         "Todos os usuários são iguais na máquina — humano ou agente, plano gratuito ou pago."
       ],
       "erasure": {
         "running": "criptografada · em execução",
-        "destroyed": "chave destruída · irrecuperável"
+        "destroyed": "desktop excluído"
       }
     },
     "vision": {
@@ -870,7 +731,7 @@
           },
           "allocation": {
             "title": "Alocação de Sessões:",
-            "description": "Um balanceador de carga automatizado aloca sua sessão aos nós de infraestrutura disponíveis com base na capacidade atual, na proximidade geográfica e na prioridade do plano de assinatura."
+            "description": "Um balanceador de carga automatizado aloca sua sessão aos nós de infraestrutura disponíveis com base na capacidade atual e na proximidade geográfica."
           },
           "abuse": {
             "title": "Detecção de Abuso:",
@@ -903,7 +764,7 @@
         },
         "accountability": {
           "title": "Seu controle sobre a localização dos dados",
-          "description": "Embora não possamos garantir o caminho geográfico exato dos dados roteados via P2P, você pode controlar onde seus dados de sessão persistentes são armazenados selecionando sua região de data center preferida nas configurações da conta (disponível para usuários do plano Pro e dos níveis Power)."
+          "description": "Não podemos garantir o caminho geográfico exato dos dados roteados via P2P; as salvaguardas acima se aplicam a cada transferência."
         }
       },
       "retention": {
@@ -919,7 +780,7 @@
         },
         "persistent": {
           "title": "Sessões persistentes (opcional, apenas planos pagos)",
-          "description": "Se você ativar a persistência (disponível nos planos Lite, Pro e Power), os dados da sua sessão são retidos da seguinte forma:",
+          "description": "Se você ativar a persistência (disponível nos planos pagos), os dados da sua sessão são retidos da seguinte forma:",
           "item1": "Duração do Armazenamento: Os dados persistentes são retidos pelo período especificado no seu plano de assinatura (por exemplo, 30 dias no Lite, 90 dias no Pro)",
           "item2": "Armazenamento Criptografado: Os dados persistentes são armazenados em block storage criptografado, com chaves de criptografia únicas por usuário gerenciadas via AWS KMS",
           "item3": "Exclusão Manual: Você pode excluir manualmente sessões persistentes a qualquer momento pelo seu painel"
@@ -972,7 +833,6 @@
           "item1": "Criptografia: Todos os dados são criptografados em trânsito (TLS 1.3) e em repouso (AES-256)",
           "item2": "Isolamento: Cada sessão é executada em um ambiente isolado, com isolamento rigoroso de processos e de sistema de arquivos (consulte SESSION_ENVIRONMENT.md)",
           "item3": "Controles de Acesso: Controles de acesso baseados em funções (RBAC) limitam o acesso de funcionários a dados de produção",
-          "item4": "Auditorias de Segurança: Realizamos auditorias de segurança anuais conduzidas por terceiros e testes de penetração",
           "item5": "Resposta a Incidentes: Mantemos uma equipe de resposta a incidentes 24/7 para eventos de segurança"
         },
         "breach": {
@@ -1224,11 +1084,11 @@
           "title": "Planos de assinatura",
           "free": {
             "name": "Plano Grátis:",
-            "description": "Oferece acesso limitado, com sessões de até 60 minutos, 1 vCPU, 1 GB de RAM, sem persistência, acesso à fila de baixa prioridade e acesso a snapshots públicos. A criação de snapshots não está disponível neste plano. Destinado apenas a fins de avaliação."
+            "description": "Oferece acesso limitado, com sessões de até 60 minutos, 1 vCPU, 1 GB de RAM, sem persistência e acesso a snapshots públicos. A criação de snapshots não está disponível neste plano. Destinado apenas a fins de avaliação."
           },
           "paid": {
-            "name": "Planos Pagos (Lite, Pro e Níveis Power):",
-            "description": "Oferecem sessões com duração estendida ou ilimitada, mais recursos computacionais, armazenamento persistente com períodos de retenção, acesso à fila de alta prioridade, acesso à API, acesso a snapshots públicos e criação de snapshots (os limites variam por plano). Os créditos são consumidos com base no tempo de uso ativo. Os planos pagos incluem ainda uma alocação de créditos para uso de IA específica de cada plano, em qualquer modelo de cobrança."
+            "name": "Planos pagos (Lite, Pro):",
+            "description": "Oferecem sessões com duração estendida ou ilimitada, mais recursos computacionais, armazenamento persistente com períodos de retenção, acesso à API, acesso a snapshots públicos e criação de snapshots (os limites variam por plano). Os créditos são consumidos com base no tempo de uso ativo. Os planos pagos incluem ainda uma alocação de créditos para uso de IA específica de cada plano, em qualquer modelo de cobrança."
           }
         },
         "billing": {
@@ -1300,7 +1160,7 @@
         },
         "dataRetention": {
           "title": "Retenção e exclusão de dados",
-          "description": "Por padrão, todas as sessões são efêmeras — os dados são excluídos permanentemente no encerramento da sessão e não podem ser recuperados. Os planos pagos (Lite, Pro, Power) incluem a opção de ativar a persistência. Quando você opta por persistir uma sessão, seus dados são retidos em armazenamento seguro de acordo com o período de retenção e os limites de armazenamento do seu plano de assinatura. As sessões do plano gratuito são sempre efêmeras, sem opção de persistência. Após o término do período de retenção, ou no encerramento da conta, todos os dados persistentes são excluídos permanentemente. A Cyqle não se responsabiliza por perda de dados decorrente de exclusões realizadas de acordo com estas políticas."
+          "description": "Por padrão, todas as sessões são efêmeras — os dados são excluídos permanentemente no encerramento da sessão e não podem ser recuperados. Os planos pagos (Lite, Pro) incluem a opção de ativar a persistência. Quando você opta por persistir uma sessão, seus dados são retidos em armazenamento seguro de acordo com o período de retenção e os limites de armazenamento do seu plano de assinatura. As sessões do plano gratuito são sempre efêmeras, sem opção de persistência. Após o término do período de retenção, ou no encerramento da conta, todos os dados persistentes são excluídos permanentemente. A Cyqle não se responsabiliza por perda de dados decorrente de exclusões realizadas de acordo com estas políticas."
         }
       },
       "termination": {
