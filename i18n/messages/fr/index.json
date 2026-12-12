@@ -68,13 +68,6 @@
       }
     },
     "powerTiers": {
-      "title": "Niveaux de puissance",
-      "description": "Adaptez vos ressources aux tâches les plus exigeantes.",
-      "table": {
-        "tier": "Niveau",
-        "specs": "Specs",
-        "multiplier": "Multiplicateur"
-      },
       "tiers": {
         "standard": {
           "name": "Standard"
@@ -432,7 +425,7 @@
       "items": [
         {
           "q": "À quel point un bureau est-il isolé ?",
-          "a": "Chaque bureau tourne dans son propre environnement isolé, avec son propre réseau et son propre stockage, chiffré avec des clés créées pour cette session. Votre agent accède à Internet et à ce que vous y installez, pas à votre portable ni aux fichiers de vos autres bureaux. L'écran et vos saisies transitent par nos serveurs jusqu'à votre navigateur, chiffrés en transit."
+          "a": "Chaque bureau tourne dans son propre environnement isolé, avec son propre réseau et son propre stockage, chiffré avec des clés créées pour cette session. Votre agent accède à Internet et à ce que vous y installez, pas à votre portable ni aux fichiers de vos autres bureaux. L'écran arrive dans votre navigateur via nos serveurs, chiffré en transit."
         },
         {
           "q": "Puis-je utiliser mon propre framework d'agents ?",
@@ -555,11 +548,10 @@
       "intro": "Un bureau Linux complet, en ligne dans votre navigateur en quelques secondes. Partagez un lien et votre équipe est à l'intérieur — chacun avec son propre curseur et son clavier, tous en action en même temps.",
       "items": [
         "Tout le monde travaille simultanément — ni conducteur, ni passagers",
-        "Éphémère par défaut : fermez-le et il disparaît — preuve à l'appui",
+        "Supprimez un bureau et ses fichiers disparaissent sous 7 jours",
         "Prenez un snapshot d'un bureau configuré et réutilisez-le pour toujours",
         "Mettez une session en pause et la facturation s'arrête ; reprenez exactement où vous en étiez",
-        "Enregistrez des sessions et rejouez-les pour des revues, des audits ou de la formation",
-        "Utilisez le bureau complet depuis un téléphone, avec des gestes tactiles natifs"
+        "Enregistrez des sessions et rejouez-les pour des revues, des audits ou de la formation"
       ],
       "note": "La collaboration est incluse dans toutes les formules, y compris la gratuite. Ce n'est pas une option premium. C'est le principe même."
     },
@@ -569,7 +561,7 @@
       "paragraph1": "Un agent coincé dans une fenêtre de chat ne peut que parler du travail. Donnez-lui un ordinateur et il peut le faire : ouvrir des applications, lancer des commandes, naviguer, gérer des fichiers.",
       "paragraph2": "Sur Cyqle, chaque agent dispose d'un vrai bureau. Démarrez une machine propre par exécution. Configurez une fois, prenez un snapshot et clonez-le pour des exécutions parallèles. Intégrez des bureaux préchauffés dans vos pipelines de CI. Détruisez tout quand le travail est terminé.",
       "paragraph3": "Et comme le bureau est multi-utilisateur, l'agent n'est qu'un utilisateur parmi d'autres sur la machine. Vous regardez son curseur bouger en temps réel. S'il bloque, vous prenez votre propre curseur et reprenez la main — même session, sans cérémonie.",
-      "proof": "Des équipes utilisent déjà Factor, notre agent interne, de cette façon — et amènent aussi leurs propres agents.",
+      "proof": "Factor, notre agent intégré, fonctionne ainsi, et vous pouvez aussi amener vos propres agents.",
       "demo": {
         "agentLabel": "agent",
         "humanLabel": "vous",
@@ -609,7 +601,7 @@
       "title": "Votre bureau vous appartient.",
       "items": [
         "Isolé par défaut. Chaque bureau a son propre réseau et son propre stockage, chiffré avec une clé créée pour lui.",
-        "Clairs sur le chemin : l'écran et vos saisies passent par nos serveurs, chiffrés en transit.",
+        "Clairs sur le chemin : l'écran passe par nos serveurs, chiffré en transit.",
         "Les bureaux payants conservent leurs fichiers d'une session à l'autre, chiffrés au repos.",
         "Tous les utilisateurs sont égaux sur la machine — humain ou agent, formule gratuite ou payante."
       ],
@@ -644,8 +636,8 @@
     "quickOverview": {
       "title": "La confidentialité en un coup d'œil",
       "ephemeral": {
-        "title": "Éphémère par défaut",
-        "description": "Les données de session sont effacées instantanément à la fermeture, sauf si vous activez la persistance"
+        "title": "Stockage chiffré des bureaux",
+        "description": "Les fichiers de chaque bureau sont chiffrés avec leur propre clé. Si vous supprimez un bureau, ses fichiers disparaissent sous 7 jours."
       },
       "aiTransparency": {
         "title": "Transparence sur l'IA",
@@ -664,7 +656,7 @@
       "dataCollection": {
         "title": "1. Collecte des données et base légale",
         "badge": "Transparence Privacy 3.0",
-        "intro": "Nous distinguons deux catégories principales de données : les données de compte (nécessaires à la facturation et à la gestion du compte) et les données de session (données éphémères générées au sein de votre environnement de bureau virtuel).",
+        "intro": "Nous distinguons deux grandes catégories de données : les Données de Compte (nécessaires à la facturation et à la gestion du compte) et les Données de Session (données générées dans votre bureau cloud).",
         "accountData": {
           "title": "Données de compte (persistantes)",
           "description": "Nous collectons et conservons les informations suivantes pour gérer votre compte et assurer les services de facturation :",
@@ -675,15 +667,15 @@
           "legalBasis": "Base légale : nécessité contractuelle - Ces données sont indispensables à l'exécution de notre contrat avec vous pour la fourniture du service Cyqle."
         },
         "sessionData": {
-          "title": "Données de session (éphémères)",
-          "description": "Données générées lors de votre utilisation des sessions de bureau virtuel. Cette catégorie est par nature éphémère en raison de notre architecture d'environnements cloisonnés :",
+          "title": "Données de Session",
+          "description": "Données générées lorsque vous utilisez vos bureaux cloud :",
           "item1": "Fichiers, documents et code créés dans le système de fichiers isolé de votre session",
           "item2": "Logiciels installés et modifications de la configuration système",
           "item3": "Métadonnées de processus (applications en cours d'exécution, consommation de ressources)",
           "item4": "Activité réseau émanant de votre session (à des fins de surveillance de sécurité uniquement)",
           "legalBasis": "Base légale : nécessité contractuelle - Le traitement des données de session est indispensable pour vous fournir un environnement de bureau virtuel isolé et fonctionnel.",
-          "ephemeralNote": "Important : dans les sessions éphémères, les données de session sont chiffrées avec des clés uniques par session et sont effacées cryptographiquement à la fin de la session. Ces données ne peuvent pas être récupérées après suppression.",
-          "noAccessNote": "Garantie de confidentialité essentielle : Cyqle n'a PAS accès au contenu de votre session cloisonnée et n'y interfère pas. Nous ne pouvons ni lire vos fichiers, ni accéder à vos données, ni surveiller vos activités au sein de la session. Les seules données opérationnelles que nous pouvons collecter sont des journaux anonymisés (durée de session, utilisation des ressources), et uniquement lorsque vous nous y autorisez expressément (rapports de bug, demandes de support)."
+          "ephemeralNote": "Important : les fichiers de chaque bureau sont chiffrés avec une clé créée pour ce bureau. Tant que le bureau existe, nous conservons des copies de récupération chiffrées afin qu'une panne de serveur ne vous fasse pas perdre votre travail, et nous détenons les clés nécessaires pour les restaurer. Lorsque vous supprimez un bureau, ses fichiers et ses copies de récupération sont supprimés sous 7 jours.",
+          "noAccessNote": "Accès : comme nous exploitons votre bureau, nos systèmes peuvent techniquement accéder à son contenu, et son écran parvient à votre navigateur via nos serveurs. Notre personnel ne consulte ni vos fichiers, ni votre écran, ni votre activité, sauf pour assurer le fonctionnement du service, résoudre un problème que vous signalez, restaurer votre travail après une panne ou lorsque la loi l'exige. Nous enregistrons des données opérationnelles sur chaque bureau, comme ses heures de démarrage et d'arrêt, son utilisation des ressources et le nombre de minutes d'utilisation active."
         },
         "technicalData": {
           "title": "Données techniques et de diagnostic",
@@ -769,21 +761,21 @@
       },
       "retention": {
         "title": "5. Conservation et suppression des données",
-        "badge": "Architecture éphémère",
-        "intro": "L'une des principales garanties de confidentialité de Cyqle réside dans la nature éphémère de notre architecture d'environnements cloisonnés. Voici précisément comment nous gérons la conservation et la suppression des données :",
+        "badge": "Stockage chiffré",
+        "intro": "Voici combien de temps nous conservons les fichiers de vos bureaux et comment nous les supprimons :",
         "ephemeral": {
-          "title": "Sessions éphémères (comportement par défaut)",
-          "description": "Par défaut, toutes les sessions sont éphémères. Cela signifie que :",
+          "title": "Fichiers du bureau",
+          "description": "Sur toutes les formules :",
           "item1": "Chiffrement de session : le système de fichiers inscriptible de votre session est chiffré avec une clé AES-256 unique, générée aléatoirement au démarrage de la session",
-          "item2": "Suppression instantanée : lorsque vous fermez la session, la clé de chiffrement est immédiatement détruite, rendant toutes les données de session cryptographiquement irrécupérables",
-          "item3": "Aucune conservation : aucun fichier de session, logiciel installé ou contenu généré par l'utilisateur n'est conservé après la fin de la session"
+          "item2": "Copies de récupération : tant qu'un bureau existe, nous conservons des copies de récupération chiffrées de ses fichiers afin qu'une panne de serveur ne vous fasse pas perdre votre travail. Les clés de ces copies sont protégées par une clé de plateforme que nous détenons",
+          "item3": "Suppression : lorsque vous supprimez un bureau, il est retiré immédiatement du système en service, et ses copies de récupération sont supprimées sous 7 jours"
         },
         "persistent": {
-          "title": "Sessions persistantes (optionnelles, formules payantes uniquement)",
-          "description": "Si vous activez la persistance (disponible avec les formules payantes), vos données de session sont conservées comme suit :",
-          "item1": "Durée de stockage : les données persistantes sont conservées pendant la durée prévue par votre formule d'abonnement (p. ex. 30 jours pour Lite, 90 jours pour Pro)",
-          "item2": "Stockage chiffré : les données persistantes sont stockées dans un stockage par blocs chiffré, avec des clés de chiffrement uniques par utilisateur gérées via AWS KMS",
-          "item3": "Suppression manuelle : vous pouvez supprimer manuellement vos sessions persistantes à tout moment depuis votre tableau de bord"
+          "title": "Durée de conservation des bureaux",
+          "description": "Un bureau conserve ses fichiers jusqu'à ce que vous le supprimiez, dans les limites suivantes :",
+          "item1": "Formules payantes : les bureaux sont conservés tant que votre formule est active. Si votre formule prend fin, nous vous envoyons un e-mail, le bureau est mis en veille sur la formule gratuite pendant 7 jours, puis il est supprimé",
+          "item2": "Formule gratuite : un bureau gratuit peut être supprimé lorsque les minutes gratuites du jour sont épuisées, ou lorsqu'il reste en veille plus longtemps que la formule gratuite ne le permet",
+          "item3": "Suppression manuelle : vous pouvez supprimer n'importe quel bureau à tout moment depuis l'application"
         },
         "accountData": {
           "title": "Conservation des données de compte",
@@ -1160,7 +1152,7 @@
         },
         "dataRetention": {
           "title": "Conservation et suppression des données",
-          "description": "Par défaut, toutes les sessions sont éphémères - les données sont définitivement supprimées à la fin de la session et ne peuvent être récupérées. Les formules payantes (Lite, Pro) incluent la possibilité d'activer la persistance. Lorsque vous choisissez de rendre une session persistante, vos données sont conservées dans un stockage sécurisé conformément à la durée de conservation et aux limites de stockage de votre formule d'abonnement. Les sessions de la formule gratuite sont toujours éphémères, sans option de persistance. À l'expiration de la durée de conservation, ou à la résiliation du compte, toutes les données persistantes sont définitivement supprimées. Cyqle décline toute responsabilité en cas de perte de données résultant d'une suppression conforme aux présentes politiques."
+          "description": "Vos bureaux conservent leurs fichiers jusqu'à ce que vous les supprimiez, dans les limites de votre formule. Un bureau gratuit peut être supprimé lorsque les minutes gratuites du jour sont épuisées, ou lorsqu'il reste en veille plus longtemps que la formule gratuite ne le permet. Un bureau payant dont la formule prend fin est mis en veille sur la formule gratuite pendant 7 jours, puis supprimé. Un bureau supprimé est retiré immédiatement, et ses copies de récupération sous 7 jours. Lorsque votre compte est fermé, tous vos bureaux sont supprimés. Cyqle n'est pas responsable des pertes de données résultant d'une suppression conforme à ces politiques."
         }
       },
       "termination": {

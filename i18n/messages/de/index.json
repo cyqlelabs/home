@@ -68,13 +68,6 @@
       }
     },
     "powerTiers": {
-      "title": "Power-Stufen",
-      "description": "Skaliere deine Ressourcen für anspruchsvolle Aufgaben.",
-      "table": {
-        "tier": "Stufe",
-        "specs": "Specs",
-        "multiplier": "Multiplikator"
-      },
       "tiers": {
         "standard": {
           "name": "Standard"
@@ -432,7 +425,7 @@
       "items": [
         {
           "q": "Wie isoliert ist ein Desktop?",
-          "a": "Jeder Desktop läuft in seiner eigenen isolierten Umgebung, mit eigenem Netzwerk und eigenem Speicher, verschlüsselt mit Schlüsseln, die für diese Session erzeugt wurden. Dein Agent erreicht das Internet und alles, was du dort installierst, aber weder deinen Laptop noch die Dateien deiner anderen Desktops. Bildschirm und Eingaben laufen verschlüsselt über unsere Server zu deinem Browser."
+          "a": "Jeder Desktop läuft in seiner eigenen isolierten Umgebung, mit eigenem Netzwerk und eigenem Speicher, verschlüsselt mit Schlüsseln, die für diese Session erzeugt wurden. Dein Agent erreicht das Internet und alles, was du dort installierst, aber weder deinen Laptop noch die Dateien deiner anderen Desktops. Der Bildschirm läuft verschlüsselt über unsere Server zu deinem Browser."
         },
         {
           "q": "Kann ich mein eigenes Agenten-Framework nutzen?",
@@ -555,11 +548,10 @@
       "intro": "Ein vollständiger Linux-Desktop, in Sekunden live in deinem Browser. Teile einen Link und dein Team ist drin — jede Person mit eigenem Cursor und eigener Tastatur, alle gleichzeitig aktiv.",
       "items": [
         "Alle arbeiten gleichzeitig — alle steuern, niemand schaut nur zu",
-        "Standardmäßig ephemer: schließen, und es ist nachweisbar weg",
+        "Lösch einen Desktop, und seine Dateien sind innerhalb von 7 Tagen weg",
         "Erstelle einen Snapshot eines konfigurierten Desktops und nutze ihn immer wieder",
         "Pausiere eine Session und die Abrechnung stoppt; mach genau dort weiter, wo du warst",
-        "Zeichne Sessions auf und spiele sie ab — für Reviews, Audits oder Schulungen",
-        "Nutze den vollen Desktop vom Handy, mit nativen Touch-Gesten"
+        "Zeichne Sessions auf und spiele sie ab — für Reviews, Audits oder Schulungen"
       ],
       "note": "Zusammenarbeit gibt es in jedem Tarif, auch im kostenlosen. Sie ist kein Upsell — sie ist der ganze Sinn der Sache."
     },
@@ -569,7 +561,7 @@
       "paragraph1": "Ein Agent, der in einer Chatbox festsitzt, kann über Arbeit nur reden. Gib ihm einen Computer, und er kann sie erledigen: Apps öffnen, Befehle ausführen, browsen, Dateien verwalten.",
       "paragraph2": "Auf Cyqle bekommt jeder Agent einen echten Desktop. Starte pro Lauf eine saubere Maschine. Einmal konfigurieren, Snapshot erstellen, für parallele Läufe klonen. Häng vorgewärmte Desktops in deine CI-Pipelines. Reiß alles ab, wenn der Job erledigt ist.",
       "paragraph3": "Und weil der Desktop Multiplayer ist, ist der Agent einfach ein weiterer Nutzer an der Maschine. Du siehst seinen Cursor in Echtzeit. Bleibt er hängen, greifst du zu deinem eigenen Cursor und übernimmst — gleiche Session, ohne Umstände.",
-      "proof": "Teams betreiben Factor, unseren hauseigenen Agenten, schon genau so — und bringen auch eigene Agenten mit.",
+      "proof": "Factor, unser integrierter Agent, arbeitet genau so, und du kannst auch deine eigenen Agenten mitbringen.",
       "demo": {
         "agentLabel": "Agent",
         "humanLabel": "du",
@@ -609,7 +601,7 @@
       "title": "Dein Desktop gehört dir.",
       "items": [
         "Standardmäßig isoliert. Jeder Desktop hat sein eigenes Netzwerk und seinen eigenen Speicher, verschlüsselt mit einem eigens dafür erzeugten Schlüssel.",
-        "Offen über den Weg: Bildschirm und Eingaben laufen verschlüsselt über unsere Server.",
+        "Offen über den Weg: Der Bildschirm läuft verschlüsselt über unsere Server.",
         "Bezahlte Desktops behalten ihre Dateien zwischen Sessions, verschlüsselt gespeichert.",
         "Auf der Maschine sind alle Nutzer gleich — Mensch oder Agent, kostenlos oder bezahlt."
       ],
@@ -644,8 +636,8 @@
     "quickOverview": {
       "title": "Datenschutz auf einen Blick",
       "ephemeral": {
-        "title": "Standardmäßig ephemer",
-        "description": "Sitzungsdaten werden beim Schließen sofort gelöscht, sofern Sie keine Persistenz aktivieren"
+        "title": "Verschlüsselter Desktop-Speicher",
+        "description": "Die Dateien jedes Desktops werden mit einem eigenen Schlüssel verschlüsselt. Wenn Sie einen Desktop löschen, sind seine Dateien innerhalb von 7 Tagen entfernt."
       },
       "aiTransparency": {
         "title": "KI-Offenlegung",
@@ -664,7 +656,7 @@
       "dataCollection": {
         "title": "1. Datenerhebung & Rechtsgrundlage",
         "badge": "Privacy 3.0-Transparenz",
-        "intro": "Wir unterscheiden zwei primäre Datenkategorien: Kontodaten (erforderlich für Abrechnung und Kontoverwaltung) und Sitzungsdaten (ephemere Daten, die in Ihrer virtuellen Desktop-Umgebung entstehen).",
+        "intro": "Wir unterscheiden zwei Hauptkategorien von Daten: Kontodaten (erforderlich für Abrechnung und Kontoverwaltung) und Sitzungsdaten (Daten, die in Ihrem Cloud-Desktop entstehen).",
         "accountData": {
           "title": "Kontodaten (persistent)",
           "description": "Wir erheben und speichern die folgenden Informationen, um Ihr Konto zu verwalten und Abrechnungsdienste bereitzustellen:",
@@ -675,15 +667,15 @@
           "legalBasis": "Rechtsgrundlage: Vertragserfüllung – Diese Daten sind erforderlich, um unseren Vertrag mit Ihnen zur Bereitstellung des Cyqle-Dienstes zu erfüllen."
         },
         "sessionData": {
-          "title": "Sitzungsdaten (ephemer)",
-          "description": "Daten, die während Ihrer Nutzung virtueller Desktop-Sitzungen entstehen. Diese Kategorie ist aufgrund unserer abgeschotteten Umgebungsarchitektur von Natur aus ephemer:",
+          "title": "Sitzungsdaten",
+          "description": "Daten, die bei der Nutzung Ihrer Cloud-Desktops entstehen:",
           "item1": "Dateien, Dokumente und Code, die im isolierten Dateisystem Ihrer Sitzung erstellt werden",
           "item2": "Installierte Softwarepakete und Änderungen an der Systemkonfiguration",
           "item3": "Prozess-Metadaten (laufende Anwendungen, Ressourcenverbrauch)",
           "item4": "Von Ihrer Sitzung ausgehende Netzwerkaktivität (ausschließlich zur Sicherheitsüberwachung)",
           "legalBasis": "Rechtsgrundlage: Vertragserfüllung – Die Verarbeitung von Sitzungsdaten ist unerlässlich, um Ihnen eine isolierte, funktionsfähige virtuelle Desktop-Umgebung bereitzustellen.",
-          "ephemeralNote": "Wichtig: Sitzungsdaten in ephemeren Sitzungen werden mit einzigartigen, sitzungsspezifischen Schlüsseln verschlüsselt und bei Sitzungsende kryptografisch gelöscht. Diese Daten können nach der Löschung nicht wiederhergestellt werden.",
-          "noAccessNote": "Zentrale Datenschutzgarantie: Cyqle hat KEINEN Zugriff auf Inhalte Ihrer abgeschotteten Sitzung und greift nicht in diese ein. Wir können Ihre Dateien nicht lesen, nicht auf Ihre Daten zugreifen und Ihre Aktivitäten innerhalb der Sitzung nicht überwachen. Die einzigen Betriebsdaten, die wir gegebenenfalls erheben, sind anonymisierte Protokolle (Sitzungsdauer, Ressourcennutzung) – und nur, wenn Sie uns dies ausdrücklich erlauben (Fehlerberichte, Support-Anfragen)."
+          "ephemeralNote": "Wichtig: Die Dateien jedes Desktops werden mit einem eigens für diesen Desktop erzeugten Schlüssel verschlüsselt. Solange der Desktop besteht, bewahren wir verschlüsselte Wiederherstellungskopien auf, damit ein Serverausfall Ihre Arbeit nicht vernichtet, und wir verwahren die zur Wiederherstellung nötigen Schlüssel. Wenn Sie einen Desktop löschen, werden seine Dateien und Wiederherstellungskopien innerhalb von 7 Tagen gelöscht.",
+          "noAccessNote": "Zugriff: Da wir Ihren Desktop betreiben, können unsere Systeme technisch auf seine Inhalte zugreifen, und sein Bildschirm wird über unsere Server an Ihren Browser übertragen. Unsere Mitarbeitenden sehen sich Ihre Dateien, Ihren Bildschirm oder Ihre Aktivitäten nicht an, außer um den Dienst am Laufen zu halten, ein von Ihnen gemeldetes Problem zu beheben, Ihre Arbeit nach einem Ausfall wiederherzustellen oder wenn das Gesetz es verlangt. Wir erfassen Betriebsdaten zu jedem Desktop, etwa wann er startet und stoppt, seinen Ressourcenverbrauch und wie viele Minuten er aktiv genutzt wird."
         },
         "technicalData": {
           "title": "Technische & Diagnosedaten",
@@ -769,21 +761,21 @@
       },
       "retention": {
         "title": "5. Datenspeicherung & Löschung",
-        "badge": "Ephemere Architektur",
-        "intro": "Eine der zentralen Datenschutzfunktionen von Cyqle ist die ephemere Natur unserer abgeschotteten Umgebungsarchitektur. So handhaben wir Datenspeicherung und Löschung im Detail:",
+        "badge": "Verschlüsselter Speicher",
+        "intro": "So lange bewahren wir die Dateien Ihrer Desktops auf, und so löschen wir sie:",
         "ephemeral": {
-          "title": "Ephemere Sitzungen (Standardverhalten)",
-          "description": "Standardmäßig sind alle Sitzungen ephemer. Das bedeutet:",
+          "title": "Desktop-Dateien",
+          "description": "In allen Tarifen:",
           "item1": "Sitzungsverschlüsselung: Das beschreibbare Dateisystem Ihrer Sitzung wird mit einem einzigartigen, zufällig generierten AES-256-Schlüssel verschlüsselt, der bei Sitzungsbeginn erstellt wird",
-          "item2": "Sofortige Löschung: Wenn Sie die Sitzung schließen, wird der Verschlüsselungsschlüssel sofort vernichtet, wodurch alle Sitzungsdaten kryptografisch unwiederbringlich werden",
-          "item3": "Keine Aufbewahrung: Nach Sitzungsende werden keine Sitzungsdateien, keine installierte Software und keine nutzergenerierten Inhalte aufbewahrt"
+          "item2": "Wiederherstellungskopien: Solange ein Desktop besteht, bewahren wir verschlüsselte Wiederherstellungskopien seiner Dateien auf, damit ein Serverausfall Ihre Arbeit nicht vernichtet. Die Schlüssel zu diesen Kopien sind durch einen Plattformschlüssel geschützt, den wir verwahren",
+          "item3": "Löschung: Wenn Sie einen Desktop löschen, wird er sofort aus dem laufenden System entfernt, und seine Wiederherstellungskopien werden innerhalb von 7 Tagen gelöscht"
         },
         "persistent": {
-          "title": "Persistente Sitzungen (optional, nur kostenpflichtige Stufen)",
-          "description": "Wenn Sie Persistenz aktivieren (verfügbar in den kostenpflichtigen Tarifen), werden Ihre Sitzungsdaten wie folgt aufbewahrt:",
-          "item1": "Speicherdauer: Persistente Daten werden für die in Ihrer Abonnementstufe festgelegte Dauer aufbewahrt (z. B. 30 Tage bei Lite, 90 Tage bei Pro)",
-          "item2": "Verschlüsselte Speicherung: Persistente Daten werden in verschlüsseltem Blockspeicher mit einzigartigen, nutzerspezifischen Verschlüsselungsschlüsseln gespeichert, die über AWS KMS verwaltet werden",
-          "item3": "Manuelle Löschung: Sie können persistente Sitzungen jederzeit über Ihr Dashboard manuell löschen"
+          "title": "Wie lange Desktops aufbewahrt werden",
+          "description": "Ein Desktop behält seine Dateien, bis Sie ihn löschen, innerhalb dieser Grenzen:",
+          "item1": "Bezahlte Tarife: Desktops bleiben erhalten, solange Ihr Tarif aktiv ist. Endet Ihr Tarif, benachrichtigen wir Sie per E-Mail, der Desktop ruht 7 Tage im kostenlosen Tarif und wird danach gelöscht",
+          "item2": "Kostenloser Tarif: Ein kostenloser Desktop kann gelöscht werden, wenn die kostenlosen Minuten des Tages aufgebraucht sind oder wenn er länger ruht, als der kostenlose Tarif erlaubt",
+          "item3": "Manuelle Löschung: Sie können jeden Desktop jederzeit in der App löschen"
         },
         "accountData": {
           "title": "Aufbewahrung von Kontodaten",
@@ -1160,7 +1152,7 @@
         },
         "dataRetention": {
           "title": "Datenspeicherung & Löschung",
-          "description": "Standardmäßig sind alle Sitzungen ephemer – Daten werden bei Sitzungsende dauerhaft gelöscht und können nicht wiederhergestellt werden. Kostenpflichtige Stufen (Lite, Pro) beinhalten die Option, Persistenz zu aktivieren. Wenn Sie eine Sitzung persistieren, werden Ihre Daten gemäß der Aufbewahrungsfrist und den Speicherlimits Ihrer Abonnementstufe in sicherem Speicher aufbewahrt. Sitzungen der kostenlosen Stufe sind stets ephemer und ohne Persistenzoption. Nach Ablauf der Aufbewahrungsfrist oder bei Kontokündigung werden alle persistenten Daten dauerhaft gelöscht. Cyqle haftet nicht für Datenverluste durch Löschung gemäß diesen Richtlinien."
+          "description": "Ihre Desktops behalten ihre Dateien, bis Sie sie löschen, innerhalb der Grenzen Ihres Tarifs. Ein kostenloser Desktop kann gelöscht werden, wenn die kostenlosen Minuten des Tages aufgebraucht sind oder wenn er länger ruht, als der kostenlose Tarif erlaubt. Ein bezahlter Desktop, dessen Tarif endet, ruht 7 Tage im kostenlosen Tarif und wird danach gelöscht. Ein gelöschter Desktop wird sofort entfernt, seine Wiederherstellungskopien innerhalb von 7 Tagen. Wenn Ihr Konto geschlossen wird, werden alle Ihre Desktops gelöscht. Cyqle haftet nicht für Datenverluste durch eine Löschung gemäß diesen Richtlinien."
         }
       },
       "termination": {

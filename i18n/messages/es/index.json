@@ -68,13 +68,6 @@
       }
     },
     "powerTiers": {
-      "title": "Más potencia",
-      "description": "Más recursos cuando los necesites.",
-      "table": {
-        "tier": "Nivel",
-        "specs": "Recursos",
-        "multiplier": "Multiplicador"
-      },
       "tiers": {
         "standard": {
           "name": "Standard"
@@ -209,7 +202,7 @@
       "title": "Preguntas, respondidas",
       "items": [
         {
-          "q": "¿Qué pasa cuando Factor se traba?",
+          "q": "¿Qué pasa cuando Factor se atasca?",
           "a": "Pregunta. Cuando necesita un login, un código o una decisión de criterio, se detiene y te pregunta. También puedes usar tu propio cursor y tomar el control en cualquier momento, y después devolvérselo."
         },
         {
@@ -286,7 +279,7 @@
       "title": "¿Dónde debería correr tu agente?",
       "intro": "Un agente que hace clic y escribe necesita una computadora entera. La pregunta es de quién.",
       "columns": {
-        "laptop": "Tu notebook",
+        "laptop": "Tu laptop",
         "headless": "Servicio de navegador headless",
         "cyqle": "Escritorio de Cyqle"
       },
@@ -298,7 +291,7 @@
           "cyqle": "Un escritorio propio, con solo lo que tú pongas ahí"
         },
         {
-          "label": "Cuando se traba",
+          "label": "Cuando se atasca",
           "laptop": "Dejas lo que estás haciendo para desatascarlo",
           "headless": "Leer logs, adivinar, volver a correrlo",
           "cyqle": "Abres el mismo escritorio y tomas el control"
@@ -319,7 +312,7 @@
           "label": "Cuando una ejecución sale mal",
           "laptop": "Salió mal en tu máquina",
           "headless": "Queda contenida",
-          "cyqle": "Queda contenida. La cierras y inicias una copia limpia"
+          "cyqle": "Queda contenida. La cierras e inicias una copia limpia"
         }
       ]
     },
@@ -329,7 +322,7 @@
         {
           "label": "aislamiento",
           "title": "Su propia red y su propio disco",
-          "description": "Cada escritorio tiene su propia red y su propio almacenamiento, cifrado con claves creadas para esa sesión. Nada de tu notebook viaja con él, salvo lo que tú envíes."
+          "description": "Cada escritorio tiene su propia red y su propio almacenamiento, cifrado con claves creadas para esa sesión. Nada de tu laptop viaja con él, salvo lo que tú envíes."
         },
         {
           "label": "escritorio completo",
@@ -432,7 +425,7 @@
       "items": [
         {
           "q": "¿Qué tan aislado está un escritorio?",
-          "a": "Cada escritorio corre en su propio entorno aislado, con su propia red y su propio almacenamiento, cifrado con claves creadas para esa sesión. Tu agente llega a internet y a lo que instales ahí, no a tu notebook ni a los archivos de tus otros escritorios. La pantalla y lo que escribes viajan por nuestros servidores hasta tu navegador, cifrados en tránsito."
+          "a": "Cada escritorio corre en su propio entorno aislado, con su propia red y su propio almacenamiento, cifrado con claves creadas para esa sesión. Tu agente llega a internet y a lo que instales ahí, no a tu laptop ni a los archivos de tus otros escritorios. La pantalla llega a tu navegador a través de nuestros servidores, cifrada en tránsito."
         },
         {
           "q": "¿Puedo usar mi propio framework de agentes?",
@@ -448,7 +441,7 @@
         },
         {
           "q": "¿Cómo corro agentes en paralelo?",
-          "a": "Sácale un snapshot a un escritorio configurado y inicia un clon por tarea desde la API. Cada clon es su propio escritorio, y puedes correr a la vez tantos como escritorios tengas en tu cuenta."
+          "a": "Sácale un snapshot a un escritorio configurado e inicia un clon por tarea desde la API. Cada clon es su propio escritorio, y puedes correr a la vez tantos como escritorios tengas en tu cuenta."
         },
         {
           "q": "¿Cuánto cuesta?",
@@ -555,11 +548,10 @@
       "intro": "Un escritorio Linux completo, vivo en tu navegador en segundos. Comparte un enlace y tu equipo está adentro: cada persona con su propio cursor y teclado, todos actuando a la vez.",
       "items": [
         "Todos trabajan en simultáneo: sin turnos ni espectadores",
-        "Efímero por defecto: lo cierras y desaparece, de forma demostrable",
+        "Elimina un escritorio y sus archivos desaparecen en 7 días como máximo",
         "Saca un snapshot de un escritorio configurado y reutilízalo para siempre",
         "Pausa una sesión y la facturación se detiene; retoma exactamente donde quedaste",
-        "Graba sesiones y reprodúcelas para revisiones, auditorías o capacitación",
-        "Usa el escritorio completo desde el teléfono, con gestos táctiles nativos"
+        "Graba sesiones y reprodúcelas para revisiones, auditorías o capacitación"
       ],
       "note": "La colaboración está en todos los planes, incluido el gratuito. No es el upsell. Es la idea."
     },
@@ -569,7 +561,7 @@
       "paragraph1": "Un agente encerrado en un chat solo puede hablar del trabajo. Dale una computadora y puede hacerlo: abrir aplicaciones, ejecutar comandos, navegar, administrar archivos.",
       "paragraph2": "En Cyqle, cada agente tiene un escritorio real. Inicia una máquina limpia por ejecución. Configura una vez, saca un snapshot y clónalo para corridas en paralelo. Usa escritorios precalentados en tus pipelines de CI. Elimínalo todo cuando el trabajo termina.",
       "paragraph3": "Y como el escritorio es multijugador, el agente es un usuario más en la máquina. Ves su cursor moverse en tiempo real. Si se atasca, usas tu propio cursor y tomas el control: misma sesión, sin ceremonia.",
-      "proof": "Hay equipos que ya usan así a Factor, nuestro agente propio, y que traen sus propios agentes también.",
+      "proof": "Factor, nuestro agente integrado, funciona así, y también puedes traer tus propios agentes.",
       "demo": {
         "agentLabel": "agente",
         "humanLabel": "tú",
@@ -609,7 +601,7 @@
       "title": "Tu escritorio es tuyo.",
       "items": [
         "Aislado por defecto. Cada escritorio tiene su propia red y su propio almacenamiento, cifrado con una clave creada para él.",
-        "Claros sobre el camino: la pantalla y lo que escribes pasan por nuestros servidores, cifrados en tránsito.",
+        "Claros sobre el camino: la pantalla pasa por nuestros servidores, cifrada en tránsito.",
         "Los escritorios de pago conservan sus archivos entre sesiones, cifrados en reposo.",
         "Todos los usuarios son iguales en la máquina: humano o agente, plan gratuito o pago."
       ],
@@ -644,8 +636,8 @@
     "quickOverview": {
       "title": "Privacidad de un vistazo",
       "ephemeral": {
-        "title": "Efímero por defecto",
-        "description": "Los datos de sesión se borran instantáneamente al cerrar, a menos que habilite la persistencia"
+        "title": "Almacenamiento cifrado de escritorios",
+        "description": "Los archivos de cada escritorio se cifran con su propia clave. Si elimina un escritorio, sus archivos desaparecen en un plazo de 7 días."
       },
       "aiTransparency": {
         "title": "Divulgación de IA",
@@ -664,7 +656,7 @@
       "dataCollection": {
         "title": "1. Recopilación de datos y base legal",
         "badge": "Transparencia Privacidad 3.0",
-        "intro": "Distinguimos entre dos categorías principales de datos: Datos de Cuenta (necesarios para facturación y gestión de cuenta) y Datos de Sesión (datos efímeros generados dentro de su entorno de escritorio virtual).",
+        "intro": "Distinguimos dos categorías principales de datos: Datos de Cuenta (necesarios para la facturación y la gestión de la cuenta) y Datos de Sesión (datos generados dentro de su escritorio en la nube).",
         "accountData": {
           "title": "Datos de cuenta (persistentes)",
           "description": "Recopilamos y almacenamos la siguiente información para gestionar su cuenta y proporcionar servicios de facturación:",
@@ -675,15 +667,15 @@
           "legalBasis": "Base Legal: Necesidad Contractual - Estos datos son necesarios para cumplir nuestro contrato con usted de proporcionar el servicio Cyqle."
         },
         "sessionData": {
-          "title": "Datos de sesión (efímeros)",
-          "description": "Datos generados durante su uso de sesiones de escritorio virtual. Esta categoría es inherentemente efímera debido a nuestra arquitectura de entorno aislado:",
+          "title": "Datos de Sesión",
+          "description": "Datos generados mientras usa sus escritorios en la nube:",
           "item1": "Archivos, documentos y código creados dentro del sistema de archivos aislado de su sesión",
           "item2": "Paquetes de software instalados y cambios de configuración del sistema",
           "item3": "Metadatos de procesos (aplicaciones en ejecución, consumo de recursos)",
           "item4": "Actividad de red originada desde su sesión (solo para monitoreo de seguridad)",
           "legalBasis": "Base Legal: Necesidad Contractual - El procesamiento de datos de sesión es esencial para proporcionarle un entorno de escritorio virtual aislado y funcional.",
-          "ephemeralNote": "Importante: Los datos de sesión en sesiones efímeras se cifran con claves únicas por sesión y se borran criptográficamente al terminar la sesión. Estos datos no se pueden recuperar después de la eliminación.",
-          "noAccessNote": "Garantía Crítica de Privacidad: Cyqle NO tiene acceso ni interfiere con nada dentro de su sesión aislada. No podemos leer sus archivos, acceder a sus datos o monitorear sus actividades dentro de la sesión. Los únicos datos operacionales que podemos recopilar son registros anonimizados (duración de sesión, uso de recursos) y solo cuando usted nos lo permite expresamente (reportes de errores, solicitudes de soporte)."
+          "ephemeralNote": "Importante: Los archivos de cada escritorio se cifran con una clave creada para ese escritorio. Mientras el escritorio existe, conservamos copias de recuperación cifradas para que una falla del servidor no le haga perder su trabajo, y guardamos las claves necesarias para restaurarlas. Cuando elimina un escritorio, sus archivos y copias de recuperación se eliminan en un plazo de 7 días.",
+          "noAccessNote": "Acceso: Como operamos su escritorio, nuestros sistemas pueden acceder técnicamente a su contenido, y su pantalla llega a su navegador a través de nuestros servidores. Nuestro personal no mira sus archivos, su pantalla ni su actividad, salvo para mantener el servicio en funcionamiento, resolver un problema que usted reporte, restaurar su trabajo tras una falla o cuando la ley lo exija. Registramos datos operativos de cada escritorio, como cuándo se inicia y se detiene, su uso de recursos y cuántos minutos se usa activamente."
         },
         "technicalData": {
           "title": "Datos técnicos y de diagnóstico",
@@ -769,21 +761,21 @@
       },
       "retention": {
         "title": "5. Retención y eliminación de datos",
-        "badge": "Arquitectura efímera",
-        "intro": "Una de las características principales de privacidad de Cyqle es la naturaleza efímera de nuestra arquitectura de entorno aislado. Aquí está exactamente cómo manejamos la retención y eliminación de datos:",
+        "badge": "Almacenamiento cifrado",
+        "intro": "Así es como conservamos los archivos de sus escritorios y cómo los eliminamos:",
         "ephemeral": {
-          "title": "Sesiones efímeras (comportamiento predeterminado)",
-          "description": "Por defecto, todas las sesiones son efímeras. Esto significa:",
+          "title": "Archivos del escritorio",
+          "description": "En todos los planes:",
           "item1": "Cifrado de Sesión: El sistema de archivos escribible de su sesión se cifra con una clave AES-256 única generada aleatoriamente creada al inicio de la sesión",
-          "item2": "Eliminación Instantánea: Cuando cierra la sesión, la clave de cifrado se destruye inmediatamente, haciendo que todos los datos de sesión sean criptográficamente irrecuperables",
-          "item3": "Retención Cero: No se retienen archivos de sesión, software instalado o contenido generado por el usuario después de la terminación de la sesión"
+          "item2": "Copias de Recuperación: Mientras un escritorio existe, conservamos copias de recuperación cifradas de sus archivos para que una falla del servidor no le haga perder su trabajo. Las claves de estas copias están protegidas por una clave de plataforma que guardamos nosotros",
+          "item3": "Eliminación: Cuando elimina un escritorio, se quita del sistema en funcionamiento de inmediato, y sus copias de recuperación se eliminan en un plazo de 7 días"
         },
         "persistent": {
-          "title": "Sesiones persistentes (opcional, solo niveles pagados)",
-          "description": "Si habilita la persistencia (disponible en los planes de pago), sus datos de sesión se retienen de la siguiente manera:",
-          "item1": "Duración de Almacenamiento: Los datos persistentes se retienen durante la duración especificada por su nivel de suscripción (por ejemplo, 30 días para Lite, 90 días para Pro)",
-          "item2": "Almacenamiento Cifrado: Los datos persistentes se almacenan en almacenamiento de bloques cifrado con claves de cifrado únicas por usuario gestionadas a través de AWS KMS",
-          "item3": "Eliminación Manual: Puede eliminar manualmente sesiones persistentes en cualquier momento a través de su panel de control"
+          "title": "Cuánto tiempo se conservan los escritorios",
+          "description": "Un escritorio conserva sus archivos hasta que usted lo elimina, dentro de estos límites:",
+          "item1": "Planes de Pago: Los escritorios se conservan mientras su plan está activo. Si su plan termina, le enviamos un correo, el escritorio duerme en el plan gratuito durante 7 días y luego se elimina",
+          "item2": "Plan Gratuito: Un escritorio gratuito puede eliminarse cuando se agotan los minutos gratuitos del día o cuando permanece dormido más tiempo del que permite el plan gratuito",
+          "item3": "Eliminación Manual: Puede eliminar cualquier escritorio en cualquier momento desde la aplicación"
         },
         "accountData": {
           "title": "Retención de datos de cuenta",
@@ -1160,7 +1152,7 @@
         },
         "dataRetention": {
           "title": "Retención y eliminación de datos",
-          "description": "Por defecto, todas las sesiones son efímeras - los datos se eliminan permanentemente al terminar la sesión y no se pueden recuperar. Los niveles de pago (Lite, Pro) incluyen la opción de habilitar persistencia. Cuando elige persistir una sesión, sus datos se retienen en almacenamiento seguro según el período de retención y los límites de almacenamiento de su nivel de suscripción. Las sesiones del nivel gratuito son siempre efímeras sin opción de persistencia. Después de que expire el período de retención, o tras la terminación de la cuenta, todos los datos persistentes se eliminan permanentemente. Cyqle no es responsable de la pérdida de datos debido a la eliminación según estas políticas."
+          "description": "Sus escritorios conservan sus archivos hasta que usted los elimina, dentro de los límites de su plan. Un escritorio gratuito puede eliminarse cuando se agotan los minutos gratuitos del día o cuando permanece dormido más tiempo del que permite el plan gratuito. Un escritorio de pago cuyo plan termina duerme en el plan gratuito durante 7 días y luego se elimina. Un escritorio eliminado se quita de inmediato, y sus copias de recuperación en un plazo de 7 días. Cuando se cierra su cuenta, se eliminan todos sus escritorios. Cyqle no se responsabiliza por la pérdida de datos debida a la eliminación conforme a estas políticas."
         }
       },
       "termination": {

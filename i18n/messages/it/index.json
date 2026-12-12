@@ -68,13 +68,6 @@
       }
     },
     "powerTiers": {
-      "title": "Livelli Power",
-      "description": "Scala le risorse per le attività più esigenti.",
-      "table": {
-        "tier": "Livello",
-        "specs": "Specifiche",
-        "multiplier": "Moltiplicatore"
-      },
       "tiers": {
         "standard": {
           "name": "Standard"
@@ -432,7 +425,7 @@
       "items": [
         {
           "q": "Quanto è isolato un desktop?",
-          "a": "Ogni desktop gira nel suo ambiente isolato, con la sua rete e il suo spazio di archiviazione, cifrato con chiavi create per quella sessione. Il tuo agente raggiunge internet e ciò che installi lì, non il tuo portatile né i file dei tuoi altri desktop. Lo schermo e i tuoi input passano dai nostri server fino al tuo browser, cifrati in transito."
+          "a": "Ogni desktop gira nel suo ambiente isolato, con la sua rete e il suo spazio di archiviazione, cifrato con chiavi create per quella sessione. Il tuo agente raggiunge internet e ciò che installi lì, non il tuo portatile né i file dei tuoi altri desktop. Lo schermo arriva al tuo browser passando dai nostri server, cifrato in transito."
         },
         {
           "q": "Posso usare il mio framework di agenti?",
@@ -555,11 +548,10 @@
       "intro": "Un desktop Linux completo, vivo nel tuo browser in pochi secondi. Condividi un link e il tuo team è dentro — ogni persona con il proprio cursore e la propria tastiera, tutti in azione nello stesso momento.",
       "items": [
         "Tutti lavorano contemporaneamente — niente piloti né passeggeri",
-        "Effimero per impostazione predefinita: lo chiudi e sparisce, in modo dimostrabile",
+        "Elimina un desktop e i suoi file spariscono entro 7 giorni",
         "Fai lo snapshot di un desktop configurato e riusalo per sempre",
         "Metti in pausa una sessione e la fatturazione si ferma; riprendi esattamente da dove eri",
-        "Registra le sessioni e riproducile per review, audit o formazione",
-        "Usa il desktop completo dal telefono, con gesti touch nativi"
+        "Registra le sessioni e riproducile per review, audit o formazione"
       ],
       "note": "La collaborazione c'è in ogni piano, incluso quello gratuito. Non è l'extra che ti vendiamo dopo: è il cuore del prodotto."
     },
@@ -569,7 +561,7 @@
       "paragraph1": "Un agente chiuso in una chat può solo parlare del lavoro. Dagli un computer e il lavoro lo fa: apre applicazioni, esegue comandi, naviga, gestisce file.",
       "paragraph2": "Su Cyqle ogni agente ha un desktop vero. Avvia una macchina pulita per ogni esecuzione. Configura una volta, fai lo snapshot e clonalo per esecuzioni parallele. Inserisci desktop preriscaldati nelle tue pipeline di CI. Smantella tutto quando il lavoro è finito.",
       "paragraph3": "E siccome il desktop è multiplayer, l'agente è solo un altro utente della macchina. Guardi il suo cursore muoversi in tempo reale. Se si blocca, prendi il tuo cursore e subentri — stessa sessione, senza cerimonie.",
-      "proof": "Ci sono già team che usano così Factor, il nostro agente interno — e che portano anche i propri agenti.",
+      "proof": "Factor, il nostro agente integrato, funziona così, e puoi portare anche i tuoi agenti.",
       "demo": {
         "agentLabel": "agente",
         "humanLabel": "tu",
@@ -609,7 +601,7 @@
       "title": "Il tuo desktop è tuo.",
       "items": [
         "Isolato per impostazione predefinita. Ogni desktop ha la sua rete e il suo spazio di archiviazione, cifrato con una chiave creata apposta.",
-        "Chiari sul percorso: lo schermo e i tuoi input passano dai nostri server, cifrati in transito.",
+        "Chiari sul percorso: lo schermo passa dai nostri server, cifrato in transito.",
         "I desktop a pagamento conservano i file tra una sessione e l'altra, cifrati a riposo.",
         "Sulla macchina tutti gli utenti sono uguali — umano o agente, piano gratuito o a pagamento."
       ],
@@ -644,8 +636,8 @@
     "quickOverview": {
       "title": "La privacy in sintesi",
       "ephemeral": {
-        "title": "Effimero per impostazione predefinita",
-        "description": "I dati di sessione vengono eliminati immediatamente alla chiusura, salvo attivazione della persistenza"
+        "title": "Archiviazione cifrata dei desktop",
+        "description": "I file di ogni desktop sono cifrati con una chiave dedicata. Quando un desktop viene eliminato, i suoi file spariscono entro 7 giorni."
       },
       "aiTransparency": {
         "title": "Informativa sull'AI",
@@ -664,7 +656,7 @@
       "dataCollection": {
         "title": "1. Raccolta dei dati e base giuridica",
         "badge": "Trasparenza Privacy 3.0",
-        "intro": "Distinguiamo tra due categorie principali di dati: i Dati dell'Account (necessari per la fatturazione e la gestione dell'account) e i Dati di Sessione (dati effimeri generati all'interno dell'ambiente desktop virtuale).",
+        "intro": "Distinguiamo due categorie principali di dati: Dati dell'Account (necessari per la fatturazione e la gestione dell'account) e Dati di Sessione (dati generati all'interno del desktop cloud dell'utente).",
         "accountData": {
           "title": "Dati dell'account (persistenti)",
           "description": "Raccogliamo e conserviamo le seguenti informazioni per gestire l'account e fornire i servizi di fatturazione:",
@@ -675,15 +667,15 @@
           "legalBasis": "Base Giuridica: Necessità Contrattuale - Questi dati sono necessari per adempiere al contratto stipulato con l'utente per la fornitura del servizio Cyqle."
         },
         "sessionData": {
-          "title": "Dati di sessione (effimeri)",
-          "description": "Dati generati durante l'uso delle sessioni di desktop virtuale. Questa categoria è intrinsecamente effimera grazie alla nostra architettura ad ambienti isolati (jailed):",
+          "title": "Dati di Sessione",
+          "description": "Dati generati durante l'uso dei desktop cloud:",
           "item1": "File, documenti e codice creati all'interno del filesystem isolato della sessione",
           "item2": "Pacchetti software installati e modifiche alla configurazione di sistema",
           "item3": "Metadati dei processi (applicazioni in esecuzione, consumo di risorse)",
           "item4": "Attività di rete originata dalla sessione (esclusivamente per il monitoraggio di sicurezza)",
           "legalBasis": "Base Giuridica: Necessità Contrattuale - Il trattamento dei dati di sessione è essenziale per fornire all'utente un ambiente desktop virtuale isolato e funzionale.",
-          "ephemeralNote": "Importante: i dati delle sessioni effimere sono crittografati con chiavi uniche per singola sessione e vengono cancellati crittograficamente alla terminazione della sessione. Questi dati non possono essere recuperati dopo l'eliminazione.",
-          "noAccessNote": "Garanzia Fondamentale di Privacy: Cyqle NON ha accesso ai contenuti della sessione isolata dell'utente né vi interferisce. Non possiamo leggere i file, accedere ai dati o monitorare le attività all'interno della sessione. Gli unici dati operativi che potremmo raccogliere sono log anonimizzati (durata della sessione, utilizzo delle risorse) e solo previa espressa autorizzazione dell'utente (segnalazioni di bug, richieste di supporto)."
+          "ephemeralNote": "Importante: i file di ogni desktop sono cifrati con una chiave creata per quel desktop. Finché il desktop esiste, conserviamo copie di ripristino cifrate affinché un guasto del server non faccia perdere il lavoro all'utente, e custodiamo le chiavi necessarie per ripristinarle. Quando l'utente elimina un desktop, i suoi file e le copie di ripristino vengono eliminati entro 7 giorni.",
+          "noAccessNote": "Accesso: poiché gestiamo il desktop dell'utente, i nostri sistemi possono tecnicamente accedere al suo contenuto, e il suo schermo arriva al browser passando dai nostri server. Il nostro personale non guarda i file, lo schermo o l'attività dell'utente, salvo per mantenere il servizio in funzione, risolvere un problema segnalato dall'utente, ripristinarne il lavoro dopo un guasto o quando la legge lo richiede. Registriamo dati operativi su ogni desktop, come quando si avvia e si arresta, il suo uso delle risorse e quanti minuti viene usato attivamente."
         },
         "technicalData": {
           "title": "Dati tecnici e diagnostici",
@@ -769,21 +761,21 @@
       },
       "retention": {
         "title": "5. Conservazione e cancellazione dei dati",
-        "badge": "Architettura effimera",
-        "intro": "Una delle caratteristiche fondamentali di Cyqle in materia di privacy è la natura effimera della nostra architettura ad ambienti isolati. Ecco esattamente come gestiamo la conservazione e la cancellazione dei dati:",
+        "badge": "Archiviazione cifrata",
+        "intro": "Ecco per quanto tempo conserviamo i file dei desktop e come li eliminiamo:",
         "ephemeral": {
-          "title": "Sessioni effimere (comportamento predefinito)",
-          "description": "Per impostazione predefinita, tutte le sessioni sono effimere. Ciò significa che:",
+          "title": "File del desktop",
+          "description": "Su tutti i piani:",
           "item1": "Crittografia della Sessione: il filesystem scrivibile della sessione è crittografato con una chiave AES-256 unica, generata casualmente all'avvio della sessione",
-          "item2": "Cancellazione Immediata: alla chiusura della sessione, la chiave di crittografia viene immediatamente distrutta, rendendo tutti i dati di sessione crittograficamente irrecuperabili",
-          "item3": "Zero Conservazione: nessun file di sessione, software installato o contenuto generato dall'utente viene conservato dopo la terminazione della sessione"
+          "item2": "Copie di Ripristino: finché un desktop esiste, conserviamo copie di ripristino cifrate dei suoi file affinché un guasto del server non faccia perdere il lavoro. Le chiavi di queste copie sono protette da una chiave di piattaforma che custodiamo noi",
+          "item3": "Eliminazione: quando l'utente elimina un desktop, questo viene rimosso subito dal sistema in funzione, e le sue copie di ripristino vengono eliminate entro 7 giorni"
         },
         "persistent": {
-          "title": "Sessioni persistenti (opzionali, solo piani a pagamento)",
-          "description": "Se l'utente attiva la persistenza (disponibile sui piani a pagamento), i dati di sessione vengono conservati come segue:",
-          "item1": "Durata della Conservazione: i dati persistenti vengono conservati per la durata prevista dal piano di abbonamento (ad es. 30 giorni per Lite, 90 giorni per Pro)",
-          "item2": "Archiviazione Crittografata: i dati persistenti sono conservati in storage a blocchi crittografato, con chiavi di crittografia uniche per utente gestite tramite AWS KMS",
-          "item3": "Cancellazione Manuale: l'utente può eliminare manualmente le sessioni persistenti in qualsiasi momento dalla propria dashboard"
+          "title": "Per quanto tempo vengono conservati i desktop",
+          "description": "Un desktop conserva i suoi file finché l'utente non lo elimina, entro questi limiti:",
+          "item1": "Piani a Pagamento: i desktop vengono conservati finché il piano è attivo. Se il piano termina, inviamo un'email all'utente, il desktop resta in sospensione sul piano gratuito per 7 giorni e poi viene eliminato",
+          "item2": "Piano Gratuito: un desktop gratuito può essere eliminato quando finiscono i minuti gratuiti del giorno o quando resta in sospensione più a lungo di quanto consenta il piano gratuito",
+          "item3": "Eliminazione Manuale: l'utente può eliminare qualsiasi desktop in qualsiasi momento dall'app"
         },
         "accountData": {
           "title": "Conservazione dei dati dell'account",
@@ -1160,7 +1152,7 @@
         },
         "dataRetention": {
           "title": "Conservazione e cancellazione dei dati",
-          "description": "Per impostazione predefinita, tutte le sessioni sono effimere: i dati vengono eliminati definitivamente alla terminazione della sessione e non possono essere recuperati. I piani a pagamento (Lite, Pro) includono la possibilità di attivare la persistenza. Quando l'utente sceglie di rendere persistente una sessione, i dati vengono conservati in storage sicuro secondo il periodo di conservazione e i limiti di archiviazione del proprio piano di abbonamento. Le sessioni del piano gratuito sono sempre effimere, senza opzione di persistenza. Alla scadenza del periodo di conservazione, o alla chiusura dell'account, tutti i dati persistenti vengono eliminati definitivamente. Cyqle non è responsabile della perdita di dati dovuta a cancellazioni effettuate in conformità alle presenti politiche."
+          "description": "I desktop dell'utente conservano i loro file finché l'utente non li elimina, entro i limiti del suo piano. Un desktop gratuito può essere eliminato quando finiscono i minuti gratuiti del giorno o quando resta in sospensione più a lungo di quanto consenta il piano gratuito. Un desktop a pagamento il cui piano termina resta in sospensione sul piano gratuito per 7 giorni e poi viene eliminato. Un desktop eliminato viene rimosso subito, e le sue copie di ripristino entro 7 giorni. Alla chiusura dell'account, tutti i desktop dell'utente vengono eliminati. Cyqle non è responsabile della perdita di dati dovuta a un'eliminazione conforme a queste politiche."
         }
       },
       "termination": {

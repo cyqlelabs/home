@@ -68,13 +68,6 @@
       }
     },
     "powerTiers": {
-      "title": "Níveis Power",
-      "description": "Escale seus recursos para tarefas exigentes.",
-      "table": {
-        "tier": "Nível",
-        "specs": "Especificações",
-        "multiplier": "Multiplicador"
-      },
       "tiers": {
         "standard": {
           "name": "Standard"
@@ -432,7 +425,7 @@
       "items": [
         {
           "q": "Quão isolado é um desktop?",
-          "a": "Cada desktop roda em seu próprio ambiente isolado, com rede própria e armazenamento próprio, criptografado com chaves criadas para aquela sessão. Seu agente acessa a internet e o que você instalar ali, não o seu notebook nem os arquivos dos seus outros desktops. A tela e o que você digita passam pelos nossos servidores até o seu navegador, criptografados em trânsito."
+          "a": "Cada desktop roda em seu próprio ambiente isolado, com rede própria e armazenamento próprio, criptografado com chaves criadas para aquela sessão. Seu agente acessa a internet e o que você instalar ali, não o seu notebook nem os arquivos dos seus outros desktops. A tela chega ao seu navegador pelos nossos servidores, criptografada em trânsito."
         },
         {
           "q": "Posso usar meu próprio framework de agentes?",
@@ -555,11 +548,10 @@
       "intro": "Um desktop Linux completo, vivo no seu navegador em segundos. Compartilhe um link e a sua equipe está dentro — cada pessoa com o próprio cursor e teclado, todos agindo ao mesmo tempo.",
       "items": [
         "Todo mundo trabalha ao mesmo tempo — sem quem controla e quem só assiste",
-        "Efêmero por padrão: feche e ele some, de forma comprovável",
+        "Exclua um desktop e os arquivos dele somem em até 7 dias",
         "Tire um snapshot de um desktop configurado e reutilize para sempre",
         "Pause uma sessão e a cobrança para; retome exatamente de onde parou",
-        "Grave sessões e reproduza depois, para revisões, auditorias ou treinamento",
-        "Use o desktop completo do celular, com gestos de toque nativos"
+        "Grave sessões e reproduza depois, para revisões, auditorias ou treinamento"
       ],
       "note": "A colaboração está em todos os planos, inclusive no gratuito. Não é um extra pago. É a razão de ser do produto."
     },
@@ -569,7 +561,7 @@
       "paragraph1": "Um agente preso numa caixa de chat só consegue falar sobre o trabalho. Dê a ele um computador e ele faz o trabalho: abre aplicativos, roda comandos, navega, gerencia arquivos.",
       "paragraph2": "No Cyqle, cada agente tem um desktop de verdade. Suba uma máquina limpa por execução. Configure uma vez, tire um snapshot e clone para execuções em paralelo. Coloque desktops pré-aquecidos nos seus pipelines de CI. Derrube tudo quando o trabalho terminar.",
       "paragraph3": "E como o desktop é multiplayer, o agente é só mais um usuário na máquina. Você vê o cursor dele se mover em tempo real. Se ele travar, você pega o seu próprio cursor e assume — mesma sessão, sem cerimônia.",
-      "proof": "Já tem equipe rodando o Factor, nosso agente próprio, desse jeito — e trazendo os próprios agentes também.",
+      "proof": "Factor, nosso agente integrado, funciona assim, e você também pode trazer seus próprios agentes.",
       "demo": {
         "agentLabel": "agente",
         "humanLabel": "você",
@@ -609,7 +601,7 @@
       "title": "Seu desktop é seu.",
       "items": [
         "Isolado por padrão. Cada desktop tem rede própria e armazenamento próprio, criptografado com uma chave criada para ele.",
-        "Claros sobre o caminho: a tela e o que você digita passam pelos nossos servidores, criptografados em trânsito.",
+        "Claros sobre o caminho: a tela passa pelos nossos servidores, criptografada em trânsito.",
         "Desktops pagos mantêm seus arquivos entre sessões, criptografados em repouso.",
         "Todos os usuários são iguais na máquina — humano ou agente, plano gratuito ou pago."
       ],
@@ -644,8 +636,8 @@
     "quickOverview": {
       "title": "Privacidade em resumo",
       "ephemeral": {
-        "title": "Efêmero por padrão",
-        "description": "Os dados da sessão são apagados instantaneamente quando você a fecha, a menos que você ative a persistência"
+        "title": "Armazenamento criptografado dos desktops",
+        "description": "Os arquivos de cada desktop são criptografados com uma chave própria. Ao excluir um desktop, os arquivos dele somem em até 7 dias."
       },
       "aiTransparency": {
         "title": "Divulgação de IA",
@@ -664,7 +656,7 @@
       "dataCollection": {
         "title": "1. Coleta de dados e base legal",
         "badge": "Transparência Privacidade 3.0",
-        "intro": "Distinguimos duas categorias principais de dados: Dados de Conta (necessários para cobrança e gestão da conta) e Dados de Sessão (dados efêmeros gerados dentro do seu ambiente de desktop virtual).",
+        "intro": "Distinguimos duas categorias principais de dados: Dados da Conta (necessários para cobrança e gestão da conta) e Dados de Sessão (dados gerados dentro do seu desktop na nuvem).",
         "accountData": {
           "title": "Dados de Conta (persistentes)",
           "description": "Coletamos e armazenamos as seguintes informações para gerenciar sua conta e prestar serviços de cobrança:",
@@ -675,15 +667,15 @@
           "legalBasis": "Base Legal: Necessidade Contratual — Estes dados são necessários para cumprir nosso contrato com você e fornecer o serviço Cyqle."
         },
         "sessionData": {
-          "title": "Dados de Sessão (efêmeros)",
-          "description": "Dados gerados durante o uso das sessões de desktop virtual. Esta categoria é inerentemente efêmera devido à nossa arquitetura de ambiente isolado:",
+          "title": "Dados de Sessão",
+          "description": "Dados gerados enquanto você usa seus desktops na nuvem:",
           "item1": "Arquivos, documentos e código criados no sistema de arquivos isolado da sua sessão",
           "item2": "Pacotes de software instalados e alterações na configuração do sistema",
           "item3": "Metadados de processos (aplicações em execução, consumo de recursos)",
           "item4": "Atividade de rede originada da sua sessão (apenas para monitoramento de segurança)",
           "legalBasis": "Base Legal: Necessidade Contratual — O processamento dos dados de sessão é essencial para fornecer a você um ambiente de desktop virtual isolado e funcional.",
-          "ephemeralNote": "Importante: Os dados de sessões efêmeras são criptografados com chaves únicas por sessão e apagados criptograficamente no encerramento da sessão. Esses dados não podem ser recuperados após a exclusão.",
-          "noAccessNote": "Garantia Crítica de Privacidade: A Cyqle NÃO tem acesso nem interfere em nada dentro da sua sessão isolada. Não podemos ler seus arquivos, acessar seus dados nem monitorar suas atividades dentro da sessão. Os únicos dados operacionais que podemos coletar são registros anonimizados (duração da sessão, uso de recursos), e somente quando você expressamente nos permitir (relatórios de bugs, solicitações de suporte)."
+          "ephemeralNote": "Importante: os arquivos de cada desktop são criptografados com uma chave criada para esse desktop. Enquanto o desktop existe, mantemos cópias de recuperação criptografadas para que uma falha no servidor não faça você perder seu trabalho, e guardamos as chaves necessárias para restaurá-las. Quando você exclui um desktop, os arquivos e as cópias de recuperação dele são excluídos em até 7 dias.",
+          "noAccessNote": "Acesso: como operamos o seu desktop, nossos sistemas podem tecnicamente acessar o conteúdo dele, e a tela dele chega ao seu navegador pelos nossos servidores. Nossa equipe não olha seus arquivos, sua tela nem sua atividade, exceto para manter o serviço funcionando, resolver um problema que você relatar, restaurar seu trabalho após uma falha ou quando a lei exigir. Registramos dados operacionais de cada desktop, como quando ele inicia e para, o uso de recursos e quantos minutos ele é usado ativamente."
         },
         "technicalData": {
           "title": "Dados técnicos e de diagnóstico",
@@ -769,21 +761,21 @@
       },
       "retention": {
         "title": "5. Retenção e exclusão de dados",
-        "badge": "Arquitetura efêmera",
-        "intro": "Um dos principais recursos de privacidade do Cyqle é a natureza efêmera da nossa arquitetura de ambiente isolado. Veja exatamente como tratamos a retenção e a exclusão de dados:",
+        "badge": "Armazenamento criptografado",
+        "intro": "Veja por quanto tempo mantemos os arquivos dos seus desktops e como os excluímos:",
         "ephemeral": {
-          "title": "Sessões efêmeras (comportamento padrão)",
-          "description": "Por padrão, todas as sessões são efêmeras. Isso significa que:",
+          "title": "Arquivos do desktop",
+          "description": "Em todos os planos:",
           "item1": "Criptografia da Sessão: O sistema de arquivos gravável da sua sessão é criptografado com uma chave AES-256 única, gerada aleatoriamente no início da sessão",
-          "item2": "Exclusão Instantânea: Quando você fecha a sessão, a chave de criptografia é destruída imediatamente, tornando todos os dados da sessão criptograficamente irrecuperáveis",
-          "item3": "Retenção Zero: Nenhum arquivo de sessão, software instalado ou conteúdo gerado pelo usuário é retido após o encerramento da sessão"
+          "item2": "Cópias de Recuperação: enquanto um desktop existe, mantemos cópias de recuperação criptografadas dos arquivos dele para que uma falha no servidor não faça você perder seu trabalho. As chaves dessas cópias são protegidas por uma chave da plataforma que nós guardamos",
+          "item3": "Exclusão: quando você exclui um desktop, ele é removido do sistema em operação na hora, e as cópias de recuperação dele são excluídas em até 7 dias"
         },
         "persistent": {
-          "title": "Sessões persistentes (opcional, apenas planos pagos)",
-          "description": "Se você ativar a persistência (disponível nos planos pagos), os dados da sua sessão são retidos da seguinte forma:",
-          "item1": "Duração do Armazenamento: Os dados persistentes são retidos pelo período especificado no seu plano de assinatura (por exemplo, 30 dias no Lite, 90 dias no Pro)",
-          "item2": "Armazenamento Criptografado: Os dados persistentes são armazenados em block storage criptografado, com chaves de criptografia únicas por usuário gerenciadas via AWS KMS",
-          "item3": "Exclusão Manual: Você pode excluir manualmente sessões persistentes a qualquer momento pelo seu painel"
+          "title": "Por quanto tempo os desktops são mantidos",
+          "description": "Um desktop mantém seus arquivos até você excluí-lo, dentro destes limites:",
+          "item1": "Planos Pagos: os desktops são mantidos enquanto seu plano está ativo. Se o seu plano terminar, enviamos um e-mail, o desktop fica em repouso no plano gratuito por 7 dias e depois é excluído",
+          "item2": "Plano Gratuito: um desktop gratuito pode ser excluído quando os minutos gratuitos do dia acabam ou quando fica em repouso por mais tempo do que o plano gratuito permite",
+          "item3": "Exclusão Manual: você pode excluir qualquer desktop a qualquer momento pelo app"
         },
         "accountData": {
           "title": "Retenção de Dados de Conta",
@@ -1160,7 +1152,7 @@
         },
         "dataRetention": {
           "title": "Retenção e exclusão de dados",
-          "description": "Por padrão, todas as sessões são efêmeras — os dados são excluídos permanentemente no encerramento da sessão e não podem ser recuperados. Os planos pagos (Lite, Pro) incluem a opção de ativar a persistência. Quando você opta por persistir uma sessão, seus dados são retidos em armazenamento seguro de acordo com o período de retenção e os limites de armazenamento do seu plano de assinatura. As sessões do plano gratuito são sempre efêmeras, sem opção de persistência. Após o término do período de retenção, ou no encerramento da conta, todos os dados persistentes são excluídos permanentemente. A Cyqle não se responsabiliza por perda de dados decorrente de exclusões realizadas de acordo com estas políticas."
+          "description": "Seus desktops mantêm os arquivos até você excluí-los, dentro dos limites do seu plano. Um desktop gratuito pode ser excluído quando os minutos gratuitos do dia acabam ou quando fica em repouso por mais tempo do que o plano gratuito permite. Um desktop pago cujo plano termina fica em repouso no plano gratuito por 7 dias e depois é excluído. Um desktop excluído é removido na hora, e as cópias de recuperação dele em até 7 dias. Quando sua conta é encerrada, todos os seus desktops são excluídos. A Cyqle não se responsabiliza por perda de dados decorrente de exclusão conforme estas políticas."
         }
       },
       "termination": {

@@ -68,13 +68,6 @@
       }
     },
     "powerTiers": {
-      "title": "Power Tiers",
-      "description": "Scale your resources for demanding tasks.",
-      "table": {
-        "tier": "Tier",
-        "specs": "Specs",
-        "multiplier": "Multiplier"
-      },
       "tiers": {
         "standard": {
           "name": "Standard"
@@ -432,7 +425,7 @@
       "items": [
         {
           "q": "How isolated is a desktop?",
-          "a": "Each desktop runs in its own isolated environment, with its own network and its own storage, encrypted with keys created for that session. Your agent can reach the internet and whatever you install there, not your laptop or the files on your other desktops. The screen and your input travel through our servers to your browser, encrypted in transit."
+          "a": "Each desktop runs in its own isolated environment, with its own network and its own storage, encrypted with keys created for that session. Your agent can reach the internet and whatever you install there, not your laptop or the files on your other desktops. The screen streams to your browser through our servers, encrypted in transit."
         },
         {
           "q": "Can I bring my own agent framework?",
@@ -555,11 +548,10 @@
       "intro": "A full Linux desktop, live in your browser in seconds. Share one link and your team is inside — each person with their own cursor and keyboard, all acting at once.",
       "items": [
         "Everyone works simultaneously — no drivers, no passengers",
-        "Ephemeral by default: close it and it's gone, provably",
+        "Delete a desktop and its files are gone within 7 days",
         "Snapshot a configured desktop and reuse it forever",
         "Pause a session and billing stops; resume exactly where you left off",
-        "Record sessions and replay them for reviews, audits, or training",
-        "Use the full desktop from a phone, with native touch gestures"
+        "Record sessions and replay them for reviews, audits, or training"
       ],
       "note": "Collaboration is on every tier, including the free one. It's not the upsell. It's the point."
     },
@@ -569,7 +561,7 @@
       "paragraph1": "An agent trapped in a chat box can only talk about work. Give it a computer and it can do the work: open apps, run commands, browse, manage files.",
       "paragraph2": "On Cyqle, every agent gets a real desktop. Boot a clean machine per run. Configure once, snapshot, and clone it for parallel runs. Drop pre-warmed desktops into CI pipelines. Tear it all down when the job is done.",
       "paragraph3": "And because the desktop is multiplayer, the agent is just another user at the machine. You watch its cursor move in real time. If it stalls, you grab your own cursor and take over — same session, no ceremony.",
-      "proof": "Teams already run Factor, our in-house agent, this way — and bring their own agents, too.",
+      "proof": "Factor, our built-in agent, works this way, and you can bring your own agents too.",
       "demo": {
         "agentLabel": "agent",
         "humanLabel": "you",
@@ -609,7 +601,7 @@
       "title": "Your desktop is yours.",
       "items": [
         "Isolated by default. Every desktop gets its own network and its own storage, encrypted with a key made for it.",
-        "Plain about the path: the screen and your input pass through our servers, encrypted in transit.",
+        "Plain about the path: the screen streams through our servers, encrypted in transit.",
         "Paid desktops keep their files between sessions, encrypted at rest.",
         "Every user is equal on the machine — human or agent, free tier or paid."
       ],
@@ -644,8 +636,8 @@
     "quickOverview": {
       "title": "Privacy at a Glance",
       "ephemeral": {
-        "title": "Ephemeral by Default",
-        "description": "Session data is wiped instantly when you close unless you enable persistence"
+        "title": "Encrypted Desktop Storage",
+        "description": "Each desktop's files are encrypted with their own key. Delete a desktop and its files are gone within 7 days."
       },
       "aiTransparency": {
         "title": "AI Disclosure",
@@ -664,7 +656,7 @@
       "dataCollection": {
         "title": "1. Data Collection & Legal Basis",
         "badge": "Privacy 3.0 Transparency",
-        "intro": "We distinguish between two primary categories of data: Account Data (necessary for billing and account management) and Session Data (ephemeral data generated within your virtual desktop environment).",
+        "intro": "We distinguish between two primary categories of data: Account Data (necessary for billing and account management) and Session Data (data generated within your cloud desktop).",
         "accountData": {
           "title": "Account Data (Persistent)",
           "description": "We collect and store the following information to manage your account and provide billing services:",
@@ -675,15 +667,15 @@
           "legalBasis": "Legal Basis: Contractual Necessity - This data is required to fulfill our contract with you to provide the Cyqle service."
         },
         "sessionData": {
-          "title": "Session Data (Ephemeral)",
-          "description": "Data generated during your use of virtual desktop sessions. This category is inherently ephemeral due to our jailed environment architecture:",
+          "title": "Session Data",
+          "description": "Data generated while you use your cloud desktops:",
           "item1": "Files, documents, and code created within your session's isolated filesystem",
           "item2": "Installed software packages and system configuration changes",
           "item3": "Process metadata (running applications, resource consumption)",
           "item4": "Network activity originating from your session (for security monitoring only)",
           "legalBasis": "Legal Basis: Contractual Necessity - Processing session data is essential to provide you with an isolated, functional virtual desktop environment.",
-          "ephemeralNote": "Important: Session data in ephemeral sessions is encrypted with unique, per-session keys and is cryptographically erased upon session termination. This data cannot be recovered after deletion.",
-          "noAccessNote": "Critical Privacy Guarantee: Cyqle does NOT have access to or interfere with anything inside your jailed session. We cannot read your files, access your data, or monitor your activities within the session. The only operational data we may collect is anonymized logging (session duration, resource usage) and only when you expressly allow us (bug reports, support requests)."
+          "ephemeralNote": "Important: Each desktop's files are encrypted with a key created for that desktop. While the desktop exists, we keep encrypted recovery copies so that a server failure does not lose your work, and we hold the keys needed to restore them. When you delete a desktop, its files and recovery copies are deleted within 7 days.",
+          "noAccessNote": "Access: Because we run your desktop, our systems can technically reach its contents, and its screen streams to your browser through our servers. Our staff do not look at your files, screen or activity except to keep the service running, to fix a problem you report, to restore your work after a failure, or where the law requires it. We record operational data about each desktop, such as when it starts and stops, its resource use and how many minutes it is actively used."
         },
         "technicalData": {
           "title": "Technical & Diagnostic Data",
@@ -769,21 +761,21 @@
       },
       "retention": {
         "title": "5. Data Retention & Deletion",
-        "badge": "Ephemeral Architecture",
-        "intro": "One of Cyqle's core privacy features is the ephemeral nature of our jailed environment architecture. Here's exactly how we handle data retention and deletion:",
+        "badge": "Encrypted Storage",
+        "intro": "Here is how long we keep the files on your desktops and how we delete them:",
         "ephemeral": {
-          "title": "Ephemeral Sessions (Default Behavior)",
-          "description": "By default, all sessions are ephemeral. This means:",
+          "title": "Desktop Files",
+          "description": "On every plan:",
           "item1": "Session Encryption: Your session's writable filesystem is encrypted with a unique, randomly-generated AES-256 key created at session start",
-          "item2": "Instant Deletion: When you close the session, the encryption key is immediately destroyed, rendering all session data cryptographically irrecoverable",
-          "item3": "Zero Retention: No session files, installed software, or user-generated content is retained after session termination"
+          "item2": "Recovery Copies: While a desktop exists, we keep encrypted recovery copies of its files so that a server failure does not lose your work. The keys to these copies are protected by a platform key that we hold",
+          "item3": "Deletion: When you delete a desktop, it is removed from the live system right away, and its recovery copies are deleted within 7 days"
         },
         "persistent": {
-          "title": "Persistent Sessions (Optional, Paid Tiers Only)",
-          "description": "If you enable persistence (available on paid plans), your session data is retained as follows:",
-          "item1": "Storage Duration: Persistent data is retained for the duration specified by your subscription tier (e.g., 30 days for Lite, 90 days for Pro)",
-          "item2": "Encrypted Storage: Persistent data is stored in encrypted block storage with unique per-user encryption keys managed via AWS KMS",
-          "item3": "Manual Deletion: You can manually delete persistent sessions at any time through your dashboard"
+          "title": "How Long Desktops Are Kept",
+          "description": "A desktop keeps its files until you delete it, within these limits:",
+          "item1": "Paid Plans: Desktops are kept while your plan is active. If your plan ends, we email you, the desktop sleeps on the free plan for 7 days, and it is then deleted",
+          "item2": "Free Plan: A free desktop may be deleted when the day's free minutes run out, or when it stays asleep longer than the free plan allows",
+          "item3": "Manual Deletion: You can delete any desktop at any time from the app"
         },
         "accountData": {
           "title": "Account Data Retention",
@@ -1160,7 +1152,7 @@
         },
         "dataRetention": {
           "title": "Data Retention & Deletion",
-          "description": "By default, all sessions are ephemeral - data is permanently deleted upon session termination and cannot be recovered. Paid plans (Lite, Pro) include the option to enable persistence. When you choose to persist a session, your data is retained in secure storage according to your subscription tier's retention period and storage limits. Free tier sessions are always ephemeral with no persistence option. After the retention period expires, or upon account termination, all persistent data is permanently deleted. Cyqle is not responsible for data loss due to deletion according to these policies."
+          "description": "Your desktops keep their files until you delete them, within the limits of your plan. A free desktop may be deleted when the day's free minutes run out, or when it stays asleep longer than the free plan allows. A paid desktop whose plan ends sleeps on the free plan for 7 days and is then deleted. A deleted desktop is removed right away, and its recovery copies within 7 days. When your account is closed, all your desktops are deleted. Cyqle is not responsible for data loss due to deletion according to these policies."
         }
       },
       "termination": {
