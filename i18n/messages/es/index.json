@@ -321,34 +321,19 @@
       "title": "Lo que cada escritorio le da a tu agente",
       "items": [
         {
-          "label": "aislamiento",
-          "title": "Su propia red y su propio disco",
-          "description": "Cada escritorio tiene su propia red y su propio almacenamiento, cifrado con claves creadas para esa sesión. Nada de tu laptop viaja con él, salvo lo que tú envíes."
+          "label": "aislado",
+          "title": "Lejos de tu laptop",
+          "description": "Cada escritorio tiene su propia red y su propio disco, cifrado con claves creadas para esa sesión. Tu agente tiene acceso root a un escritorio Linux real y, si algo sale mal, el daño se queda ahí."
         },
         {
-          "label": "escritorio completo",
-          "title": "Root en un escritorio Linux de verdad",
-          "description": "Navegador, terminal y acceso root completo. Instala tu agente y las apps que tenga que manejar. Si corre en Linux, corre aquí."
+          "label": "supervisión",
+          "title": "Míralo e intervén",
+          "description": "Abre el escritorio en tu navegador y mira a tu agente trabajar con su propio cursor. Ante un inicio de sesión, un código 2FA o un captcha, toma tu cursor, resuelve ese paso y devuélvele el control."
         },
         {
-          "label": "snapshots",
-          "title": "El mismo punto de partida, siempre",
-          "description": "Configura un escritorio una vez, como lo necesita tu agente, y sácale un snapshot. Cada ejecución arranca una copia limpia, así una ejecución fallida nunca contamina la siguiente."
-        },
-        {
-          "label": "ejecuciones en paralelo",
-          "title": "Un snapshot, muchas ejecuciones",
-          "description": "Inicia un clon por tarea desde tu código. Cada clon es un escritorio separado, así que las ejecuciones nunca comparten estado."
-        },
-        {
-          "label": "pausa y reanudación",
-          "title": "Detente a mitad de camino y sigue después",
-          "description": "Pausar congela el escritorio exactamente donde está. Al reanudarlo vuelven las mismas ventanas, a mitad de la tarea."
-        },
-        {
-          "label": "humano en el circuito",
-          "title": "Una persona puede intervenir",
-          "description": "Tu agente maneja con su propio cursor. Abre el mismo escritorio en tu navegador para mirarlo trabajar, o usa tu propio cursor y toma el control."
+          "label": "persistencia",
+          "title": "Sigue ahí mañana",
+          "description": "En un plan de pago, los archivos, las sesiones iniciadas y las herramientas instaladas se mantienen entre ejecuciones, y un escritorio en pausa despierta con las mismas ventanas cuando tu agente vuelve a conectarse. Guarda una configuración en un snapshot y ejecuta copias en paralelo."
         }
       ]
     },
@@ -383,12 +368,8 @@
           "description": "Copia un comando en Claude Code, Codex, Gemini CLI, Qwen Code o Cursor. Tu agente ya puede iniciar y manejar escritorios."
         },
         {
-          "title": "Configúralo una vez",
-          "description": "Abre un escritorio, instala tu agente y sus herramientas, e inicia sesión donde lo necesite. Después sácale un snapshot."
-        },
-        {
-          "title": "Ejecútalo desde tu código",
-          "description": "Inicia una copia del snapshot para cada tarea. Tu agente trabaja por la API, con su propio cursor."
+          "title": "Trabaja en su propio escritorio",
+          "description": "Tu agente abre el navegador, la terminal y las apps que necesita, con su propio cursor. Tú lo miras en vivo desde tu navegador."
         },
         {
           "title": "Intervén cuando te lo pida",

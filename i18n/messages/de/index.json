@@ -322,33 +322,18 @@
       "items": [
         {
           "label": "Isolation",
-          "title": "Eigenes Netzwerk, eigene Platte",
-          "description": "Jeder Desktop hat sein eigenes Netzwerk und eigenen Speicher, verschlüsselt mit Schlüsseln, die für diese Session erzeugt wurden. Von deinem Laptop kommt nichts mit, außer du schickst es."
+          "title": "Weg von deinem Laptop",
+          "description": "Jeder Desktop hat sein eigenes Netzwerk und seine eigene Festplatte, verschlüsselt mit Schlüsseln, die für diese Sitzung erzeugt werden. Dein Agent bekommt Root auf einem echten Linux-Desktop, und wenn ein Lauf schiefgeht, bleibt der Schaden dort."
         },
         {
-          "label": "voller Desktop",
-          "title": "Root auf einem echten Linux-Desktop",
-          "description": "Browser, Terminal und voller Root-Zugriff. Installiere deinen Agenten und die Apps, die er bedienen muss. Was unter Linux läuft, läuft hier."
+          "label": "Zusehen & Eingreifen",
+          "title": "Zusehen und eingreifen",
+          "description": "Öffne den Desktop im Browser und sieh deinem Agenten zu, wie er mit seinem eigenen Cursor arbeitet. Bei einem Login, einem 2FA-Code oder einem Captcha nimmst du deinen Cursor, erledigst den Schritt und gibst ihm die Kontrolle zurück."
         },
         {
-          "label": "Snapshots",
-          "title": "Bei jedem Lauf derselbe Start",
-          "description": "Richte einen Desktop einmal so ein, wie dein Agent ihn braucht, und mach einen Snapshot. Jeder Lauf startet eine saubere Kopie, so färbt ein fehlgeschlagener Lauf nie auf den nächsten ab."
-        },
-        {
-          "label": "parallele Läufe",
-          "title": "Ein Snapshot, viele Läufe",
-          "description": "Starte aus deinem Code einen Klon pro Aufgabe. Jeder Klon ist ein eigener Desktop, Läufe teilen also nie ihren Zustand."
-        },
-        {
-          "label": "Pause & Fortsetzen",
-          "title": "Mitten im Lauf anhalten, später weitermachen",
-          "description": "Pause friert einen Desktop genau dort ein, wo er gerade ist. Beim Fortsetzen sind dieselben Fenster wieder da, mitten in der Aufgabe."
-        },
-        {
-          "label": "Mensch im Ablauf",
-          "title": "Eine Person kann eingreifen",
-          "description": "Dein Agent steuert mit seinem eigenen Cursor. Öffne denselben Desktop im Browser, um ihm zuzusehen, oder nimm deinen eigenen Cursor und übernimm."
+          "label": "Persistenz",
+          "title": "Morgen noch da",
+          "description": "Mit einem bezahlten Tarif bleiben Dateien, Anmeldungen auf Websites und installierte Tools zwischen den Läufen erhalten, und ein pausierter Desktop wacht mit denselben Fenstern auf, wenn dein Agent sich wieder verbindet. Sichere ein Setup als Snapshot und starte Klone davon parallel."
         }
       ]
     },
@@ -383,12 +368,8 @@
           "description": "Kopier einen Befehl in Claude Code, Codex, Gemini CLI, Qwen Code oder Cursor. Dein Agent kann jetzt Desktops starten und steuern."
         },
         {
-          "title": "Einmal einrichten",
-          "description": "Öffne einen Desktop, installiere deinen Agenten und seine Tools und melde dich dort an, wo er es braucht. Dann mach einen Snapshot."
-        },
-        {
-          "title": "Aus dem Code starten",
-          "description": "Starte für jede Aufgabe eine Kopie des Snapshots. Dein Agent arbeitet über die API, mit seinem eigenen Cursor."
+          "title": "Er arbeitet auf seinem eigenen Desktop",
+          "description": "Dein Agent öffnet Browser, Terminal und die Apps, die er braucht, mit seinem eigenen Cursor. Du siehst ihm live im Browser zu."
         },
         {
           "title": "Eingreifen, wenn er fragt",

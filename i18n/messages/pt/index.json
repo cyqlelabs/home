@@ -322,33 +322,18 @@
       "items": [
         {
           "label": "isolamento",
-          "title": "Rede própria e disco próprio",
-          "description": "Cada desktop tem sua própria rede e seu próprio armazenamento, criptografado com chaves criadas para aquela sessão. Nada do seu notebook vai junto, a não ser o que você enviar."
+          "title": "Longe do seu notebook",
+          "description": "Cada desktop tem sua própria rede e seu próprio disco, criptografado com chaves criadas para aquela sessão. Seu agente tem acesso root a um desktop Linux de verdade e, se uma execução der errado, o estrago fica lá."
         },
         {
-          "label": "desktop completo",
-          "title": "Root em um desktop Linux de verdade",
-          "description": "Navegador, terminal e acesso root completo. Instale seu agente e os apps que ele precisa usar. Se roda no Linux, roda aqui."
+          "label": "supervisão",
+          "title": "Assista e intervenha",
+          "description": "Abra o desktop no navegador e veja seu agente trabalhar com o próprio cursor. Diante de um login, um código 2FA ou um captcha, pegue seu cursor, resolva a etapa e devolva o controle a ele."
         },
         {
-          "label": "snapshots",
-          "title": "O mesmo ponto de partida, sempre",
-          "description": "Configure um desktop uma vez, do jeito que seu agente precisa, e tire um snapshot. Cada execução inicia uma cópia limpa, então uma execução ruim nunca contamina a próxima."
-        },
-        {
-          "label": "execuções paralelas",
-          "title": "Um snapshot, muitas execuções",
-          "description": "Inicie um clone por tarefa a partir do seu código. Cada clone é um desktop separado, então as execuções nunca compartilham estado."
-        },
-        {
-          "label": "pausa e retomada",
-          "title": "Pare no meio, continue depois",
-          "description": "A pausa congela o desktop exatamente onde ele está. Ao retomar, as mesmas janelas voltam, no meio da tarefa."
-        },
-        {
-          "label": "pessoa no circuito",
-          "title": "Uma pessoa pode intervir",
-          "description": "Seu agente trabalha com o próprio cursor. Abra o mesmo desktop no navegador para vê-lo trabalhar, ou pegue seu próprio cursor e assuma o controle."
+          "label": "persistência",
+          "title": "Ainda lá amanhã",
+          "description": "Em um plano pago, arquivos, logins em sites e ferramentas instaladas continuam lá entre uma execução e outra, e um desktop pausado acorda com as mesmas janelas quando seu agente se conecta de novo. Salve uma configuração em um snapshot e rode clones dela em paralelo."
         }
       ]
     },
@@ -383,12 +368,8 @@
           "description": "Copie um comando no Claude Code, Codex, Gemini CLI, Qwen Code ou Cursor. Seu agente já pode iniciar e controlar desktops."
         },
         {
-          "title": "Configure uma vez",
-          "description": "Abra um desktop, instale seu agente e as ferramentas dele, e faça login no que ele precisar. Depois tire um snapshot."
-        },
-        {
-          "title": "Rode pelo código",
-          "description": "Inicie uma cópia do snapshot para cada tarefa. Seu agente trabalha pela API, com o próprio cursor."
+          "title": "Ele trabalha no próprio desktop",
+          "description": "Seu agente abre o navegador, o terminal e os apps de que precisa, com o próprio cursor. Você assiste ao vivo pelo navegador."
         },
         {
           "title": "Intervenha quando ele pedir",

@@ -225,7 +225,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
               {t('features.title')}
             </h2>
           </Reveal>
-          <Stagger className="grid grid-cols-1 gap-x-12 md:grid-cols-2" stagger={0.08}>
+          <Stagger className="grid grid-cols-1 gap-x-12 md:grid-cols-3" stagger={0.08}>
             {features.map((feature) => (
               <StaggerItem key={feature.label}>
                 <div className="h-full border-t border-gray-800 py-7">
@@ -445,7 +445,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
             <h2 className="mb-14 text-center text-3xl font-bold md:text-4xl">{t('steps.title')}</h2>
           </Reveal>
           <Reveal delay={0.1}>
-            <ol className="grid grid-cols-1 gap-10 md:grid-cols-4">
+            <ol className="grid grid-cols-1 gap-10 md:grid-cols-3">
               {steps.map((step, index) => (
                 <li key={step.title} className="relative flex gap-5 md:block">
                   {index < steps.length - 1 && (

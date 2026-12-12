@@ -322,33 +322,18 @@
       "items": [
         {
           "label": "isolamento",
-          "title": "Rete e disco tutti suoi",
-          "description": "Ogni desktop ha la sua rete e il suo spazio di archiviazione, cifrato con chiavi create per quella sessione. Dal tuo portatile non arriva nulla, a meno che non sia tu a mandarlo."
+          "title": "Lontano dal tuo laptop",
+          "description": "Ogni desktop ha la sua rete e il suo disco, cifrato con chiavi create per quella sessione. Il tuo agente ha accesso root a un vero desktop Linux e, se un'esecuzione va storta, il danno resta lì."
         },
         {
-          "label": "desktop completo",
-          "title": "Root su un vero desktop Linux",
-          "description": "Browser, terminale e accesso root completo. Installa il tuo agente e le app che deve usare. Se gira su Linux, gira qui."
+          "label": "supervisione",
+          "title": "Guardalo e intervieni",
+          "description": "Apri il desktop nel browser e guarda il tuo agente lavorare con il suo cursore. Davanti a un login, un codice 2FA o un captcha, prendi il tuo cursore, supera il passaggio e ridagli il controllo."
         },
         {
-          "label": "snapshot",
-          "title": "Lo stesso punto di partenza, sempre",
-          "description": "Prepara un desktop una volta, come serve al tuo agente, e fanne uno snapshot. Ogni esecuzione avvia una copia pulita, così un'esecuzione andata male non contamina mai la successiva."
-        },
-        {
-          "label": "esecuzioni parallele",
-          "title": "Uno snapshot, tante esecuzioni",
-          "description": "Avvia un clone per ogni attività dal tuo codice. Ogni clone è un desktop separato, quindi le esecuzioni non condividono mai lo stato."
-        },
-        {
-          "label": "pausa e ripresa",
-          "title": "Fermati a metà, riprendi dopo",
-          "description": "La pausa congela un desktop esattamente dov'è. Alla ripresa tornano le stesse finestre, a metà del lavoro."
-        },
-        {
-          "label": "persona nel ciclo",
-          "title": "Una persona può intervenire",
-          "description": "Il tuo agente guida con il suo cursore. Apri lo stesso desktop nel browser per guardarlo lavorare, oppure prendi il tuo cursore e il controllo."
+          "label": "persistenza",
+          "title": "Ancora lì domani",
+          "description": "Con un piano a pagamento, file, accessi ai siti e strumenti installati restano tra un'esecuzione e l'altra, e un desktop in pausa si risveglia con le stesse finestre quando il tuo agente si ricollega. Salva una configurazione in uno snapshot e avviane cloni in parallelo."
         }
       ]
     },
@@ -383,12 +368,8 @@
           "description": "Copia un comando in Claude Code, Codex, Gemini CLI, Qwen Code o Cursor. Ora il tuo agente può avviare e guidare i desktop."
         },
         {
-          "title": "Preparalo una volta",
-          "description": "Apri un desktop, installa il tuo agente e i suoi strumenti, e accedi a ciò che gli serve. Poi crea uno snapshot."
-        },
-        {
-          "title": "Avvialo dal codice",
-          "description": "Avvia una copia dello snapshot per ogni attività. Il tuo agente lavora tramite l'API, con il suo cursore."
+          "title": "Lavora sul suo desktop",
+          "description": "Il tuo agente apre il browser, il terminale e le app che gli servono, con il suo cursore. Tu lo guardi in diretta dal browser."
         },
         {
           "title": "Intervieni quando lo chiede",

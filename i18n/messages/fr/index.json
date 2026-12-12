@@ -322,33 +322,18 @@
       "items": [
         {
           "label": "isolation",
-          "title": "Son propre réseau et son propre disque",
-          "description": "Chaque bureau a son propre réseau et son propre stockage, chiffré avec des clés créées pour cette session. Rien de votre portable ne le suit, sauf ce que vous envoyez."
+          "title": "Loin de votre ordinateur",
+          "description": "Chaque bureau a son propre réseau et son propre disque, chiffré avec des clés créées pour cette session. Votre agent a les droits root sur un vrai bureau Linux, et si une exécution tourne mal, les dégâts restent là."
         },
         {
-          "label": "bureau complet",
-          "title": "Root sur un vrai bureau Linux",
-          "description": "Un navigateur, un terminal et l'accès root complet. Installez votre agent et les applications qu'il doit piloter. Si ça tourne sous Linux, ça tourne ici."
+          "label": "supervision",
+          "title": "Regardez, intervenez",
+          "description": "Ouvrez le bureau dans votre navigateur et regardez votre agent travailler avec son propre curseur. Face à une connexion, un code 2FA ou un captcha, prenez votre curseur, franchissez l'étape et rendez-lui la main."
         },
         {
-          "label": "snapshots",
-          "title": "Le même départ, à chaque exécution",
-          "description": "Préparez un bureau une fois, comme votre agent en a besoin, puis prenez-en un snapshot. Chaque exécution démarre une copie propre : une exécution ratée ne contamine jamais la suivante."
-        },
-        {
-          "label": "exécutions parallèles",
-          "title": "Un snapshot, de nombreuses exécutions",
-          "description": "Lancez un clone par tâche depuis votre code. Chaque clone est un bureau distinct : les exécutions ne partagent jamais leur état."
-        },
-        {
-          "label": "pause et reprise",
-          "title": "Arrêtez en cours de route, reprenez plus tard",
-          "description": "La pause fige un bureau exactement là où il en est. À la reprise, les mêmes fenêtres reviennent, en pleine tâche."
-        },
-        {
-          "label": "humain dans la boucle",
-          "title": "Une personne peut intervenir",
-          "description": "Votre agent pilote avec son propre curseur. Ouvrez le même bureau dans votre navigateur pour le regarder travailler, ou prenez votre propre curseur et reprenez la main."
+          "label": "persistance",
+          "title": "Toujours là demain",
+          "description": "Avec une offre payante, les fichiers, les connexions aux sites et les outils installés restent d'une exécution à l'autre, et un bureau en pause se réveille avec les mêmes fenêtres quand votre agent se reconnecte. Enregistrez une configuration dans un snapshot et lancez-en des clones en parallèle."
         }
       ]
     },
@@ -383,12 +368,8 @@
           "description": "Copiez une commande dans Claude Code, Codex, Gemini CLI, Qwen Code ou Cursor. Votre agent peut alors démarrer et piloter des bureaux."
         },
         {
-          "title": "Préparez-le une fois",
-          "description": "Ouvrez un bureau, installez votre agent et ses outils, et connectez-vous à ce dont il a besoin. Puis prenez un snapshot."
-        },
-        {
-          "title": "Lancez-le depuis votre code",
-          "description": "Démarrez une copie du snapshot pour chaque tâche. Votre agent travaille via l'API, avec son propre curseur."
+          "title": "Il travaille sur son propre bureau",
+          "description": "Votre agent ouvre le navigateur, le terminal et les applications dont il a besoin, avec son propre curseur. Vous le regardez en direct depuis votre navigateur."
         },
         {
           "title": "Intervenez quand il le demande",

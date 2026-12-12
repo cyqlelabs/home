@@ -321,34 +321,19 @@
       "title": "What every desktop gives your agent",
       "items": [
         {
-          "label": "isolation",
-          "title": "Its own network and its own disk",
-          "description": "Each desktop gets its own network and its own storage, encrypted with keys made for that session. Nothing from your laptop comes along unless you send it."
+          "label": "isolated",
+          "title": "Away from your laptop",
+          "description": "Each desktop has its own network and its own disk, encrypted with keys made for that session. Your agent gets root on a real Linux desktop, and if a run goes wrong, the damage stays there."
         },
         {
-          "label": "full desktop",
-          "title": "Root on a real Linux desktop",
-          "description": "A browser, a terminal, and full root access. Install your agent and the apps it needs to drive. If it runs on Linux, it runs here."
+          "label": "watch & step in",
+          "title": "Watch it, step in",
+          "description": "Open the desktop in your browser and watch your agent work with its own cursor. At a login, a 2FA code or a captcha, take your own cursor, clear the step and hand it back."
         },
         {
-          "label": "snapshots",
-          "title": "The same start, every run",
-          "description": "Set a desktop up once, the way your agent needs it, and snapshot it. Every run boots a fresh copy, so one bad run never leaks into the next."
-        },
-        {
-          "label": "parallel runs",
-          "title": "One snapshot, many runs",
-          "description": "Boot a clone for each task from your code. Every clone is a separate desktop, so runs never share state."
-        },
-        {
-          "label": "pause & resume",
-          "title": "Stop mid-run, pick up later",
-          "description": "Pause freezes a desktop exactly where it is. Resume brings back the same windows, mid-task."
-        },
-        {
-          "label": "human in the loop",
-          "title": "A person can step in",
-          "description": "Your agent drives with its own cursor. Open the same desktop in your browser to watch it work, or grab your own cursor and take over."
+          "label": "persistent",
+          "title": "Still there tomorrow",
+          "description": "On a paid plan, files, signed-in sites and installed tools stay between runs, and a paused desktop wakes with the same windows when your agent connects again. Snapshot a setup once and run clones of it side by side."
         }
       ]
     },
@@ -383,12 +368,8 @@
           "description": "Copy one command into Claude Code, Codex, Gemini CLI, Qwen Code or Cursor. Your agent can now start and drive desktops."
         },
         {
-          "title": "Set it up once",
-          "description": "Open a desktop, install your agent and its tools, and sign in to what it needs. Then take a snapshot."
-        },
-        {
-          "title": "Run it from code",
-          "description": "Boot a copy of the snapshot for each task. Your agent works through the API, with its own cursor."
+          "title": "It works on its own desktop",
+          "description": "Your agent opens the browser, terminal and apps it needs, with its own cursor. You watch it live from your browser."
         },
         {
           "title": "Step in when it asks",
