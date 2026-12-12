@@ -70,7 +70,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
           <div className="text-center lg:text-left">
             <div className="reveal-on-load">
               <p className="mb-5 font-mono text-xs uppercase tracking-[0.2em] text-teal-300">
-                {t('hero.eyebrow')}
+                {t(variant === 'agents' ? 'hero.eyebrowAds' : 'hero.eyebrow')}
               </p>
             </div>
             <div className="reveal-on-load [animation-delay:0.08s]">

@@ -235,6 +235,7 @@
     "metaDescription": "Give each AI agent its own isolated Linux desktop in the cloud, with a real browser, root access, snapshots, and a REST API. Watch every click and take over when it gets stuck. Free tier available.",
     "hero": {
       "eyebrow": "For developers running AI agents",
+      "eyebrowAds": "A Sandbox for Your AI Agents",
       "title": "Your agent's own <box>computer</box>",
       "subtitle": "A cloud desktop where Claude Code, Codex, OpenClaw or Hermes works away from your laptop. Watch it live, and step in when it gets stuck at a login.",
       "ctaPrimary": "Connect your agent, free",

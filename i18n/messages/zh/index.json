@@ -235,6 +235,7 @@
     "metaDescription": "为每个 AI 智能体提供独立、隔离的云端 Linux 桌面，配有真实浏览器、root 权限、快照和 REST API。看清每一次点击，卡住时随时接手。提供免费套餐。",
     "hero": {
       "eyebrow": "写给运行 AI 智能体的开发者",
+      "eyebrowAds": "为你的 AI 智能体准备的沙箱",
       "title": "给你的智能体​一台自己的<box>电脑</box>",
       "subtitle": "一台云端桌面，让 Claude Code、Codex、OpenClaw 或 Hermes 在你的笔记本之外工作。实时观看，卡在登录时由你接手。",
       "ctaPrimary": "免费连接你的智能体",

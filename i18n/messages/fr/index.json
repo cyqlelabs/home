@@ -235,6 +235,7 @@
     "metaDescription": "Donnez à chaque agent IA son propre bureau Linux isolé dans le cloud, avec un vrai navigateur, l'accès root, des snapshots et une API REST. Suivez chaque clic et reprenez la main quand il bloque. Formule gratuite disponible.",
     "hero": {
       "eyebrow": "Pour les développeurs qui font tourner des agents IA",
+      "eyebrowAds": "Un sandbox pour vos agents IA",
       "title": "Un <box>ordinateur</box> rien que pour votre agent",
       "subtitle": "Un bureau dans le cloud où Claude Code, Codex, OpenClaw ou Hermes travaille loin de votre portable. Regardez-le en direct et prenez la main quand il bloque sur une connexion.",
       "ctaPrimary": "Connectez votre agent gratuitement",

@@ -235,6 +235,7 @@
     "metaDescription": "Gib jedem KI-Agenten seinen eigenen isolierten Linux-Desktop in der Cloud, mit echtem Browser, Root-Zugriff, Snapshots und einer REST-API. Sieh jeden Klick und übernimm, wenn er hängen bleibt. Kostenloser Tarif verfügbar.",
     "hero": {
       "eyebrow": "Für Entwickler, die KI-Agenten betreiben",
+      "eyebrowAds": "Eine Sandbox für deine KI-Agenten",
       "title": "Ein eigener <box>Computer</box> für deinen Agenten",
       "subtitle": "Ein Cloud-Desktop, auf dem Claude Code, Codex, OpenClaw oder Hermes fern von deinem Laptop arbeitet. Sieh live zu und übernimm, wenn er an einem Login hängen bleibt.",
       "ctaPrimary": "Agent kostenlos verbinden",
