@@ -1058,7 +1058,7 @@
           "title": "Subscription Tiers",
           "free": {
             "name": "Free Tier:",
-            "description": "Provides limited access with 60-minute session limits, 1 vCPU, 1 GB RAM, files kept while the desktop sleeps, up to 2 GB and 14 days asleep, and access to public snapshots. Snapshot creation is not available on this tier. Intended for evaluation purposes only."
+            "description": "Provides limited access with 60-minute session limits, 1 vCPU, 2 GB RAM, files kept while the desktop sleeps, up to 2 GB and 14 days asleep, and access to public snapshots. Snapshot creation is not available on this tier. Intended for evaluation purposes only."
           },
           "paid": {
             "name": "Paid Plans (Lite, Pro):",

@@ -1058,7 +1058,7 @@
           "title": "Planos de assinatura",
           "free": {
             "name": "Plano Grátis:",
-            "description": "Oferece acesso limitado, com sessões de até 60 minutos, 1 vCPU, 1 GB de RAM, arquivos mantidos enquanto o desktop está em repouso, até 2 GB e 14 dias em repouso e acesso a snapshots públicos. A criação de snapshots não está disponível neste plano. Destinado apenas a fins de avaliação."
+            "description": "Oferece acesso limitado, com sessões de até 60 minutos, 1 vCPU, 2 GB de RAM, arquivos mantidos enquanto o desktop está em repouso, até 2 GB e 14 dias em repouso e acesso a snapshots públicos. A criação de snapshots não está disponível neste plano. Destinado apenas a fins de avaliação."
           },
           "paid": {
             "name": "Planos pagos (Lite, Pro):",

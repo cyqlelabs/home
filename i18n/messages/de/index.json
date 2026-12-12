@@ -1058,7 +1058,7 @@
           "title": "Abonnementstufen",
           "free": {
             "name": "Kostenlose Stufe:",
-            "description": "Bietet eingeschränkten Zugang mit 60-Minuten-Sitzungslimit, 1 vCPU, 1 GB RAM, Dateien bleiben erhalten, solange der Desktop ruht, bis 2 GB und 14 Tage Ruhe und mit Zugriff auf öffentliche Snapshots. Die Erstellung von Snapshots ist in dieser Stufe nicht verfügbar. Ausschließlich für Evaluierungszwecke gedacht."
+            "description": "Bietet eingeschränkten Zugang mit 60-Minuten-Sitzungslimit, 1 vCPU, 2 GB RAM, Dateien bleiben erhalten, solange der Desktop ruht, bis 2 GB und 14 Tage Ruhe und mit Zugriff auf öffentliche Snapshots. Die Erstellung von Snapshots ist in dieser Stufe nicht verfügbar. Ausschließlich für Evaluierungszwecke gedacht."
           },
           "paid": {
             "name": "Kostenpflichtige Tarife (Lite, Pro):",

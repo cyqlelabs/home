@@ -1058,7 +1058,7 @@
           "title": "Piani di abbonamento",
           "free": {
             "name": "Piano gratuito:",
-            "description": "Fornisce un accesso limitato con sessioni di massimo 60 minuti, 1 vCPU, 1 GB di RAM, file conservati mentre il desktop è in sospensione, fino a 2 GB e 14 giorni di sospensione e accesso agli snapshot pubblici. La creazione di snapshot non è disponibile su questo piano. Destinato esclusivamente a scopi di valutazione."
+            "description": "Fornisce un accesso limitato con sessioni di massimo 60 minuti, 1 vCPU, 2 GB di RAM, file conservati mentre il desktop è in sospensione, fino a 2 GB e 14 giorni di sospensione e accesso agli snapshot pubblici. La creazione di snapshot non è disponibile su questo piano. Destinato esclusivamente a scopi di valutazione."
           },
           "paid": {
             "name": "Piani a pagamento (Lite, Pro):",

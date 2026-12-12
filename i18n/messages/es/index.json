@@ -1058,7 +1058,7 @@
           "title": "Niveles de suscripción",
           "free": {
             "name": "Nivel Gratuito:",
-            "description": "Proporciona acceso limitado con límites de sesión de 60 minutos, 1 vCPU, 1 GB RAM, archivos conservados mientras el escritorio duerme, hasta 2 GB y 14 días dormido y acceso a snapshots públicos. La creación de snapshots no está disponible en este nivel. Destinado solo a fines de evaluación."
+            "description": "Proporciona acceso limitado con límites de sesión de 60 minutos, 1 vCPU, 2 GB RAM, archivos conservados mientras el escritorio duerme, hasta 2 GB y 14 días dormido y acceso a snapshots públicos. La creación de snapshots no está disponible en este nivel. Destinado solo a fines de evaluación."
           },
           "paid": {
             "name": "Planes de pago (Lite, Pro):",

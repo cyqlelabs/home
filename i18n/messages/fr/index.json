@@ -1058,7 +1058,7 @@
           "title": "Formules d'abonnement",
           "free": {
             "name": "Formule gratuite :",
-            "description": "Offre un accès limité avec des sessions de 60 minutes maximum, 1 vCPU, 1 Go de RAM, fichiers conservés pendant la veille du bureau, jusqu'à 2 Go et 14 jours de veille et l'accès aux snapshots publics. La création de snapshots n'est pas disponible avec cette formule. Destinée uniquement à des fins d'évaluation."
+            "description": "Offre un accès limité avec des sessions de 60 minutes maximum, 1 vCPU, 2 Go de RAM, fichiers conservés pendant la veille du bureau, jusqu'à 2 Go et 14 jours de veille et l'accès aux snapshots publics. La création de snapshots n'est pas disponible avec cette formule. Destinée uniquement à des fins d'évaluation."
           },
           "paid": {
             "name": "Formules payantes (Lite, Pro) :",
