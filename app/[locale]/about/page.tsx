@@ -41,7 +41,7 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
       'remote pair programming',
       'screen sharing alternative',
       'collaborative debugging',
-      'P2P desktop',
+      'shared cloud desktop',
       'multi-cursor workspace',
       'remote development environment',
       'cloud collaboration platform',

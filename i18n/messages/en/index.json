@@ -626,8 +626,8 @@
         "description": "We clearly disclose when AI systems are used and how they work"
       },
       "p2p": {
-        "title": "P2P Architecture",
-        "description": "Your data may transit through peer nodes with Standard Contractual Clauses"
+        "title": "Where your data travels",
+        "description": "Each desktop runs in one region; its screen and your input pass through our servers there, encrypted"
       },
       "rights": {
         "title": "Your Rights",
@@ -721,24 +721,24 @@
       "internationalTransfers": {
         "title": "4. International Data Transfers",
         "badge": "Cross-Border Safeguards",
-        "intro": "Cyqle's peer-to-peer (P2P) architecture means that session data may transit through various geographic nodes during real-time collaboration. We take specific measures to ensure compliance with international data transfer regulations.",
+        "intro": "Each desktop runs on our servers in one region, the United States or the European Union. Saved snapshots and recovery copies are kept in our cloud storage, which may be in another region, and your account details are copied between our regions so you can sign in from either. We take specific measures to protect data that crosses borders.",
         "p2pNature": {
-          "title": "P2P Mesh Network & Data Routing",
-          "description": "When you collaborate with other users in real-time, your session data is transmitted directly between peers using our peer-to-peer protocol. This means:",
-          "item1": "Data may be routed through intermediate relay nodes located in different countries",
-          "item2": "The exact path of data transmission depends on network topology and peer availability",
-          "item3": "All P2P connections are end-to-end encrypted using TLS 1.3 and WebRTC encryption"
+          "title": "How a desktop reaches you",
+          "description": "When you, or someone you share a desktop with, use it:",
+          "item1": "The screen and your keyboard and mouse input travel between your browser and our servers in the desktop's region",
+          "item2": "Collaboration messages (cursors, clipboard, windows and tabs) pass through our relay server in that region",
+          "item3": "Video calls between participants connect browser to browser when the network allows, and through our relay server otherwise; every connection is encrypted in transit"
         },
         "safeguards": {
           "title": "Cross-Border Transfer Safeguards",
           "description": "To protect your data during international transfers, we implement the following safeguards:",
           "item1": "Standard Contractual Clauses (SCCs): All data transfers to countries outside the EEA are governed by EU-approved Standard Contractual Clauses (2021/914)",
           "item2": "Encryption in Transit: All data is encrypted during transmission using industry-standard encryption protocols",
-          "item3": "Data Minimization: Only the minimum necessary session data is transmitted through the P2P network (screen frames, input events, authentication tokens)"
+          "item3": "Data Minimization: we transmit only what the session needs (screen frames, input events and sign-in tokens)"
         },
         "accountability": {
           "title": "Your Control Over Data Location",
-          "description": "We cannot guarantee the exact geographic path of P2P-routed data; the safeguards above apply to every transfer."
+          "description": "A desktop's region is set by your location when you create it; the safeguards above apply to every transfer."
         }
       },
       "retention": {
@@ -1124,7 +1124,7 @@
           "title": "Cyqle's Ownership",
           "description": "Cyqle retains all right, title, and interest in and to the following:",
           "item1": "The Cyqle platform, including all software, APIs, interfaces, and documentation",
-          "item2": "Our proprietary peer-to-peer implementation and orchestration technology",
+          "item2": "Our proprietary collaboration and orchestration technology",
           "item3": "All trademarks, logos, and branding materials associated with Cyqle",
           "item4": "Any improvements, enhancements, or derivatives of the platform made by Cyqle"
         },

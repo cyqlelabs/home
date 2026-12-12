@@ -626,8 +626,8 @@
         "description": "Nous indiquons clairement quand des systèmes d'IA sont utilisés et comment ils fonctionnent"
       },
       "p2p": {
-        "title": "Architecture P2P",
-        "description": "Vos données peuvent transiter par des nœuds pairs, encadrées par des clauses contractuelles types"
+        "title": "Où circulent vos données",
+        "description": "Chaque bureau tourne dans une région ; son écran et vos saisies passent, chiffrés, par nos serveurs de cette région"
       },
       "rights": {
         "title": "Vos droits",
@@ -721,24 +721,24 @@
       "internationalTransfers": {
         "title": "4. Transferts internationaux de données",
         "badge": "Garanties transfrontalières",
-        "intro": "L'architecture pair-à-pair (P2P) de Cyqle implique que les données de session peuvent transiter par différents nœuds géographiques lors de la collaboration en temps réel. Nous prenons des mesures spécifiques pour garantir la conformité aux réglementations relatives aux transferts internationaux de données.",
+        "intro": "Chaque bureau tourne sur nos serveurs dans une seule région : les États-Unis ou l'Union européenne. Les instantanés enregistrés et les copies de récupération sont conservés dans notre stockage cloud, qui peut se trouver dans une autre région, et les données de votre compte sont copiées entre nos régions pour que vous puissiez vous connecter depuis l'une ou l'autre. Nous prenons des mesures spécifiques pour protéger les données qui franchissent les frontières.",
         "p2pNature": {
-          "title": "Réseau maillé P2P et acheminement des données",
-          "description": "Lorsque vous collaborez avec d'autres utilisateurs en temps réel, vos données de session sont transmises directement entre pairs via notre protocole pair-à-pair. Cela signifie que :",
-          "item1": "Les données peuvent être acheminées via des nœuds relais intermédiaires situés dans différents pays",
-          "item2": "Le chemin exact de la transmission des données dépend de la topologie du réseau et de la disponibilité des pairs",
-          "item3": "Toutes les connexions P2P sont chiffrées de bout en bout via TLS 1.3 et le chiffrement WebRTC"
+          "title": "Comment un bureau vous parvient",
+          "description": "Lorsque vous, ou une personne avec qui vous partagez un bureau, l'utilisez :",
+          "item1": "L'écran et vos saisies au clavier et à la souris circulent entre votre navigateur et nos serveurs dans la région du bureau",
+          "item2": "Les messages de collaboration (curseurs, presse-papiers, fenêtres et onglets) passent par notre serveur relais dans cette région",
+          "item3": "Les appels vidéo entre participants se connectent de navigateur à navigateur quand le réseau le permet, et sinon via notre serveur relais ; chaque connexion est chiffrée en transit"
         },
         "safeguards": {
           "title": "Garanties applicables aux transferts transfrontaliers",
           "description": "Pour protéger vos données lors des transferts internationaux, nous mettons en œuvre les garanties suivantes :",
           "item1": "Clauses contractuelles types (CCT) : tous les transferts de données vers des pays hors EEE sont régis par les clauses contractuelles types approuvées par l'UE (2021/914)",
           "item2": "Chiffrement en transit : toutes les données sont chiffrées pendant la transmission au moyen de protocoles de chiffrement conformes aux normes du secteur",
-          "item3": "Minimisation des données : seules les données de session strictement nécessaires transitent par le réseau P2P (images d'écran, événements de saisie, jetons d'authentification)"
+          "item3": "Minimisation des données : nous ne transmettons que ce dont la session a besoin (images de l'écran, événements de saisie et jetons de connexion)"
         },
         "accountability": {
           "title": "Votre contrôle sur la localisation des données",
-          "description": "Nous ne pouvons pas garantir le chemin géographique exact des données acheminées en P2P ; les garanties ci-dessus s'appliquent à chaque transfert."
+          "description": "La région d'un bureau dépend de votre emplacement au moment de sa création ; les garanties ci-dessus s'appliquent à chaque transfert."
         }
       },
       "retention": {
@@ -1124,7 +1124,7 @@
           "title": "Propriété de Cyqle",
           "description": "Cyqle conserve l'intégralité des droits, titres et intérêts relatifs aux éléments suivants :",
           "item1": "La plateforme Cyqle, y compris l'ensemble des logiciels, API, interfaces et documentations",
-          "item2": "Notre implémentation pair-à-pair propriétaire et notre technologie d'orchestration",
+          "item2": "Notre technologie propriétaire de collaboration et d'orchestration",
           "item3": "L'ensemble des marques, logos et éléments de marque associés à Cyqle",
           "item4": "Toute amélioration, évolution ou œuvre dérivée de la plateforme réalisée par Cyqle"
         },

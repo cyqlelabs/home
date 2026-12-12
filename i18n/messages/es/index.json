@@ -626,8 +626,8 @@
         "description": "Divulgamos claramente cuándo se usan sistemas de IA y cómo funcionan"
       },
       "p2p": {
-        "title": "Arquitectura P2P",
-        "description": "Sus datos pueden transitar a través de nodos pares con Cláusulas Contractuales Estándar"
+        "title": "Por dónde viajan tus datos",
+        "description": "Cada escritorio funciona en una región; su pantalla y lo que escribes pasan cifrados por nuestros servidores de esa región"
       },
       "rights": {
         "title": "Sus derechos",
@@ -721,24 +721,24 @@
       "internationalTransfers": {
         "title": "4. Transferencias internacionales de datos",
         "badge": "Salvaguardias transfronterizas",
-        "intro": "La arquitectura peer-to-peer (P2P) de Cyqle significa que los datos de sesión pueden transitar a través de varios nodos geográficos durante la colaboración en tiempo real. Tomamos medidas específicas para garantizar el cumplimiento con las regulaciones de transferencia internacional de datos.",
+        "intro": "Cada escritorio funciona en nuestros servidores de una región: Estados Unidos o la Unión Europea. Las instantáneas guardadas y las copias de recuperación se conservan en nuestro almacenamiento en la nube, que puede estar en otra región, y los datos de tu cuenta se copian entre nuestras regiones para que puedas iniciar sesión desde cualquiera. Tomamos medidas específicas para proteger los datos que cruzan fronteras.",
         "p2pNature": {
-          "title": "Red mesh P2P y enrutamiento de datos",
-          "description": "Cuando colabora con otros usuarios en tiempo real, los datos de su sesión se transmiten directamente entre pares usando nuestro protocolo peer-to-peer. Esto significa:",
-          "item1": "Los datos pueden ser enrutados a través de nodos de retransmisión intermedios ubicados en diferentes países",
-          "item2": "La ruta exacta de transmisión de datos depende de la topología de red y disponibilidad de pares",
-          "item3": "Todas las conexiones P2P están cifradas de extremo a extremo usando cifrado TLS 1.3 y WebRTC"
+          "title": "Cómo te llega un escritorio",
+          "description": "Cuando tú, o alguien con quien compartes un escritorio, lo usan:",
+          "item1": "La pantalla y lo que haces con el teclado y el ratón viajan entre tu navegador y nuestros servidores en la región del escritorio",
+          "item2": "Los mensajes de colaboración (cursores, portapapeles, ventanas y pestañas) pasan por nuestro servidor de retransmisión en esa región",
+          "item3": "Las videollamadas entre participantes se conectan de navegador a navegador cuando la red lo permite y, si no, a través de nuestro servidor de retransmisión; todas las conexiones van cifradas"
         },
         "safeguards": {
           "title": "Salvaguardias de transferencia transfronteriza",
           "description": "Para proteger sus datos durante transferencias internacionales, implementamos las siguientes salvaguardias:",
           "item1": "Cláusulas Contractuales Estándar (SCCs): Todas las transferencias de datos a países fuera del EEE están regidas por Cláusulas Contractuales Estándar aprobadas por la UE (2021/914)",
           "item2": "Cifrado en Tránsito: Todos los datos se cifran durante la transmisión usando protocolos de cifrado estándar de la industria",
-          "item3": "Minimización de Datos: Solo se transmite a través de la red P2P los datos de sesión mínimos necesarios (fotogramas de pantalla, eventos de entrada, tokens de autenticación)"
+          "item3": "Minimización de datos: solo transmitimos lo que la sesión necesita (imágenes de pantalla, eventos de entrada y tokens de inicio de sesión)"
         },
         "accountability": {
           "title": "Su control sobre la ubicación de datos",
-          "description": "No podemos garantizar la ruta geográfica exacta de los datos enrutados P2P; las salvaguardas anteriores se aplican a cada transferencia."
+          "description": "La región de un escritorio depende de tu ubicación al crearlo; las garantías anteriores se aplican a cada transferencia."
         }
       },
       "retention": {
@@ -1124,7 +1124,7 @@
           "title": "Propiedad de Cyqle",
           "description": "Cyqle retiene todos los derechos, títulos e intereses en y para lo siguiente:",
           "item1": "La plataforma Cyqle, incluido todo el software, APIs, interfaces y documentación",
-          "item2": "Nuestra implementación peer-to-peer propietaria y tecnología de orquestación",
+          "item2": "Nuestra tecnología propietaria de colaboración y orquestación",
           "item3": "Todas las marcas comerciales, logotipos y materiales de marca asociados con Cyqle",
           "item4": "Cualquier mejora, actualización o derivados de la plataforma realizados por Cyqle"
         },

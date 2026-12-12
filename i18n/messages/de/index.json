@@ -626,8 +626,8 @@
         "description": "Wir legen klar offen, wann KI-Systeme eingesetzt werden und wie sie funktionieren"
       },
       "p2p": {
-        "title": "P2P-Architektur",
-        "description": "Ihre Daten können über Peer-Knoten mit Standardvertragsklauseln übertragen werden"
+        "title": "Wohin deine Daten gehen",
+        "description": "Jeder Desktop läuft in einer Region; Bildschirm und Eingaben laufen verschlüsselt über unsere Server dort"
       },
       "rights": {
         "title": "Ihre Rechte",
@@ -721,24 +721,24 @@
       "internationalTransfers": {
         "title": "4. Internationale Datenübermittlungen",
         "badge": "Grenzüberschreitende Schutzmaßnahmen",
-        "intro": "Die Peer-to-Peer-Architektur (P2P) von Cyqle bedeutet, dass Sitzungsdaten während der Echtzeit-Zusammenarbeit über verschiedene geografische Knoten übertragen werden können. Wir ergreifen gezielte Maßnahmen, um die Einhaltung internationaler Datenübermittlungsvorschriften sicherzustellen.",
+        "intro": "Jeder Desktop läuft auf unseren Servern in einer Region: den USA oder der Europäischen Union. Gespeicherte Snapshots und Wiederherstellungskopien liegen in unserem Cloud-Speicher, der sich in einer anderen Region befinden kann, und deine Kontodaten werden zwischen unseren Regionen kopiert, damit du dich in jeder anmelden kannst. Für Daten, die Grenzen überschreiten, treffen wir besondere Schutzmaßnahmen.",
         "p2pNature": {
-          "title": "P2P-Mesh-Netzwerk & Datenrouting",
-          "description": "Wenn Sie in Echtzeit mit anderen Nutzern zusammenarbeiten, werden Ihre Sitzungsdaten mittels unseres Peer-to-Peer-Protokolls direkt zwischen den Peers übertragen. Das bedeutet:",
-          "item1": "Daten können über zwischengeschaltete Relay-Knoten in verschiedenen Ländern geleitet werden",
-          "item2": "Der genaue Übertragungsweg der Daten hängt von der Netzwerktopologie und der Verfügbarkeit der Peers ab",
-          "item3": "Alle P2P-Verbindungen sind mit TLS 1.3 und WebRTC-Verschlüsselung Ende-zu-Ende-verschlüsselt"
+          "title": "Wie ein Desktop zu dir kommt",
+          "description": "Wenn du oder jemand, mit dem du einen Desktop teilst, ihn nutzt:",
+          "item1": "Der Bildschirm und deine Tastatur- und Mauseingaben laufen zwischen deinem Browser und unseren Servern in der Region des Desktops",
+          "item2": "Nachrichten für die Zusammenarbeit (Mauszeiger, Zwischenablage, Fenster und Tabs) laufen über unseren Relay-Server in dieser Region",
+          "item3": "Videoanrufe zwischen Teilnehmenden verbinden sich direkt von Browser zu Browser, wenn das Netzwerk es erlaubt, sonst über unseren Relay-Server; jede Verbindung ist bei der Übertragung verschlüsselt"
         },
         "safeguards": {
           "title": "Schutzmaßnahmen bei grenzüberschreitenden Übermittlungen",
           "description": "Zum Schutz Ihrer Daten bei internationalen Übermittlungen setzen wir folgende Maßnahmen um:",
           "item1": "Standardvertragsklauseln (SCCs): Alle Datenübermittlungen in Länder außerhalb des EWR unterliegen den von der EU genehmigten Standardvertragsklauseln (2021/914)",
           "item2": "Verschlüsselung bei der Übertragung: Alle Daten werden während der Übertragung mit branchenüblichen Verschlüsselungsprotokollen verschlüsselt",
-          "item3": "Datenminimierung: Nur die minimal erforderlichen Sitzungsdaten werden über das P2P-Netzwerk übertragen (Bildschirm-Frames, Eingabeereignisse, Authentifizierungstoken)"
+          "item3": "Datenminimierung: Wir übertragen nur, was die Sitzung braucht (Bildschirminhalte, Eingabeereignisse und Anmelde-Token)"
         },
         "accountability": {
           "title": "Ihre Kontrolle über den Datenstandort",
-          "description": "Wir können den genauen geografischen Weg P2P-gerouteter Daten nicht garantieren; die oben genannten Garantien gelten für jede Übermittlung."
+          "description": "Die Region eines Desktops richtet sich nach deinem Standort beim Erstellen; die obigen Schutzmaßnahmen gelten für jede Übertragung."
         }
       },
       "retention": {
@@ -1124,7 +1124,7 @@
           "title": "Eigentum von Cyqle",
           "description": "Cyqle behält alle Rechte, Titel und Ansprüche an Folgendem:",
           "item1": "der Cyqle-Plattform, einschließlich aller Software, APIs, Schnittstellen und Dokumentation",
-          "item2": "unserer proprietären Peer-to-Peer-Implementierung und Orchestrierungstechnologie",
+          "item2": "unserer proprietären Kollaborations- und Orchestrierungstechnologie",
           "item3": "allen Marken, Logos und Branding-Materialien im Zusammenhang mit Cyqle",
           "item4": "allen von Cyqle vorgenommenen Verbesserungen, Erweiterungen oder Ableitungen der Plattform"
         },
