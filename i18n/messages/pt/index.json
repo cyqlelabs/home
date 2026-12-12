@@ -333,7 +333,7 @@
         {
           "label": "persistência",
           "title": "Ainda lá amanhã",
-          "description": "Em um plano pago, arquivos, logins em sites e ferramentas instaladas continuam lá entre uma execução e outra, e um desktop pausado acorda com as mesmas janelas quando seu agente se conecta de novo. Salve uma configuração em um snapshot e rode clones dela em paralelo."
+          "description": "Arquivos, sites com login feito e ferramentas instaladas continuam entre as execuções, também no plano gratuito. Em um plano pago, um desktop pausado acorda com as mesmas janelas quando seu agente se conecta de novo, e você pode salvar uma configuração em um snapshot e rodar clones dela lado a lado."
         }
       ]
     },
@@ -386,7 +386,7 @@
         "time": "Sessões de {minutes} minutos",
         "specs": "{vcpu} vCPU · {ram} GB de RAM",
         "api": "Acesso à API",
-        "fresh": "Começa do zero a cada sessão",
+        "fresh": "Mantém os arquivos entre sessões",
         "snapshots": "Sem snapshots",
         "factor": "Agente de IA integrado não incluso",
         "cta": "Iniciar um desktop grátis"
@@ -396,7 +396,7 @@
         "price": "a partir de ${from}",
         "per": "por desktop / mês",
         "time": "Sem limite de tempo por sessão",
-        "storage": "Armazenamento persistente e snapshots",
+        "storage": "Mais armazenamento e snapshots",
         "specs": "Até {vcpu} vCPU · {ram} GB de RAM",
         "factor": "Agente de IA integrado, com créditos de IA mensais",
         "cta": "Comparar planos"
@@ -415,7 +415,7 @@
         },
         {
           "q": "O que acontece com os arquivos quando uma execução termina?",
-          "a": "No plano gratuito, cada sessão começa do zero e nada é mantido. Os planos pagos mantêm o armazenamento do desktop entre sessões, e os snapshots salvam um desktop que você pode iniciar quantas vezes quiser."
+          "a": "Eles ficam, também no plano gratuito. Quando os minutos gratuitos do dia acabam, o desktop gratuito dorme com seus arquivos, e você ou seu agente podem acordá-lo no dia seguinte. Um desktop gratuito é excluído após 14 dias dormindo, com um aviso por e-mail antes, ou na hora se os arquivos dele passarem de 2 GB. Nos planos pagos, os snapshots salvam um desktop que você pode iniciar quantas vezes quiser."
         },
         {
           "q": "Uma pessoa pode assumir no meio de uma execução?",
@@ -427,7 +427,7 @@
         },
         {
           "q": "Quanto custa?",
-          "a": "O plano gratuito oferece sessões curtas com acesso à API, sem custo. Os planos pagos são cobrados por desktop e adicionam armazenamento persistente, snapshots, sessões sem limite de tempo e um agente de IA integrado. Os planos estão acima."
+          "a": "O plano gratuito oferece sessões curtas com acesso à API, sem custo. Os planos pagos são cobrados por desktop e adicionam mais armazenamento, snapshots, sessões sem limite de tempo e um agente de IA integrado. Os planos estão acima."
         },
         {
           "q": "Quais agentes funcionam com o Cyqle?",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Posso conectar um agente no plano gratuito?",
-          "a": "Sim. O plano gratuito dá ao seu agente um desktop e 60 minutos por dia. O desktop dorme após 15 minutos sem atividade, e seu agente pode acordá-lo."
+          "a": "Sim. O plano gratuito dá ao seu agente um desktop e 60 minutos por dia. O desktop dorme após 15 minutos sem atividade, e seu agente pode acordá-lo. Quando os minutos acabam, ele dorme com os arquivos e pode ser acordado no dia seguinte."
         }
       ]
     },
@@ -756,7 +756,7 @@
           "title": "Por quanto tempo os desktops são mantidos",
           "description": "Um desktop mantém seus arquivos até você excluí-lo, dentro destes limites:",
           "item1": "Planos Pagos: os desktops são mantidos enquanto seu plano está ativo. Se o seu plano terminar, enviamos um e-mail, o desktop fica em repouso no plano gratuito por 7 dias e depois é excluído",
-          "item2": "Plano Gratuito: um desktop gratuito pode ser excluído quando os minutos gratuitos do dia acabam ou quando fica em repouso por mais tempo do que o plano gratuito permite",
+          "item2": "Plano Gratuito: Quando os minutos gratuitos do dia acabam, um desktop gratuito entra em repouso e mantém os arquivos. Ele é excluído após 14 dias em repouso, com um aviso prévio por e-mail, ou na hora se os arquivos passarem de 2 GB",
           "item3": "Exclusão Manual: você pode excluir qualquer desktop a qualquer momento pelo app"
         },
         "accountData": {
@@ -1058,7 +1058,7 @@
           "title": "Planos de assinatura",
           "free": {
             "name": "Plano Grátis:",
-            "description": "Oferece acesso limitado, com sessões de até 60 minutos, 1 vCPU, 1 GB de RAM, sem persistência e acesso a snapshots públicos. A criação de snapshots não está disponível neste plano. Destinado apenas a fins de avaliação."
+            "description": "Oferece acesso limitado, com sessões de até 60 minutos, 1 vCPU, 1 GB de RAM, arquivos mantidos enquanto o desktop está em repouso, até 2 GB e 14 dias em repouso e acesso a snapshots públicos. A criação de snapshots não está disponível neste plano. Destinado apenas a fins de avaliação."
           },
           "paid": {
             "name": "Planos pagos (Lite, Pro):",
@@ -1134,7 +1134,7 @@
         },
         "dataRetention": {
           "title": "Retenção e exclusão de dados",
-          "description": "Seus desktops mantêm os arquivos até você excluí-los, dentro dos limites do seu plano. Um desktop gratuito pode ser excluído quando os minutos gratuitos do dia acabam ou quando fica em repouso por mais tempo do que o plano gratuito permite. Um desktop pago cujo plano termina fica em repouso no plano gratuito por 7 dias e depois é excluído. Um desktop excluído é removido na hora, e as cópias de recuperação dele em até 7 dias. Quando sua conta é encerrada, todos os seus desktops são excluídos. A Cyqle não se responsabiliza por perda de dados decorrente de exclusão conforme estas políticas."
+          "description": "Seus desktops mantêm os arquivos até você excluí-los, dentro dos limites do seu plano. Um desktop gratuito entra em repouso quando os minutos gratuitos do dia acabam e é excluído após 14 dias em repouso, com um aviso prévio por e-mail, ou na hora se os arquivos passarem de 2 GB. Um desktop pago cujo plano termina fica em repouso no plano gratuito por 7 dias e depois é excluído. Um desktop excluído é removido na hora, e as cópias de recuperação dele em até 7 dias. Quando sua conta é encerrada, todos os seus desktops são excluídos. A Cyqle não se responsabiliza por perda de dados decorrente de exclusão conforme estas políticas."
         }
       },
       "termination": {

@@ -333,7 +333,7 @@
         {
           "label": "Persistenz",
           "title": "Morgen noch da",
-          "description": "Mit einem bezahlten Tarif bleiben Dateien, Anmeldungen auf Websites und installierte Tools zwischen den Läufen erhalten, und ein pausierter Desktop wacht mit denselben Fenstern auf, wenn dein Agent sich wieder verbindet. Sichere ein Setup als Snapshot und starte Klone davon parallel."
+          "description": "Dateien, angemeldete Websites und installierte Tools bleiben zwischen den Läufen erhalten, auch im Gratis-Tarif. In einem bezahlten Tarif wacht ein pausierter Desktop mit denselben Fenstern auf, wenn sich dein Agent wieder verbindet, und du kannst ein Setup einmal als Snapshot sichern und Klone davon parallel starten."
         }
       ]
     },
@@ -386,7 +386,7 @@
         "time": "{minutes}-Minuten-Sessions",
         "specs": "{vcpu} vCPU · {ram} GB RAM",
         "api": "API-Zugriff",
-        "fresh": "Startet jede Session frisch",
+        "fresh": "Behält seine Dateien zwischen Sessions",
         "snapshots": "Keine Snapshots",
         "factor": "Ohne eingebauten KI-Agenten",
         "cta": "Kostenlosen Desktop starten"
@@ -396,7 +396,7 @@
         "price": "ab ${from}",
         "per": "pro Desktop / Monat",
         "time": "Kein Zeitlimit pro Session",
-        "storage": "Dauerhafter Speicher und Snapshots",
+        "storage": "Mehr Speicher und Snapshots",
         "specs": "Bis zu {vcpu} vCPU · {ram} GB RAM",
         "factor": "Eingebauter KI-Agent mit monatlichen KI-Credits",
         "cta": "Tarife vergleichen"
@@ -415,7 +415,7 @@
         },
         {
           "q": "Was passiert mit Dateien, wenn ein Lauf endet?",
-          "a": "Im kostenlosen Tarif startet jede Session frisch, und nichts wird behalten. Bezahlte Tarife behalten den Speicher eines Desktops zwischen Sessions, und Snapshots sichern einen Desktop, den du immer wieder starten kannst."
+          "a": "Sie bleiben erhalten, auch im Gratis-Tarif. Wenn die Gratis-Minuten des Tages aufgebraucht sind, schläft der Gratis-Desktop mit seinen Dateien ein, und du oder dein Agent könnt ihn am nächsten Tag aufwecken. Ein Gratis-Desktop wird nach 14 Tagen Schlaf gelöscht, mit einer Warn-E-Mail vorab, oder sofort, wenn seine Dateien mehr als 2 GB belegen. In bezahlten Tarifen speichern Snapshots einen Desktop, den du immer wieder starten kannst."
         },
         {
           "q": "Kann eine Person mitten im Lauf übernehmen?",
@@ -427,7 +427,7 @@
         },
         {
           "q": "Was kostet das?",
-          "a": "Der kostenlose Tarif bietet kurze Sessions mit API-Zugriff, ohne Kosten. Bezahlte Tarife werden pro Desktop abgerechnet und bringen dauerhaften Speicher, Snapshots, Sessions ohne Zeitlimit und einen eingebauten KI-Agenten mit. Die Tarife stehen weiter oben."
+          "a": "Der kostenlose Tarif bietet kurze Sessions mit API-Zugriff, ohne Kosten. Bezahlte Tarife werden pro Desktop abgerechnet und bringen mehr Speicher, Snapshots, Sessions ohne Zeitlimit und einen eingebauten KI-Agenten mit. Die Tarife stehen weiter oben."
         },
         {
           "q": "Welche Agenten funktionieren mit Cyqle?",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Kann ich im Gratis-Tarif einen Agenten verbinden?",
-          "a": "Ja. Der Gratis-Tarif gibt deinem Agenten einen Desktop und 60 Minuten pro Tag. Der Desktop schläft nach 15 Minuten ohne Aktivität ein, und dein Agent kann ihn aufwecken."
+          "a": "Ja. Der Gratis-Tarif gibt deinem Agenten einen Desktop und 60 Minuten pro Tag. Der Desktop schläft nach 15 Minuten ohne Aktivität ein, und dein Agent kann ihn aufwecken. Sind die Minuten aufgebraucht, schläft er mit seinen Dateien ein und kann am nächsten Tag geweckt werden."
         }
       ]
     },
@@ -756,7 +756,7 @@
           "title": "Wie lange Desktops aufbewahrt werden",
           "description": "Ein Desktop behält seine Dateien, bis Sie ihn löschen, innerhalb dieser Grenzen:",
           "item1": "Bezahlte Tarife: Desktops bleiben erhalten, solange Ihr Tarif aktiv ist. Endet Ihr Tarif, benachrichtigen wir Sie per E-Mail, der Desktop ruht 7 Tage im kostenlosen Tarif und wird danach gelöscht",
-          "item2": "Kostenloser Tarif: Ein kostenloser Desktop kann gelöscht werden, wenn die kostenlosen Minuten des Tages aufgebraucht sind oder wenn er länger ruht, als der kostenlose Tarif erlaubt",
+          "item2": "Kostenloser Tarif: Wenn die kostenlosen Minuten des Tages aufgebraucht sind, ruht ein kostenloser Desktop und behält seine Dateien. Er wird nach 14 Tagen Ruhe gelöscht, mit einer vorherigen Warn-E-Mail, oder sofort, wenn seine Dateien mehr als 2 GB belegen",
           "item3": "Manuelle Löschung: Sie können jeden Desktop jederzeit in der App löschen"
         },
         "accountData": {
@@ -1058,7 +1058,7 @@
           "title": "Abonnementstufen",
           "free": {
             "name": "Kostenlose Stufe:",
-            "description": "Bietet eingeschränkten Zugang mit 60-Minuten-Sitzungslimit, 1 vCPU, 1 GB RAM, ohne Persistenz und mit Zugriff auf öffentliche Snapshots. Die Erstellung von Snapshots ist in dieser Stufe nicht verfügbar. Ausschließlich für Evaluierungszwecke gedacht."
+            "description": "Bietet eingeschränkten Zugang mit 60-Minuten-Sitzungslimit, 1 vCPU, 1 GB RAM, Dateien bleiben erhalten, solange der Desktop ruht, bis 2 GB und 14 Tage Ruhe und mit Zugriff auf öffentliche Snapshots. Die Erstellung von Snapshots ist in dieser Stufe nicht verfügbar. Ausschließlich für Evaluierungszwecke gedacht."
           },
           "paid": {
             "name": "Kostenpflichtige Tarife (Lite, Pro):",
@@ -1134,7 +1134,7 @@
         },
         "dataRetention": {
           "title": "Datenspeicherung & Löschung",
-          "description": "Ihre Desktops behalten ihre Dateien, bis Sie sie löschen, innerhalb der Grenzen Ihres Tarifs. Ein kostenloser Desktop kann gelöscht werden, wenn die kostenlosen Minuten des Tages aufgebraucht sind oder wenn er länger ruht, als der kostenlose Tarif erlaubt. Ein bezahlter Desktop, dessen Tarif endet, ruht 7 Tage im kostenlosen Tarif und wird danach gelöscht. Ein gelöschter Desktop wird sofort entfernt, seine Wiederherstellungskopien innerhalb von 7 Tagen. Wenn Ihr Konto geschlossen wird, werden alle Ihre Desktops gelöscht. Cyqle haftet nicht für Datenverluste durch eine Löschung gemäß diesen Richtlinien."
+          "description": "Ihre Desktops behalten ihre Dateien, bis Sie sie löschen, innerhalb der Grenzen Ihres Tarifs. Ein kostenloser Desktop ruht, wenn die kostenlosen Minuten des Tages aufgebraucht sind, und wird nach 14 Tagen Ruhe gelöscht, mit einer vorherigen Warn-E-Mail, oder sofort, wenn seine Dateien mehr als 2 GB belegen. Ein bezahlter Desktop, dessen Tarif endet, ruht 7 Tage im kostenlosen Tarif und wird danach gelöscht. Ein gelöschter Desktop wird sofort entfernt, seine Wiederherstellungskopien innerhalb von 7 Tagen. Wenn Ihr Konto geschlossen wird, werden alle Ihre Desktops gelöscht. Cyqle haftet nicht für Datenverluste durch eine Löschung gemäß diesen Richtlinien."
         }
       },
       "termination": {

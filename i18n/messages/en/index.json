@@ -333,7 +333,7 @@
         {
           "label": "persistent",
           "title": "Still there tomorrow",
-          "description": "On a paid plan, files, signed-in sites and installed tools stay between runs, and a paused desktop wakes with the same windows when your agent connects again. Snapshot a setup once and run clones of it side by side."
+          "description": "Files, signed-in sites and installed tools stay between runs, on the free plan too. On a paid plan, a paused desktop wakes with the same windows when your agent connects again, and you can snapshot a setup once and run clones of it side by side."
         }
       ]
     },
@@ -386,7 +386,7 @@
         "time": "{minutes}-minute sessions",
         "specs": "{vcpu} vCPU · {ram} GB RAM",
         "api": "API access",
-        "fresh": "Starts clean every session",
+        "fresh": "Keeps its files between sessions",
         "snapshots": "No snapshots",
         "factor": "Built-in AI agent not included",
         "cta": "Start a free desktop"
@@ -396,7 +396,7 @@
         "price": "from ${from}",
         "per": "per desktop / month",
         "time": "No session time limit",
-        "storage": "Persistent storage and snapshots",
+        "storage": "More storage, and snapshots",
         "specs": "Up to {vcpu} vCPU · {ram} GB RAM",
         "factor": "Built-in AI agent, with monthly AI credits",
         "cta": "Compare plans"
@@ -415,7 +415,7 @@
         },
         {
           "q": "What happens to files when a run ends?",
-          "a": "On the free tier, every session starts clean and nothing is kept. Paid plans keep a desktop's storage between sessions, and snapshots save a desktop you can boot again and again."
+          "a": "They stay, on the free plan too. When the day's free minutes run out, a free desktop sleeps with its files, and you or your agent can wake it the next day. A free desktop is removed after 14 days asleep, with an email warning first, or right away if its files take more than 2 GB. On paid plans, snapshots save a desktop you can boot again and again."
         },
         {
           "q": "Can a person take over in the middle of a run?",
@@ -427,7 +427,7 @@
         },
         {
           "q": "What does it cost?",
-          "a": "The free tier gives you short sessions with API access, at no cost. Paid plans are billed per desktop and add persistent storage, snapshots, unlimited session time, and a built-in AI agent. The plans are listed above."
+          "a": "The free tier gives you short sessions with API access, at no cost. Paid plans are billed per desktop and add more storage, snapshots, unlimited session time, and a built-in AI agent. The plans are listed above."
         },
         {
           "q": "Which agents work with Cyqle?",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Can I connect an agent on the free plan?",
-          "a": "Yes. Free gives your agent one desktop and 60 minutes a day. The desktop sleeps after 15 minutes without activity, and your agent can wake it."
+          "a": "Yes. Free gives your agent one desktop and 60 minutes a day. The desktop sleeps after 15 minutes without activity, and your agent can wake it. When the minutes run out, it sleeps with its files and can be woken the next day."
         }
       ]
     },
@@ -756,7 +756,7 @@
           "title": "How Long Desktops Are Kept",
           "description": "A desktop keeps its files until you delete it, within these limits:",
           "item1": "Paid Plans: Desktops are kept while your plan is active. If your plan ends, we email you, the desktop sleeps on the free plan for 7 days, and it is then deleted",
-          "item2": "Free Plan: A free desktop may be deleted when the day's free minutes run out, or when it stays asleep longer than the free plan allows",
+          "item2": "Free Plan: When the day's free minutes run out, a free desktop sleeps and keeps its files. It is deleted after 14 days asleep, with an email warning first, or right away if its files take more than 2 GB",
           "item3": "Manual Deletion: You can delete any desktop at any time from the app"
         },
         "accountData": {
@@ -1058,7 +1058,7 @@
           "title": "Subscription Tiers",
           "free": {
             "name": "Free Tier:",
-            "description": "Provides limited access with 60-minute session limits, 1 vCPU, 1 GB RAM, no persistence, and access to public snapshots. Snapshot creation is not available on this tier. Intended for evaluation purposes only."
+            "description": "Provides limited access with 60-minute session limits, 1 vCPU, 1 GB RAM, files kept while the desktop sleeps, up to 2 GB and 14 days asleep, and access to public snapshots. Snapshot creation is not available on this tier. Intended for evaluation purposes only."
           },
           "paid": {
             "name": "Paid Plans (Lite, Pro):",
@@ -1134,7 +1134,7 @@
         },
         "dataRetention": {
           "title": "Data Retention & Deletion",
-          "description": "Your desktops keep their files until you delete them, within the limits of your plan. A free desktop may be deleted when the day's free minutes run out, or when it stays asleep longer than the free plan allows. A paid desktop whose plan ends sleeps on the free plan for 7 days and is then deleted. A deleted desktop is removed right away, and its recovery copies within 7 days. When your account is closed, all your desktops are deleted. Cyqle is not responsible for data loss due to deletion according to these policies."
+          "description": "Your desktops keep their files until you delete them, within the limits of your plan. A free desktop sleeps when the day's free minutes run out, and is deleted after 14 days asleep, with an email warning first, or right away if its files take more than 2 GB. A paid desktop whose plan ends sleeps on the free plan for 7 days and is then deleted. A deleted desktop is removed right away, and its recovery copies within 7 days. When your account is closed, all your desktops are deleted. Cyqle is not responsible for data loss due to deletion according to these policies."
         }
       },
       "termination": {

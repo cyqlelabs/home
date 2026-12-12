@@ -333,7 +333,7 @@
         {
           "label": "persistance",
           "title": "Toujours là demain",
-          "description": "Avec une offre payante, les fichiers, les connexions aux sites et les outils installés restent d'une exécution à l'autre, et un bureau en pause se réveille avec les mêmes fenêtres quand votre agent se reconnecte. Enregistrez une configuration dans un snapshot et lancez-en des clones en parallèle."
+          "description": "Les fichiers, les sites connectés et les outils installés restent d'une exécution à l'autre, y compris avec l'offre gratuite. Avec une formule payante, un bureau en pause se réveille avec les mêmes fenêtres quand votre agent se reconnecte, et vous pouvez enregistrer une configuration en snapshot et en lancer des clones côte à côte."
         }
       ]
     },
@@ -386,7 +386,7 @@
         "time": "Sessions de {minutes} minutes",
         "specs": "{vcpu} vCPU · {ram} Go de RAM",
         "api": "Accès à l'API",
-        "fresh": "Repart à zéro à chaque session",
+        "fresh": "Garde ses fichiers d'une session à l'autre",
         "snapshots": "Pas de snapshots",
         "factor": "Agent IA intégré non inclus",
         "cta": "Lancer un bureau gratuit"
@@ -396,7 +396,7 @@
         "price": "dès ${from}",
         "per": "par bureau / mois",
         "time": "Aucune limite de durée de session",
-        "storage": "Stockage persistant et snapshots",
+        "storage": "Plus de stockage et des snapshots",
         "specs": "Jusqu'à {vcpu} vCPU · {ram} Go de RAM",
         "factor": "Agent IA intégré, avec des crédits IA mensuels",
         "cta": "Comparer les formules"
@@ -415,7 +415,7 @@
         },
         {
           "q": "Que deviennent les fichiers à la fin d'une exécution ?",
-          "a": "Avec la formule gratuite, chaque session repart de zéro et rien n'est conservé. Les formules payantes conservent le stockage d'un bureau d'une session à l'autre, et les snapshots enregistrent un bureau que vous pouvez relancer autant de fois que vous voulez."
+          "a": "Ils restent, y compris avec l'offre gratuite. Quand les minutes gratuites du jour sont épuisées, le bureau gratuit se met en veille avec ses fichiers, et vous ou votre agent pouvez le réveiller le lendemain. Un bureau gratuit est supprimé après 14 jours de veille, avec un e-mail d'avertissement avant, ou tout de suite si ses fichiers dépassent 2 Go. Avec les formules payantes, les snapshots enregistrent un bureau que vous pouvez relancer autant de fois que vous le voulez."
         },
         {
           "q": "Une personne peut-elle prendre la main en pleine exécution ?",
@@ -427,7 +427,7 @@
         },
         {
           "q": "Combien ça coûte ?",
-          "a": "La formule gratuite offre des sessions courtes avec un accès à l'API, sans frais. Les formules payantes sont facturées par bureau et ajoutent le stockage persistant, les snapshots, des sessions sans limite de durée et un agent IA intégré. Les formules sont détaillées plus haut."
+          "a": "La formule gratuite offre des sessions courtes avec un accès à l'API, sans frais. Les formules payantes sont facturées par bureau et ajoutent plus de stockage, les snapshots, des sessions sans limite de durée et un agent IA intégré. Les formules sont détaillées plus haut."
         },
         {
           "q": "Quels agents fonctionnent avec Cyqle ?",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Puis-je connecter un agent avec l'offre gratuite ?",
-          "a": "Oui. L'offre gratuite donne à votre agent un bureau et 60 minutes par jour. Le bureau se met en veille après 15 minutes d'inactivité, et votre agent peut le réveiller."
+          "a": "Oui. L'offre gratuite donne à votre agent un bureau et 60 minutes par jour. Le bureau se met en veille après 15 minutes d'inactivité, et votre agent peut le réveiller. Quand les minutes sont épuisées, il se met en veille avec ses fichiers et peut être réveillé le lendemain."
         }
       ]
     },
@@ -756,7 +756,7 @@
           "title": "Durée de conservation des bureaux",
           "description": "Un bureau conserve ses fichiers jusqu'à ce que vous le supprimiez, dans les limites suivantes :",
           "item1": "Formules payantes : les bureaux sont conservés tant que votre formule est active. Si votre formule prend fin, nous vous envoyons un e-mail, le bureau est mis en veille sur la formule gratuite pendant 7 jours, puis il est supprimé",
-          "item2": "Formule gratuite : un bureau gratuit peut être supprimé lorsque les minutes gratuites du jour sont épuisées, ou lorsqu'il reste en veille plus longtemps que la formule gratuite ne le permet",
+          "item2": "Formule gratuite : Lorsque les minutes gratuites du jour sont épuisées, un bureau gratuit se met en veille et conserve ses fichiers. Il est supprimé après 14 jours de veille, avec un e-mail d'avertissement au préalable, ou immédiatement si ses fichiers dépassent 2 Go",
           "item3": "Suppression manuelle : vous pouvez supprimer n'importe quel bureau à tout moment depuis l'application"
         },
         "accountData": {
@@ -1058,7 +1058,7 @@
           "title": "Formules d'abonnement",
           "free": {
             "name": "Formule gratuite :",
-            "description": "Offre un accès limité avec des sessions de 60 minutes maximum, 1 vCPU, 1 Go de RAM, sans persistance et l'accès aux snapshots publics. La création de snapshots n'est pas disponible avec cette formule. Destinée uniquement à des fins d'évaluation."
+            "description": "Offre un accès limité avec des sessions de 60 minutes maximum, 1 vCPU, 1 Go de RAM, fichiers conservés pendant la veille du bureau, jusqu'à 2 Go et 14 jours de veille et l'accès aux snapshots publics. La création de snapshots n'est pas disponible avec cette formule. Destinée uniquement à des fins d'évaluation."
           },
           "paid": {
             "name": "Formules payantes (Lite, Pro) :",
@@ -1134,7 +1134,7 @@
         },
         "dataRetention": {
           "title": "Conservation et suppression des données",
-          "description": "Vos bureaux conservent leurs fichiers jusqu'à ce que vous les supprimiez, dans les limites de votre formule. Un bureau gratuit peut être supprimé lorsque les minutes gratuites du jour sont épuisées, ou lorsqu'il reste en veille plus longtemps que la formule gratuite ne le permet. Un bureau payant dont la formule prend fin est mis en veille sur la formule gratuite pendant 7 jours, puis supprimé. Un bureau supprimé est retiré immédiatement, et ses copies de récupération sous 7 jours. Lorsque votre compte est fermé, tous vos bureaux sont supprimés. Cyqle n'est pas responsable des pertes de données résultant d'une suppression conforme à ces politiques."
+          "description": "Vos bureaux conservent leurs fichiers jusqu'à ce que vous les supprimiez, dans les limites de votre formule. Un bureau gratuit se met en veille lorsque les minutes gratuites du jour sont épuisées, et il est supprimé après 14 jours de veille, avec un e-mail d'avertissement au préalable, ou immédiatement si ses fichiers dépassent 2 Go. Un bureau payant dont la formule prend fin est mis en veille sur la formule gratuite pendant 7 jours, puis supprimé. Un bureau supprimé est retiré immédiatement, et ses copies de récupération sous 7 jours. Lorsque votre compte est fermé, tous vos bureaux sont supprimés. Cyqle n'est pas responsable des pertes de données résultant d'une suppression conforme à ces politiques."
         }
       },
       "termination": {

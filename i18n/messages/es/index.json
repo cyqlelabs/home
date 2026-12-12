@@ -333,7 +333,7 @@
         {
           "label": "persistencia",
           "title": "Sigue ahí mañana",
-          "description": "En un plan de pago, los archivos, las sesiones iniciadas y las herramientas instaladas se mantienen entre ejecuciones, y un escritorio en pausa despierta con las mismas ventanas cuando tu agente vuelve a conectarse. Guarda una configuración en un snapshot y ejecuta copias en paralelo."
+          "description": "Los archivos, los sitios con sesión iniciada y las herramientas instaladas se conservan entre ejecuciones, también en el plan gratuito. En un plan de pago, un escritorio en pausa despierta con las mismas ventanas cuando tu agente vuelve a conectarse, y puedes guardar una configuración en un snapshot y ejecutar clones en paralelo."
         }
       ]
     },
@@ -386,7 +386,7 @@
         "time": "Sesiones de {minutes} minutos",
         "specs": "{vcpu} vCPU · {ram} GB de RAM",
         "api": "Acceso a la API",
-        "fresh": "Arranca limpio en cada sesión",
+        "fresh": "Conserva sus archivos entre sesiones",
         "snapshots": "Sin snapshots",
         "factor": "Sin el agente de IA integrado",
         "cta": "Prueba un escritorio gratis"
@@ -396,7 +396,7 @@
         "price": "desde ${from}",
         "per": "por escritorio / mes",
         "time": "Sin límite de tiempo por sesión",
-        "storage": "Almacenamiento persistente y snapshots",
+        "storage": "Más almacenamiento y snapshots",
         "specs": "Hasta {vcpu} vCPU · {ram} GB de RAM",
         "factor": "Agente de IA integrado, con créditos de IA mensuales",
         "cta": "Comparar planes"
@@ -415,7 +415,7 @@
         },
         {
           "q": "¿Qué pasa con los archivos cuando termina una ejecución?",
-          "a": "En el nivel gratis, cada sesión arranca limpia y no se guarda nada. Los planes de pago conservan el almacenamiento del escritorio entre sesiones, y los snapshots guardan un escritorio que puedes arrancar una y otra vez."
+          "a": "Se conservan, también en el plan gratuito. Cuando se acaban los minutos gratuitos del día, el escritorio gratuito se duerme con sus archivos, y tú o tu agente pueden despertarlo al día siguiente. Un escritorio gratuito se elimina tras 14 días dormido, con un aviso por correo antes, o enseguida si sus archivos ocupan más de 2 GB. En los planes de pago, los snapshots guardan un escritorio que puedes arrancar una y otra vez."
         },
         {
           "q": "¿Una persona puede tomar el control a mitad de una ejecución?",
@@ -427,7 +427,7 @@
         },
         {
           "q": "¿Cuánto cuesta?",
-          "a": "El nivel gratis te da sesiones cortas con acceso a la API, sin costo. Los planes de pago se cobran por escritorio y suman almacenamiento persistente, snapshots, sesiones sin límite de tiempo y un agente de IA integrado. Los planes están más arriba."
+          "a": "El nivel gratis te da sesiones cortas con acceso a la API, sin costo. Los planes de pago se cobran por escritorio y suman más almacenamiento, snapshots, sesiones sin límite de tiempo y un agente de IA integrado. Los planes están más arriba."
         },
         {
           "q": "¿Qué agentes funcionan con Cyqle?",
@@ -439,7 +439,7 @@
         },
         {
           "q": "¿Puedo conectar un agente en el plan gratuito?",
-          "a": "Sí. El plan gratuito le da a tu agente un escritorio y 60 minutos por día. El escritorio se duerme tras 15 minutos sin actividad, y tu agente puede despertarlo."
+          "a": "Sí. El plan gratuito le da a tu agente un escritorio y 60 minutos por día. El escritorio se duerme tras 15 minutos sin actividad, y tu agente puede despertarlo. Cuando se acaban los minutos, se duerme con sus archivos y puede despertarse al día siguiente."
         }
       ]
     },
@@ -756,7 +756,7 @@
           "title": "Cuánto tiempo se conservan los escritorios",
           "description": "Un escritorio conserva sus archivos hasta que usted lo elimina, dentro de estos límites:",
           "item1": "Planes de Pago: Los escritorios se conservan mientras su plan está activo. Si su plan termina, le enviamos un correo, el escritorio duerme en el plan gratuito durante 7 días y luego se elimina",
-          "item2": "Plan Gratuito: Un escritorio gratuito puede eliminarse cuando se agotan los minutos gratuitos del día o cuando permanece dormido más tiempo del que permite el plan gratuito",
+          "item2": "Plan Gratuito: Cuando se agotan los minutos gratuitos del día, un escritorio gratuito se duerme y conserva sus archivos. Se elimina tras 14 días dormido, con un aviso previo por correo, o de inmediato si sus archivos ocupan más de 2 GB",
           "item3": "Eliminación Manual: Puede eliminar cualquier escritorio en cualquier momento desde la aplicación"
         },
         "accountData": {
@@ -1058,7 +1058,7 @@
           "title": "Niveles de suscripción",
           "free": {
             "name": "Nivel Gratuito:",
-            "description": "Proporciona acceso limitado con límites de sesión de 60 minutos, 1 vCPU, 1 GB RAM, sin persistencia y acceso a snapshots públicos. La creación de snapshots no está disponible en este nivel. Destinado solo a fines de evaluación."
+            "description": "Proporciona acceso limitado con límites de sesión de 60 minutos, 1 vCPU, 1 GB RAM, archivos conservados mientras el escritorio duerme, hasta 2 GB y 14 días dormido y acceso a snapshots públicos. La creación de snapshots no está disponible en este nivel. Destinado solo a fines de evaluación."
           },
           "paid": {
             "name": "Planes de pago (Lite, Pro):",
@@ -1134,7 +1134,7 @@
         },
         "dataRetention": {
           "title": "Retención y eliminación de datos",
-          "description": "Sus escritorios conservan sus archivos hasta que usted los elimina, dentro de los límites de su plan. Un escritorio gratuito puede eliminarse cuando se agotan los minutos gratuitos del día o cuando permanece dormido más tiempo del que permite el plan gratuito. Un escritorio de pago cuyo plan termina duerme en el plan gratuito durante 7 días y luego se elimina. Un escritorio eliminado se quita de inmediato, y sus copias de recuperación en un plazo de 7 días. Cuando se cierra su cuenta, se eliminan todos sus escritorios. Cyqle no se responsabiliza por la pérdida de datos debida a la eliminación conforme a estas políticas."
+          "description": "Sus escritorios conservan sus archivos hasta que usted los elimina, dentro de los límites de su plan. Un escritorio gratuito se duerme cuando se agotan los minutos gratuitos del día, y se elimina tras 14 días dormido, con un aviso previo por correo, o de inmediato si sus archivos ocupan más de 2 GB. Un escritorio de pago cuyo plan termina duerme en el plan gratuito durante 7 días y luego se elimina. Un escritorio eliminado se quita de inmediato, y sus copias de recuperación en un plazo de 7 días. Cuando se cierra su cuenta, se eliminan todos sus escritorios. Cyqle no se responsabiliza por la pérdida de datos debida a la eliminación conforme a estas políticas."
         }
       },
       "termination": {
