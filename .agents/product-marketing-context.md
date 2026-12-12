@@ -1,223 +1,82 @@
 # Product Marketing Context
 
-*Last updated: 2026-04-26*
-*Status: V1 auto-drafted from landing page, API docs, about page, and i18n copy. Needs human review — flag corrections inline.*
+*Last updated: 2026-12-12. Source of truth: `platform/docs/CONVERSION_PLAN.md` §4. This replaces the April "P2P cloud desktop you can share" positioning.*
 
-## Product Overview
-**One-liner:** A P2P cloud desktop you can actually share — real multiplayer for humans and a REST API for AI agents.
-**What it does:** Cyqle spins up a full Linux desktop in the browser in seconds. Multiple humans can drive it simultaneously (multiple cursors, multiple keyboards, P2P streaming) — and AI agents can boot, drive, snapshot, and tear down sessions over HTTP.
-**Product category:** Cloud desktop / virtual desktop infrastructure (VDI), with a second shelf as an "agent computer" / browser-and-OS infrastructure for AI agents (adjacent to E2B, Browserbase, Daytona, Anthropic's computer-use sandbox).
-**Product type:** SaaS — usage-based credits + monthly subscriptions. Self-serve with API access on paid tiers.
-**Business model:** Freemium. Free tier (60-min sessions, 1 vCPU). Paid: $0.20/credit (Lite) or $0.40/credit (Pro), 1 credit = 10 hours of desktop time. Power tiers (Turbo 2×, Max 4×) for heavier workloads. Custom pricing on team seats.
+## The one promise
 
-## Target Audience
-**Target companies:**
-- Distributed dev/QA teams who pair-program, debug, or run regression tests together
-- AI/agent companies building computer-use products who need a sandboxed Linux desktop per agent run
-- Support and ops teams who need a shared, secure environment for guided sessions and internal tools
-- Solo developers who want a persistent cloud dev environment
+**Cyqle is the cloud computer for your agents.** For developers and small teams who already work with AI agents. Unlike a VPS or a headless sandbox, you can watch it work and take over when it gets stuck. Unlike your laptop, whatever goes wrong stays there.
 
-**Decision-makers:**
-- Engineering leads / staff engineers (pair programming, QA infra, CI sandboxes)
-- Heads of AI/Agent platforms (computer-use infra spend)
-- DevOps / Platform engineering (replacing brittle local envs and self-hosted VDI)
-- Founders of small AI startups (one buyer, one user)
+- **Headline:** Your agent's own computer. / *Una computadora propia para tu agente.*
+- **Primary button:** Connect your agent, free / *Conecta tu agente gratis*
+- **Trust line:** Works with the agent you already use. No card needed. / *Funciona con el agente que ya usas. Sin tarjeta.*
 
-**Primary use case:** Two distinct primary use cases — (1) "share a real computer with my team in 10 seconds without screen sharing" and (2) "give my AI agent a sandboxed Linux desktop over HTTP."
+Every page, ad, email and post tells this one story. Collaboration, the REST API and snapshots are supporting reasons, never the headline.
 
-**Jobs to be done:**
-- Replace screen sharing with a real shared workspace where everyone can act, not just watch
-- Give AI agents a real OS to operate in (not just a tool-calling tab)
-- Spin up disposable, reproducible environments for QA, demos, support, and onboarding
+## Who it is for
 
-**Use cases (from /):**
-- Remote pair programming on a persistent cloud env
-- QA & testing in a shared, clean environment
-- Collaborative customer support — co-drive instead of describe
-- Secure ops on internal tools without exposing local networks
-- Virtual office / shared admin work
-- Browser automation and recorded workflow replay
-- AI agent infrastructure (snapshot once, clone thousands)
+People who already run agents (Claude Code, Codex, OpenClaw, Hermes, Gemini CLI, Cursor) and want them working somewhere other than their own laptop: indie developers, technical freelancers, founders of teams of 1–10.
 
-## Personas
-| Persona | Cares about | Challenge | Value we promise |
-|---------|-------------|-----------|------------------|
-| **Dev Team Lead** (Champion + User) | Velocity, fewer "works on my machine" loops | Pair sessions are clumsy; envs drift | Real multiplayer desktop. Snapshots end env drift. |
-| **AI Engineer / Agent Builder** (User + Decision Maker for small co.) | Sandboxing, parallel agent runs, low cost per session | Building computer-use infra is a side quest, not the product | One POST → real Linux desktop. Snapshot-clone for parallel runs. Bearer token + OpenAPI. |
-| **QA / Support Engineer** (User) | Reproducing bugs, guided sessions | Can't co-drive a session today; only one person can type | Multiple cursors. Invite link. Disposable, ephemeral. |
-| **Platform/DevOps lead** (Technical Influencer) | Security, isolation, compliance | Self-hosted VDI is heavy; SaaS desktops leak data | Zero-knowledge architecture, per-session encryption, ephemeral by default. SCCs for cross-border. |
-| **Founder of small AI startup** (Financial Buyer + Champion) | Time to market, pricing predictability | Doesn't want to build agent infra | Pay-as-you-go credits, snapshot-clone economics, billable usage hooks via API. |
+- **What they use today:** their own computer, a headless VPS with tmux and Tailscale, a Mac mini, or box, Orgo or E2B Desktop.
+- **Why they switch:** the agent needs a real logged-in browser; they fear giving it their own machine; they want it working while they sleep; it gets stuck at a login, a 2FA code or a captcha and needs a person.
+- **Where they gather:** r/ClaudeAI, r/ClaudeCode, r/LocalLLaMA, r/selfhosted, the OpenClaw and Hermes communities, Hacker News, X.
 
-## Problems & Pain Points
-**Core problem:** Desktops were built for one user. Everything else — screen sharing, "can you see my screen?", VMs you SSH into alone, tool-calling agents stuck in a tab — is a workaround. Cyqle rebuilt the desktop for many users (humans *or* agents) on the same machine.
+**Not the audience now:** people looking for a free PC or "virtual office", non-coders who want a built-in agent, remote teams sharing a desktop, multi-account browser users, B2B sandbox infrastructure buyers.
 
-**Why alternatives fall short:**
-- Screen sharing: one driver, many watchers — not collaboration
-- Local dev envs: drift, break, can't be shared by link
-- VDI / Citrix-style tools: heavy, single-user, slow to provision
-- Agent SDKs that wrap browsers: agents are stuck in a tab, not a real OS
-- DIY agent sandboxes (E2B, custom Docker): functional but require infra work and don't include a real desktop UI for humans to inspect/take over
+## Three pillars
 
-**What it costs them:**
-- Time wasted dictating actions over screen share
-- Bugs that don't reproduce because envs differ
-- Engineering hours rebuilding agent sandbox infra instead of shipping the product
-- Security risk from running agents on developer laptops or in shared envs without isolation
+1. **Away from your laptop.** Each desktop is isolated, with encrypted storage; damage stays there.
+2. **Watch and step in.** Live view, your cursor next to its cursor; rescue it at the login, 2FA or captcha.
+3. **Still there tomorrow.** Files, logged-in sessions and tools stay on paid plans; free desktops keep their files once the free plan v2 ships (plan T10). Until then, say it only about paid plans.
 
-**Emotional tension:**
-- "I'm watching, not working." — frustration with screen-share-as-collaboration
-- "We're rebuilding infra that should be a commodity." — for AI builders
-- "If this agent runs amok, what does it touch?" — anxiety about isolation
-- "Will I lose my env when I close the tab?" — friction trying cloud desktops
+**The one thing only Cyqle does:** several people and agents on one desktop, each with their own cursor. Sell it as supervision and rescue, never as "agents collaborating".
 
-## Competitive Landscape
-**Direct (multiplayer cloud desktops):**
-- Tuple / Pop / Drovio — pair programming overlays, but they ride on top of one person's local machine
-- Coder, Gitpod, GitHub Codespaces — cloud dev envs, but single-player and IDE-shaped, not desktop-shaped
-- *Falls short because:* none of these give multiple humans simultaneous input on the same OS at the same time
+**Foil:** the headless VPS you cannot see, and your own laptop you cannot risk.
+**Why now:** agents do real work (90% of developers use them weekly) but cannot be trusted alone; the best agent finishes 32% of long desktop tasks.
 
-**Direct (agent computer / sandbox):**
-- E2B — code-interpreter sandboxes, primarily headless
-- Browserbase / Hyperbrowser — headless browser as a service, no desktop
-- Daytona, Modal sandboxes — dev-env-shaped, not desktop-shaped
-- Anthropic computer-use reference impls — DIY VM, no managed product
-- *Falls short because:* most are headless or browser-only; Cyqle gives the agent a real desktop with windows, files, shell, and the ability for a human to take over the same session
+## Names
 
-**Secondary:**
-- Zoom/Meet screen sharing — solves the "show my screen" job poorly
-- Google Docs / Figma for shared admin — works for docs, not for OS-level work
-- *Falls short because:* not a desktop at all
+- **Cyqle** is the computer. **Factor** is the open-source agent with its own site.
+- Inside Cyqle, Factor is one compatible agent and a ready-made agent desktop. Until 2027-03-13 it stays off the homepage, the ads and the first-session screens.
+- Never "Operator" or "AI Operator" (reads as OpenAI's product).
 
-**Indirect:**
-- "Just have a call and share my screen"
-- "Use a hosted Jupyter / Colab"
-- "Spin up our own VDI on EC2"
-- *Falls short because:* hidden cost in coordination, infra, and onboarding time
+## What is true (say only this)
 
-## Differentiation
-**Key differentiators:**
-- True simultaneous multi-user input on one Linux OS (multiple cursors, multiple keyboards) — not screen sharing
-- P2P streaming (no central relay) — low latency, fewer middlemen
-- Ephemeral by default with cryptographic erasure (per-session AES-256, key destroyed at session end — even Cyqle can't recover it)
-- Snapshot once, clone thousands — pre-warmed parallel agent runs
-- One product serves both humans (browser UI, mobile gestures) and agents (REST API + OpenAPI 3.0)
-- Sub-5-second boot times
-- Native mobile experience with touch gestures (pinch to resize windows, drag to move)
+| Topic | Say | Never say |
+|---|---|---|
+| Isolation | Each desktop has its own network and its own encrypted storage, with keys made for that desktop | "Zero-knowledge", "we couldn't read your data even if we wanted to" |
+| Streaming | The screen streams through our servers to your browser | "Peer-to-peer streaming", "no server in your data path", "low latency" |
+| Audits | Nothing, until an audit exists | "Annual third-party audits and penetration testing" |
+| Speed | Desktops start in seconds | "Sub-5-second boot" (unmeasured) |
+| Scale | Snapshot a desktop and boot copies of it | "Clone thousands" |
+| Phones | Nothing in headlines until the phone view ships (plan T27) | "Native mobile experience" |
+| Queues | Nothing | "Priority queue" (not implemented) |
+| Popularity | Nothing | "Most popular" on any plan (no sales back it) |
 
-**How we do it differently:**
-- Built the OS layer for many users from day one rather than retrofitting collaboration onto a single-player machine
-- libp2p for direct peer streaming instead of a central media server
-- Jailed environment with zero-knowledge guarantee — Cyqle the company has no access to the inside of your session
+**Stack anonymity (`platform/docs/MARKETING.md`):** never name the underlying technology, libraries or vendors; describe them by role. Naming the user's own agents (Claude Code, Codex, OpenClaw, Hermes) is fine: that is compatibility.
 
-**Why that's better:**
-- Faster collaboration with no "driver" handoff
-- No latency tax from a central relay
-- A real privacy story to point at: "we couldn't read your data even if we wanted to"
-- Agent infra you don't have to build
+## Plans (Dec 2026)
 
-**Why customers choose us:**
-- Devs who tried Tuple/Coder and still couldn't co-edit
-- Agent builders who don't want to maintain VM infra
-- Teams who screen-share 20+ times a day and finally felt the friction
+- **Live today:** Free (60-minute sessions a day, 1 vCPU, 1 GB, no AI usage), Lite USD 6, Pro Standard USD 12 (2 vCPU, 4 GB, 40 GB), Turbo USD 23 (4 vCPU, 8 GB, 60 GB), Max USD 45, pay-per-hour USD 0.02/h; AI credit packs for the built-in agent.
+- **Planned (T09, after "paying keeps your desktop" ships):** new buyers see Free, Personal USD 12 and Turbo USD 23; Lite and pay-per-hour hidden; Max under "Need more?". Existing customers keep their plan.
+- **Currency words:** "hours" for desktop time; "AI credits" only next to the built-in agent, never on plan cards, never with decimals.
+- **The free plan includes no AI usage.** Never promise free AI.
 
 ## Objections
-| Objection | Response |
-|-----------|----------|
-| "Can I trust your security?" | Ephemeral by default, AES-256 per-session keys, cryptographic erasure, zero-knowledge architecture, SCCs for cross-border. Annual third-party pen tests. Linkable: `/privacy-policy`. |
-| "How is this different from Tuple/Codespaces?" | Multiple cursors on the same OS at the same time. Not pair programming overlays — real multiplayer at the OS level. |
-| "Why not just use a VM + screen share?" | Sub-5-sec boot, link-to-join, no host/guest split, snapshot-clone for repeat envs, mobile-native, and one cohesive product instead of a stack. |
-| "We're already on E2B / Browserbase for agents." | Cyqle gives the agent a full desktop (windows, shell, files) instead of a headless sandbox or a tab. A human can step in and take over the same session. Snapshot-clone economics undercut DIY infra. |
-| "Will it be fast enough?" | P2P streaming, sub-5-sec boot, free tier to test it before paying. |
-| "What about pricing predictability?" | Two billing models — fixed monthly *or* pay-as-you-go credits. 1 credit = 10 hours. |
 
-**Anti-persona:**
-- Single-player developers who never collaborate and don't run agents (a regular Codespace is fine)
-- Compliance-locked enterprises that can't accept any cloud desktop (today)
-- Crypto miners and abuse-pattern users (explicitly prohibited under TOS)
+| Objection | True answer |
+|---|---|
+| "Is it safe to let my agent loose?" | It runs on its own desktop, with its own network and encrypted storage, not on your laptop. Its key can't touch billing, sharing or your account. |
+| "Why not a VPS with tmux?" | You can't see a VPS. Here you watch the agent and step in at the login it can't pass. |
+| "Why not my laptop or a Mac mini?" | A mistake there hits your files and accounts; here it stays on that desktop. |
+| "Which agents work?" | Claude Code, Codex, Gemini CLI, Qwen Code and Cursor connect with one command; anything else through a short prompt and the REST API. |
+| "What does it cost?" | Free to start, no card. Paid plans per desktop from USD 6 today. |
 
-## Switching Dynamics
-**Push:** "Screen share is killing my pair sessions." / "Building agent sandbox infra is a tax on my roadmap." / "My local dev env keeps drifting." / "I'm tired of describing bugs over Slack."
-**Pull:** One link, everyone in. One POST, real desktop. Snapshot-clone for parallel agent runs. Ephemeral and cryptographically erasable. Free tier with no credit card.
-**Habit:** Zoom/Meet screen sharing. Local IDE + dotfiles. Existing E2B/Browserbase pipelines. "We've always paired this way."
-**Anxiety:** Latency. Security/privacy of code in the cloud. Lock-in. Cost predictability under usage-based pricing. Whether the multiplayer story actually works.
+## Voice
 
-## Customer Language
-**How they describe the problem:** *(needs verbatim quotes from real users — fill in from interviews/support)*
-- placeholder: "I just want everyone to be in the same machine, not watching me drive."
-- placeholder: "I'm spending more time building agent infra than building the agent."
+- Direct, technical, plainspoken; short sentences; concrete words (cursor, window, login, file, snapshot).
+- No exclamation points, no "revolutionary", "leverage", "AI-powered", "platform".
+- **Spanish:** neutral Latin American Spanish with *tú* ("conecta", "puedes", "haz"), never voseo ("conectá", "podés", "hacé").
 
-**How they describe us:** *(needs verbatim quotes)*
-- placeholder: "It's like Google Docs for a Linux box."
-- placeholder: "A computer my agent can actually use."
+## Proof points
 
-**Words to use:**
-- "Multiplayer desktop", "everyone drives", "your agent inhabits a machine", "one POST", "spin up", "snapshot", "ephemeral", "cryptographically erased", "P2P", "sub-5-second", "real Linux", "your agent, inside a real computer"
-- Concrete primitives: cursor, keyboard, window, shell, file, screenshot, snapshot, session
-
-**Words to avoid:**
-- "Synergy", "platform" (overused), "AI-powered" without specifics, "revolutionary", "leverage", "VDI" in dev-facing copy (sounds enterprisey/heavy), "screen sharing" as a positive (we beat it)
-- "Operator" / "AI Operator" — reads as OpenAI's product; use "Built-in AI Agent"
-- Don't oversell as "the future of work" — keep it grounded in primitives
-
-**Glossary:**
-| Term | Meaning |
-|------|---------|
-| Slot | One active desktop session at a time |
-| Credit | Currency for usage-based billing; 1 credit = 10 hours of desktop time |
-| Power tier | Resource multiplier: Standard (1×), Turbo (2×), Max (4×) |
-| Ephemeral session | Default mode; cryptographically erased on close |
-| Persistent session | Paid-tier option; data retained per tier limits |
-| Snapshot | Frozen configured desktop you can clone |
-| Built-in AI Agent | Cyqle's automation engine for recorded browser workflows. Never call this "Operator" — that term is associated with OpenAI and is being retired from Cyqle copy. |
-| Jailed environment | Per-session isolated filesystem and process namespace |
-
-## Brand Voice
-**Tone:** Direct, technical, slightly cocky, dev-respectful. Avoids marketing fluff. Confident enough to say "stop wrapping SDKs" and "boot a desktop in one call."
-**Style:** Short sentences. Concrete primitives over abstractions. Code-adjacent examples (curl, POST, OpenAPI) sit comfortably next to product copy. Some playful clarity ("can you see my screen?" — "they're already there").
-**Personality:** Engineering-credible. Plainspoken. Multiplayer-native. Privacy-serious. Slightly playful. Not corporate.
-
-## Proof Points
-**Metrics:** *(needs real data — fill in)*
-- Sub-5-second boot times (claimed in /about)
-- 60-minute free sessions, no credit card
-- Pricing benchmark: 10 hours of desktop time for less than a coffee ($0.20)
-
-**Customers:** *(needs logos / case studies)*
-**Testimonials:** *(needs verbatim quotes)*
-
-**Value themes:**
-| Theme | Proof |
-|-------|-------|
-| Real multiplayer (not screen share) | Multiple cursors / multiple keyboards on one OS, P2P streaming, demo video |
-| Agent-native | Live OpenAPI 3.0 spec at `/api-docs`, curl example on landing, snapshot-clone primitive |
-| Ephemeral + private | Per-session AES-256, cryptographic erasure, zero-knowledge architecture |
-| Fast | Sub-5-sec boot, no install/config |
-| Mobile-first | Native touch gestures (pinch/drag/swipe), full desktop on phone |
-| Predictable pricing | Free tier; $0.20/credit = 10 hours; or fixed monthly |
-
-## Goals
-**Business goal:** Drive signups and paid conversions across two parallel motions —
-1. Team-led growth: dev/QA/support teams pulling teammates in via the invite link (built-in viral loop)
-2. API-led growth: AI agent builders adopting the REST API for their own products (developer-led)
-
-**Conversion action:**
-- Primary: Click "Get Started" / "Power On — It's Free" → free session with no credit card
-- Secondary: API key signup from `/api-docs`
-- Tertiary: "Book a Demo" / "Request a Quote" for team-sized deals
-
-**Current metrics:** *(needs real numbers — fill in)*
-- Signup → first session activation rate
-- First session → invite-a-teammate conversion (the viral loop metric that matters most)
-- API key created → first successful POST `/sessions` (the agent-side activation metric)
-- Free → paid conversion by tier
-
----
-
-## Gaps to fill (review with human)
-- Verbatim customer quotes (problem and solution language)
-- Real customer logos and named testimonials
-- Actual current metrics (MRR, signups, activation %, viral coefficient)
-- Confirmed competitor pricing for comparison pages
-- "AI Operator" is deprecated (resolved 2026-07-18) — replaced by "Built-in AI Agent" in pricing and landing copy. Still present in the EU AI Act disclosure block (`i18n/messages/*/index.json`, `legal.ai.*`) pending a decision on editing legal copy.
-- Confirmed launch phase (Internal / Alpha / Beta / Early Access / Full) — recent commits suggest API is just launching
-- Product Hunt / launch readiness state
+None published yet. Design partners (plan T17) supply the first cases with a screenshot and the time saved. Until then: no customer logos, no invented quotes, no unmeasured numbers.
