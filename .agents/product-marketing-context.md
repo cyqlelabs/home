@@ -56,7 +56,7 @@ People who already run agents (Claude Code, Codex, OpenClaw, Hermes, Gemini CLI,
 
 ## Plans (Dec 2026)
 
-- **Live today:** Free (60-minute sessions a day, 1 vCPU, 1 GB, no AI usage), Lite USD 6, Pro Standard USD 12 (2 vCPU, 4 GB, 40 GB), Turbo USD 23 (4 vCPU, 8 GB, 60 GB), Max USD 45, pay-per-hour USD 0.02/h; AI credit packs for the built-in agent.
+- **Live today:** Free (5 hours of running time a month, 1 vCPU, 2 GB, files kept while it sleeps, no AI usage), Lite USD 6, Pro Standard USD 12 (2 vCPU, 4 GB, 40 GB), Turbo USD 23 (4 vCPU, 8 GB, 60 GB), Max USD 45, pay-per-hour USD 0.02/h; AI credit packs for the built-in agent.
 - **Planned (T09, after "paying keeps your desktop" ships):** new buyers see Free, Personal USD 12 and Turbo USD 23; Lite and pay-per-hour hidden; Max under "Need more?". Existing customers keep their plan.
 - **Currency words:** "hours" for desktop time; "AI credits" only next to the built-in agent, never on plan cards, never with decimals.
 - **The free plan includes no AI usage.** Never promise free AI.

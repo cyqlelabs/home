@@ -28,10 +28,10 @@
         "name": "Gratuito",
         "description": "Perfetto per un primo giro di prova.",
         "features": {
-          "time": "Limite di sessione di {minutes} minuti",
+          "time": "{hours} ore al mese",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "Fino a {mbps}mb/s di banda",
-          "persistence": "Nessuna persistenza",
+          "persistence": "File conservati durante la sospensione",
           "snapshots": "Snapshot pubblici"
         },
         "cta": "Prova gratis"
@@ -240,7 +240,7 @@
       "subtitle": "Un desktop nel cloud dove Claude Code, Codex, OpenClaw o Hermes lavora lontano dal tuo portatile. Guardalo dal vivo e prendi il controllo quando si blocca a un login.",
       "ctaPrimary": "Collega il tuo agente gratis",
       "ctaSecondary": "Vedi l'API",
-      "note": "Piano gratuito: {minutes} minuti al giorno. Senza carta."
+      "note": "Piano gratuito: {hours} ore al mese. Senza carta."
     },
     "demo": {
       "summary": "Animazione: un agente AI accede al portale di un fornitore dentro un desktop Cyqle isolato e si ferma davanti a un codice di verifica. Una persona digita il codice con il proprio cursore e gli restituisce il controllo. L'agente esporta un file, poi lo stesso snapshot avvia tre esecuzioni in parallelo.",
@@ -383,7 +383,7 @@
         "name": "Gratuito",
         "price": "${price}",
         "per": "senza carta di credito",
-        "time": "Sessioni da {minutes} minuti",
+        "time": "{hours} ore al mese",
         "specs": "{vcpu} vCPU · {ram} GB di RAM",
         "api": "Accesso all'API",
         "fresh": "Conserva i file tra una sessione e l'altra",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Posso collegare un agente con il piano gratuito?",
-          "a": "Sì. Il piano gratuito dà al tuo agente un desktop e 60 minuti al giorno. Il desktop va in sospensione dopo 15 minuti di inattività, e il tuo agente può riattivarlo. Quando i minuti finiscono, va in sospensione con i suoi file e si può riattivare il giorno dopo."
+          "a": "Sì. Il piano gratuito dà al tuo agente un desktop e 5 ore al mese; conta solo il tempo di accensione. Il desktop va in sospensione dopo 15 minuti di inattività, e il tuo agente può riattivarlo. Quando le ore finiscono, va in sospensione con i suoi file e si riattiva quando tornano, il primo del mese."
         }
       ]
     },
@@ -1058,7 +1058,7 @@
           "title": "Piani di abbonamento",
           "free": {
             "name": "Piano gratuito:",
-            "description": "Fornisce un accesso limitato con sessioni di massimo 60 minuti, 1 vCPU, 2 GB di RAM, file conservati mentre il desktop è in sospensione, fino a 2 GB e 14 giorni di sospensione e accesso agli snapshot pubblici. La creazione di snapshot non è disponibile su questo piano. Destinato esclusivamente a scopi di valutazione."
+            "description": "Fornisce un accesso limitato con 5 ore di utilizzo del desktop per mese solare (UTC), 1 vCPU, 2 GB di RAM, file conservati mentre il desktop è in sospensione, fino a 2 GB e 14 giorni di sospensione e accesso agli snapshot pubblici. La creazione di snapshot non è disponibile su questo piano. Destinato esclusivamente a scopi di valutazione."
           },
           "paid": {
             "name": "Piani a pagamento (Lite, Pro):",

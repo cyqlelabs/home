@@ -27,7 +27,7 @@ export interface PlanData {
   storageGB: number; // 0 => no persistence
   bandwidthMbps: number;
   powerMultiplier: number;
-  sessionMinutes: number; // -1 => unlimited
+  monthlyMinutes: number; // running minutes per UTC month; -1 => unlimited
   aiCreditsPerMonth: number; // In-House AI Agent credits included / month
   apiAccess: boolean;
   snapshots: boolean;
@@ -56,11 +56,11 @@ export const FALLBACK_PRICING: PricingData = {
       monthly: 0,
       creditPrice: 0,
       vcpu: 1,
-      ramGB: 1,
+      ramGB: 2,
       storageGB: 0,
       bandwidthMbps: 10,
       powerMultiplier: 1,
-      sessionMinutes: 60,
+      monthlyMinutes: 300,
       aiCreditsPerMonth: 0,
       apiAccess: true,
       snapshots: false,
@@ -75,7 +75,7 @@ export const FALLBACK_PRICING: PricingData = {
       storageGB: 20,
       bandwidthMbps: 100,
       powerMultiplier: 1,
-      sessionMinutes: -1,
+      monthlyMinutes: -1,
       aiCreditsPerMonth: 9,
       apiAccess: true,
       snapshots: true,
@@ -90,7 +90,7 @@ export const FALLBACK_PRICING: PricingData = {
       storageGB: 40,
       bandwidthMbps: 150,
       powerMultiplier: 1,
-      sessionMinutes: -1,
+      monthlyMinutes: -1,
       aiCreditsPerMonth: 18,
       apiAccess: true,
       snapshots: true,
@@ -105,7 +105,7 @@ export const FALLBACK_PRICING: PricingData = {
       storageGB: 60,
       bandwidthMbps: 200,
       powerMultiplier: 2,
-      sessionMinutes: -1,
+      monthlyMinutes: -1,
       aiCreditsPerMonth: 34.5,
       apiAccess: true,
       snapshots: true,
@@ -120,7 +120,7 @@ export const FALLBACK_PRICING: PricingData = {
       storageGB: 120,
       bandwidthMbps: 300,
       powerMultiplier: 4,
-      sessionMinutes: -1,
+      monthlyMinutes: -1,
       aiCreditsPerMonth: 67.5,
       apiAccess: true,
       snapshots: true,
@@ -140,7 +140,7 @@ interface RawTier {
   id: string;
   pricing?: { monthly?: number; creditMinutes?: number; creditPrice?: number };
   limits?: {
-    maxSessionDurationMinutes?: number;
+    monthlyMinutes?: number;
     maxStorageGB?: number;
     hasApiAccess?: boolean;
     hasSnapshotAccess?: boolean;
@@ -166,7 +166,7 @@ function mbps(bandwidth: string | undefined): number {
   return Number.isFinite(n) ? n : 0;
 }
 
-function mapTier(tier: RawTier, centsPerCredit: number): PlanData {
+function mapTier(tier: RawTier, centsPerCredit: number, fallback: PlanData): PlanData {
   const p = tier.pricing ?? {};
   const l = tier.limits ?? {};
   const f = tier.features ?? {};
@@ -179,7 +179,7 @@ function mapTier(tier: RawTier, centsPerCredit: number): PlanData {
     storageGB: l.maxStorageGB ?? 0,
     bandwidthMbps: mbps(l.bandwidthDownlink),
     powerMultiplier: l.powerMultiplier ?? 1,
-    sessionMinutes: l.maxSessionDurationMinutes ?? -1,
+    monthlyMinutes: l.monthlyMinutes ?? fallback.monthlyMinutes,
     aiCreditsPerMonth: centsPerCredit > 0 ? llmMonthlyCents / centsPerCredit : 0,
     apiAccess: f.apiAccess ?? l.hasApiAccess ?? false,
     snapshots: l.hasSnapshotAccess ?? false,
@@ -207,7 +207,7 @@ export async function getPricing(): Promise<PricingData> {
     const plans = { ...FALLBACK_PRICING.plans };
     for (const tier of rawTiers) {
       const key = TIER_TO_PLAN[tier.id];
-      if (key) plans[key] = mapTier(tier, centsPerCredit);
+      if (key) plans[key] = mapTier(tier, centsPerCredit, plans[key]);
     }
 
     const rawPacks: RawPack[] = data?.creditPacks ?? [];

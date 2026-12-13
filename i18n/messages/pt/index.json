@@ -28,10 +28,10 @@
         "name": "Grátis",
         "description": "Perfeito para um test drive rápido.",
         "features": {
-          "time": "Limite de {minutes} minutos por sessão",
+          "time": "{hours} horas por mês",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "Até {mbps}mb/s de banda",
-          "persistence": "Sem persistência",
+          "persistence": "Arquivos mantidos em repouso",
           "snapshots": "Snapshots públicos"
         },
         "cta": "Experimente grátis"
@@ -240,7 +240,7 @@
       "subtitle": "Um desktop na nuvem onde Claude Code, Codex, OpenClaw ou Hermes trabalha longe do seu notebook. Acompanhe ao vivo e assuma o controle quando ele travar em um login.",
       "ctaPrimary": "Conecte seu agente grátis",
       "ctaSecondary": "Ver a API",
-      "note": "Plano gratuito: {minutes} minutos por dia. Sem cartão."
+      "note": "Plano gratuito: {hours} horas por mês. Sem cartão."
     },
     "demo": {
       "summary": "Animação: um agente de IA entra no portal de um fornecedor dentro de um desktop Cyqle isolado e para diante de um código de verificação. Uma pessoa digita o código com o próprio cursor e devolve o controle. O agente exporta um arquivo e, em seguida, o mesmo snapshot inicia três execuções em paralelo.",
@@ -383,7 +383,7 @@
         "name": "Grátis",
         "price": "${price}",
         "per": "sem cartão de crédito",
-        "time": "Sessões de {minutes} minutos",
+        "time": "{hours} horas por mês",
         "specs": "{vcpu} vCPU · {ram} GB de RAM",
         "api": "Acesso à API",
         "fresh": "Mantém os arquivos entre sessões",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Posso conectar um agente no plano gratuito?",
-          "a": "Sim. O plano gratuito dá ao seu agente um desktop e 60 minutos por dia. O desktop dorme após 15 minutos sem atividade, e seu agente pode acordá-lo. Quando os minutos acabam, ele dorme com os arquivos e pode ser acordado no dia seguinte."
+          "a": "Sim. O plano gratuito dá ao seu agente um desktop e 5 horas por mês; só conta o tempo ligado. O desktop dorme após 15 minutos sem atividade, e seu agente pode acordá-lo. Quando as horas acabam, ele dorme com os arquivos e acorda de novo quando elas voltam, no dia 1º."
         }
       ]
     },
@@ -1058,7 +1058,7 @@
           "title": "Planos de assinatura",
           "free": {
             "name": "Plano Grátis:",
-            "description": "Oferece acesso limitado, com sessões de até 60 minutos, 1 vCPU, 2 GB de RAM, arquivos mantidos enquanto o desktop está em repouso, até 2 GB e 14 dias em repouso e acesso a snapshots públicos. A criação de snapshots não está disponível neste plano. Destinado apenas a fins de avaliação."
+            "description": "Oferece acesso limitado, com 5 horas de uso do desktop por mês-calendário (UTC), 1 vCPU, 2 GB de RAM, arquivos mantidos enquanto o desktop está em repouso, até 2 GB e 14 dias em repouso e acesso a snapshots públicos. A criação de snapshots não está disponível neste plano. Destinado apenas a fins de avaliação."
           },
           "paid": {
             "name": "Planos pagos (Lite, Pro):",

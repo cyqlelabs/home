@@ -28,10 +28,10 @@
         "name": "Gratuit",
         "description": "Parfait pour un essai rapide.",
         "features": {
-          "time": "Sessions limitées à {minutes} minutes",
+          "time": "{hours} heures par mois",
           "specs": "{vcpu} vCPU / {ram} Go de RAM",
           "bandwidth": "Jusqu'à {mbps} Mb/s de bande passante",
-          "persistence": "Sans persistance",
+          "persistence": "Fichiers conservés pendant la veille",
           "snapshots": "Snapshots publics"
         },
         "cta": "Essayer gratuitement"
@@ -240,7 +240,7 @@
       "subtitle": "Un bureau dans le cloud où Claude Code, Codex, OpenClaw ou Hermes travaille loin de votre portable. Regardez-le en direct et prenez la main quand il bloque sur une connexion.",
       "ctaPrimary": "Connectez votre agent gratuitement",
       "ctaSecondary": "Voir l'API",
-      "note": "Formule gratuite : {minutes} minutes par jour. Sans carte bancaire."
+      "note": "Formule gratuite : {hours} heures par mois. Sans carte bancaire."
     },
     "demo": {
       "summary": "Animation : un agent IA se connecte au portail d'un fournisseur dans un bureau Cyqle isolé et s'arrête devant un code de vérification. Une personne saisit le code avec son propre curseur et lui rend la main. L'agent exporte un fichier, puis le même snapshot lance trois exécutions en parallèle.",
@@ -383,7 +383,7 @@
         "name": "Gratuit",
         "price": "${price}",
         "per": "sans carte bancaire",
-        "time": "Sessions de {minutes} minutes",
+        "time": "{hours} heures par mois",
         "specs": "{vcpu} vCPU · {ram} Go de RAM",
         "api": "Accès à l'API",
         "fresh": "Garde ses fichiers d'une session à l'autre",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Puis-je connecter un agent avec l'offre gratuite ?",
-          "a": "Oui. L'offre gratuite donne à votre agent un bureau et 60 minutes par jour. Le bureau se met en veille après 15 minutes d'inactivité, et votre agent peut le réveiller. Quand les minutes sont épuisées, il se met en veille avec ses fichiers et peut être réveillé le lendemain."
+          "a": "Oui. L'offre gratuite donne à votre agent un bureau et 5 heures par mois ; seul le temps d'utilisation compte. Le bureau se met en veille après 15 minutes d'inactivité, et votre agent peut le réveiller. Quand les heures sont épuisées, il se met en veille avec ses fichiers et se réveille quand elles reviennent, le 1er du mois."
         }
       ]
     },
@@ -1058,7 +1058,7 @@
           "title": "Formules d'abonnement",
           "free": {
             "name": "Formule gratuite :",
-            "description": "Offre un accès limité avec des sessions de 60 minutes maximum, 1 vCPU, 2 Go de RAM, fichiers conservés pendant la veille du bureau, jusqu'à 2 Go et 14 jours de veille et l'accès aux snapshots publics. La création de snapshots n'est pas disponible avec cette formule. Destinée uniquement à des fins d'évaluation."
+            "description": "Offre un accès limité avec 5 heures d'utilisation du bureau par mois civil (UTC), 1 vCPU, 2 Go de RAM, fichiers conservés pendant la veille du bureau, jusqu'à 2 Go et 14 jours de veille et l'accès aux snapshots publics. La création de snapshots n'est pas disponible avec cette formule. Destinée uniquement à des fins d'évaluation."
           },
           "paid": {
             "name": "Formules payantes (Lite, Pro) :",

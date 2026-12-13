@@ -437,7 +437,7 @@ function FeatureList({
   // wording come from i18n. Every row receives the full bag — templates use what
   // they need, static strings ignore the rest.
   const bag = {
-    minutes: planData.sessionMinutes,
+    hours: planData.monthlyMinutes / 60,
     vcpu: planData.vcpu,
     ram: planData.ramGB,
     mbps: planData.bandwidthMbps,

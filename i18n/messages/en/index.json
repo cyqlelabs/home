@@ -28,10 +28,10 @@
         "name": "Free",
         "description": "Perfect for a quick test drive.",
         "features": {
-          "time": "{minutes} Minute Session Limit",
+          "time": "{hours} Hours a Month",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "Up to {mbps}mb/s bandwidth",
-          "persistence": "No Persistence",
+          "persistence": "Files Kept While It Sleeps",
           "snapshots": "Public Snapshots"
         },
         "cta": "Try for Free"
@@ -240,7 +240,7 @@
       "subtitle": "A cloud desktop where Claude Code, Codex, OpenClaw or Hermes works away from your laptop. Watch it live, and step in when it gets stuck at a login.",
       "ctaPrimary": "Connect your agent, free",
       "ctaSecondary": "See the API",
-      "note": "Free plan: {minutes} minutes a day. No card needed."
+      "note": "Free plan: {hours} hours a month. No card needed."
     },
     "demo": {
       "summary": "Animation: an AI agent signs in to a supplier portal inside an isolated Cyqle desktop and stops at a verification code. A person types the code with their own cursor and hands back. The agent exports a file, and the same snapshot then boots three runs in parallel.",
@@ -383,7 +383,7 @@
         "name": "Free",
         "price": "${price}",
         "per": "no credit card",
-        "time": "{minutes}-minute sessions",
+        "time": "{hours} hours a month",
         "specs": "{vcpu} vCPU · {ram} GB RAM",
         "api": "API access",
         "fresh": "Keeps its files between sessions",
@@ -439,7 +439,7 @@
         },
         {
           "q": "Can I connect an agent on the free plan?",
-          "a": "Yes. Free gives your agent one desktop and 60 minutes a day. The desktop sleeps after 15 minutes without activity, and your agent can wake it. When the minutes run out, it sleeps with its files and can be woken the next day."
+          "a": "Yes. Free gives your agent one desktop and 5 hours a month; only running time counts. The desktop sleeps after 15 minutes without activity, and your agent can wake it. When the hours run out, it sleeps with its files and wakes again when they come back on the 1st."
         }
       ]
     },
@@ -1058,7 +1058,7 @@
           "title": "Subscription Tiers",
           "free": {
             "name": "Free Tier:",
-            "description": "Provides limited access with 60-minute session limits, 1 vCPU, 2 GB RAM, files kept while the desktop sleeps, up to 2 GB and 14 days asleep, and access to public snapshots. Snapshot creation is not available on this tier. Intended for evaluation purposes only."
+            "description": "Provides limited access with 5 hours of desktop running time per calendar month (UTC), 1 vCPU, 2 GB RAM, files kept while the desktop sleeps, up to 2 GB and 14 days asleep, and access to public snapshots. Snapshot creation is not available on this tier. Intended for evaluation purposes only."
           },
           "paid": {
             "name": "Paid Plans (Lite, Pro):",

@@ -28,10 +28,10 @@
         "name": "Gratis",
         "description": "Para probar y ver si te sirve.",
         "features": {
-          "time": "Sesiones de {minutes} minutos",
+          "time": "{hours} horas al mes",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
           "bandwidth": "Hasta {mbps}mb/s",
-          "persistence": "No se guarda nada",
+          "persistence": "Tus archivos quedan guardados",
           "snapshots": "Snapshots públicos"
         },
         "cta": "Probar gratis"
@@ -240,7 +240,7 @@
       "subtitle": "Un escritorio en la nube donde Claude Code, Codex, OpenClaw o Hermes trabaja lejos de tu laptop. Míralo en vivo y toma el control cuando se atasque en un inicio de sesión.",
       "ctaPrimary": "Conecta tu agente gratis",
       "ctaSecondary": "Ver la API",
-      "note": "Plan gratis: {minutes} minutos al día. Sin tarjeta."
+      "note": "Plan gratis: {hours} horas al mes. Sin tarjeta."
     },
     "demo": {
       "summary": "Animación: un agente de IA inicia sesión en el portal de un proveedor dentro de un escritorio aislado de Cyqle y se detiene ante un código de verificación. Una persona escribe el código con su propio cursor y le devuelve el control. El agente exporta un archivo y después el mismo snapshot arranca tres ejecuciones en paralelo.",
@@ -383,7 +383,7 @@
         "name": "Gratis",
         "price": "${price}",
         "per": "sin tarjeta de crédito",
-        "time": "Sesiones de {minutes} minutos",
+        "time": "{hours} horas al mes",
         "specs": "{vcpu} vCPU · {ram} GB de RAM",
         "api": "Acceso a la API",
         "fresh": "Conserva sus archivos entre sesiones",
@@ -439,7 +439,7 @@
         },
         {
           "q": "¿Puedo conectar un agente en el plan gratuito?",
-          "a": "Sí. El plan gratuito le da a tu agente un escritorio y 60 minutos por día. El escritorio se duerme tras 15 minutos sin actividad, y tu agente puede despertarlo. Cuando se acaban los minutos, se duerme con sus archivos y puede despertarse al día siguiente."
+          "a": "Sí. El plan gratuito le da a tu agente un escritorio y 5 horas al mes; solo cuenta el tiempo encendido. El escritorio se duerme tras 15 minutos sin actividad, y tu agente puede despertarlo. Cuando se acaban las horas, se duerme con sus archivos y vuelve a despertarse cuando se renuevan, el día 1."
         }
       ]
     },
@@ -1058,7 +1058,7 @@
           "title": "Niveles de suscripción",
           "free": {
             "name": "Nivel Gratuito:",
-            "description": "Proporciona acceso limitado con límites de sesión de 60 minutos, 1 vCPU, 2 GB RAM, archivos conservados mientras el escritorio duerme, hasta 2 GB y 14 días dormido y acceso a snapshots públicos. La creación de snapshots no está disponible en este nivel. Destinado solo a fines de evaluación."
+            "description": "Proporciona acceso limitado con 5 horas de uso del escritorio por mes calendario (UTC), 1 vCPU, 2 GB RAM, archivos conservados mientras el escritorio duerme, hasta 2 GB y 14 días dormido y acceso a snapshots públicos. La creación de snapshots no está disponible en este nivel. Destinado solo a fines de evaluación."
           },
           "paid": {
             "name": "Planes de pago (Lite, Pro):",

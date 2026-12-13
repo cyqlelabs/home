@@ -111,7 +111,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
                 </Button>
               </div>
               <p className="mt-6 text-sm text-gray-400">
-                {t('hero.note', { minutes: free.sessionMinutes })}
+                {t('hero.note', { hours: free.monthlyMinutes / 60 })}
               </p>
               <WorksWith label={t('worksWith')} />
             </div>
@@ -494,7 +494,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
                   <ul className="mt-6 flex-1 space-y-3 text-gray-300">
                     <li className="flex gap-3">
                       <Check className="mt-1 h-4 w-4 shrink-0 text-teal-300" aria-hidden="true" />
-                      {t('pricing.free.time', { minutes: free.sessionMinutes })}
+                      {t('pricing.free.time', { hours: free.monthlyMinutes / 60 })}
                     </li>
                     <li className="flex gap-3">
                       <Check className="mt-1 h-4 w-4 shrink-0 text-teal-300" aria-hidden="true" />
