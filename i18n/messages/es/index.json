@@ -337,6 +337,37 @@
         }
       ]
     },
+    "collab": {
+      "eyebrow": "En equipo",
+      "title": "Comparte el escritorio, no tu pantalla",
+      "intro": "Envía un enlace y otras personas se unen al escritorio que usan tú y tu agente. Cada una tiene su propio cursor, así que nadie espera su turno con el mouse.",
+      "items": [
+        {
+          "label": "enlace",
+          "title": "Se abre con un enlace",
+          "description": "Haz público un escritorio y cualquiera con el enlace podrá abrirlo en su navegador, sin instalar nada. O invita a personas por correo, y solo ellas podrán entrar."
+        },
+        {
+          "label": "un cursor cada uno",
+          "title": "Un cursor para cada persona",
+          "description": "Cada persona que invitas trabaja con su propio cursor al mismo tiempo. Una revisa una página en el navegador mientras otra ejecuta un comando en la terminal."
+        },
+        {
+          "label": "con o sin agente",
+          "title": "Con tu agente o entre personas",
+          "description": "Tu agente sigue trabajando con su cursor mientras tú y alguien de tu equipo miran, señalan lo importante y se encargan de un paso. O deja fuera al agente y usa el escritorio para una demo, una revisión o programar en pareja."
+        }
+      ],
+      "note": "Compartir está incluido en todos los planes, también en el gratuito.",
+      "demo": {
+        "you": "Tú",
+        "teammate": "Ana",
+        "agent": "Agente",
+        "copyLink": "Copiar enlace",
+        "peopleHere": "3 en este escritorio",
+        "summary": "Tres cursores en un mismo escritorio compartido, el tuyo, el de Ana y el de tu agente, cada uno moviéndose por su cuenta."
+      }
+    },
     "api": {
       "eyebrow": "API REST",
       "title": "O manéjalo desde tu propio código",

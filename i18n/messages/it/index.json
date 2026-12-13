@@ -337,6 +337,37 @@
         }
       ]
     },
+    "collab": {
+      "eyebrow": "Insieme",
+      "title": "Condividi il desktop, non lo schermo",
+      "intro": "Invia un link e altre persone entrano nel desktop che usi con il tuo agente. Ognuna ha il proprio cursore, così nessuno aspetta il mouse.",
+      "items": [
+        {
+          "label": "un link",
+          "title": "Basta un link",
+          "description": "Rendi pubblico un desktop e chiunque abbia il link può aprirlo nel browser, senza installare nulla. Oppure invita le persone via email, e solo loro potranno entrare."
+        },
+        {
+          "label": "un cursore a testa",
+          "title": "Un cursore per ogni persona",
+          "description": "Ogni persona che inviti lavora con il proprio cursore, nello stesso momento. Una controlla una pagina nel browser mentre un'altra lancia un comando nel terminale."
+        },
+        {
+          "label": "con o senza agente",
+          "title": "Con il tuo agente, o tra voi",
+          "description": "Il tuo agente continua a lavorare con il suo cursore mentre tu e un collega guardate, indicate ciò che conta e prendete in mano un passaggio. Oppure lascia fuori l'agente e usa il desktop per una demo, una revisione o il pair programming."
+        }
+      ],
+      "note": "La condivisione è inclusa in tutti i piani, anche in quello gratuito.",
+      "demo": {
+        "you": "Tu",
+        "teammate": "Ana",
+        "agent": "Agente",
+        "copyLink": "Copia link",
+        "peopleHere": "3 su questo desktop",
+        "summary": "Tre cursori su un unico desktop condiviso, il tuo, quello di Ana e quello del tuo agente, ognuno che si muove per conto suo."
+      }
+    },
     "api": {
       "eyebrow": "API REST",
       "title": "Oppure guidalo dal tuo codice",

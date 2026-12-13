@@ -337,6 +337,37 @@
         }
       ]
     },
+    "collab": {
+      "eyebrow": "Work together",
+      "title": "Share the desktop, not your screen",
+      "intro": "Send a link and other people join the desktop you and your agent are using. Each of them gets their own cursor, so nobody waits for the mouse.",
+      "items": [
+        {
+          "label": "share a link",
+          "title": "Open it with a link",
+          "description": "Make a desktop public and anyone with the link can open it in a browser, with nothing to install. Or invite people by email, and only they get in."
+        },
+        {
+          "label": "a cursor each",
+          "title": "A cursor for every person",
+          "description": "Everyone you invite works with their own cursor at the same time. One person checks a page in the browser while another runs a command in the terminal."
+        },
+        {
+          "label": "with or without an agent",
+          "title": "Pair with your agent, or with each other",
+          "description": "Your agent keeps working at its own cursor while you and a teammate watch, point at what matters and take over a step. Or leave the agent out and use the desktop for a demo, a review or pair programming."
+        }
+      ],
+      "note": "Sharing comes with every plan, Free included.",
+      "demo": {
+        "you": "You",
+        "teammate": "Ana",
+        "agent": "Agent",
+        "copyLink": "Copy link",
+        "peopleHere": "3 on this desktop",
+        "summary": "Three cursors on one shared desktop, yours, Ana's and your agent's, each moving on its own."
+      }
+    },
     "api": {
       "eyebrow": "REST API",
       "title": "Or drive it from your own code",

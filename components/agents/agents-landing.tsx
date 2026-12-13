@@ -14,6 +14,7 @@ import {
 } from '@/components/ui/accordion';
 import { Reveal, Stagger, StaggerItem } from '@/components/about/reveal';
 import SandboxDemo, { type SandboxLabels } from '@/components/agents/sandbox-demo';
+import CollabDemo, { type CollabLabels } from '@/components/agents/collab-demo';
 import { AGENT_MARKS, WorksWith } from '@/components/agents/agent-marks';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { getPricing } from '@/lib/pricing';
@@ -57,6 +58,12 @@ export default async function AgentsLanding({ locale, variant }: Props) {
   const steps = t.raw('steps.items') as Array<{ title: string; description: string }>;
   const faqItems = t.raw('faq.items') as Array<{ q: string; a: string }>;
   const demoLabels = t.raw('demo.labels') as unknown as SandboxLabels;
+  const collabItems = t.raw('collab.items') as Array<{
+    label: string;
+    title: string;
+    description: string;
+  }>;
+  const collabLabels = t.raw('collab.demo') as CollabLabels;
   const columns = ['laptop', 'headless', 'cyqle'] as const;
 
   return (
@@ -240,6 +247,39 @@ export default async function AgentsLanding({ locale, variant }: Props) {
           </Stagger>
         </div>
       </section>
+
+      {/* Several people on one desktop (homepage only: /agents keeps one message) */}
+      {variant === 'home' && (
+        <section id="together" className="relative z-10 py-24">
+          <div className="container mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-4 lg:grid-cols-2">
+            <Reveal>
+              <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-teal-300">
+                {t('collab.eyebrow')}
+              </p>
+              <h2 className="mb-4 text-3xl font-bold text-white md:text-4xl">
+                {t('collab.title')}
+              </h2>
+              <p className="mb-8 text-lg text-gray-400">{t('collab.intro')}</p>
+              <ul className="space-y-6">
+                {collabItems.map((item) => (
+                  <li key={item.label} className="border-t border-gray-800 pt-5">
+                    <p className="mb-1 font-mono text-xs uppercase tracking-[0.18em] text-teal-300">
+                      {item.label}
+                    </p>
+                    <h3 className="mb-1 text-lg font-semibold text-white">{item.title}</h3>
+                    <p className="leading-relaxed text-gray-400">{item.description}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-6 text-sm text-gray-400">{t('collab.note')}</p>
+            </Reveal>
+            <Reveal delay={0.1}>
+              <p className="sr-only">{t('collab.demo.summary')}</p>
+              <CollabDemo labels={collabLabels} />
+            </Reveal>
+          </div>
+        </section>
+      )}
 
       {/* Connect your agent */}
       <section id="connect" className="relative z-10 py-24">

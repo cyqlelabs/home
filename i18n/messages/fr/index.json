@@ -337,6 +337,37 @@
         }
       ]
     },
+    "collab": {
+      "eyebrow": "À plusieurs",
+      "title": "Partagez le bureau, pas votre écran",
+      "intro": "Envoyez un lien et d'autres personnes rejoignent le bureau que vous utilisez avec votre agent. Chacune a son propre curseur : personne n'attend la souris.",
+      "items": [
+        {
+          "label": "un lien",
+          "title": "Un lien suffit",
+          "description": "Rendez un bureau public et toute personne qui a le lien peut l'ouvrir dans son navigateur, sans rien installer. Ou invitez des personnes par e-mail : elles seules pourront entrer."
+        },
+        {
+          "label": "un curseur chacun",
+          "title": "Un curseur par personne",
+          "description": "Chaque personne invitée travaille avec son propre curseur, en même temps que les autres. L'une vérifie une page dans le navigateur pendant qu'une autre lance une commande dans le terminal."
+        },
+        {
+          "label": "avec ou sans agent",
+          "title": "Avec votre agent, ou entre vous",
+          "description": "Votre agent continue avec son curseur pendant que vous et un collègue regardez, montrez ce qui compte et prenez une étape en main. Ou laissez l'agent de côté pour une démo, une revue ou du pair programming."
+        }
+      ],
+      "note": "Le partage est inclus dans toutes les offres, gratuite comprise.",
+      "demo": {
+        "you": "Vous",
+        "teammate": "Ana",
+        "agent": "Agent",
+        "copyLink": "Copier le lien",
+        "peopleHere": "3 sur ce bureau",
+        "summary": "Trois curseurs sur un même bureau partagé, le vôtre, celui d'Ana et celui de votre agent, chacun se déplaçant de son côté."
+      }
+    },
     "api": {
       "eyebrow": "API REST",
       "title": "Ou pilotez-le depuis votre propre code",

@@ -337,6 +337,37 @@
         }
       ]
     },
+    "collab": {
+      "eyebrow": "Gemeinsam",
+      "title": "Teile den Desktop, nicht deinen Bildschirm",
+      "intro": "Schick einen Link, und andere kommen auf den Desktop, den du und dein Agent nutzen. Jede Person hat ihren eigenen Cursor, niemand wartet auf die Maus.",
+      "items": [
+        {
+          "label": "per Link",
+          "title": "Ein Link genügt",
+          "description": "Mach einen Desktop öffentlich, und alle mit dem Link öffnen ihn im Browser, ohne etwas zu installieren. Oder lade Leute per E-Mail ein, dann kommen nur sie hinein."
+        },
+        {
+          "label": "ein Cursor pro Person",
+          "title": "Ein Cursor für jede Person",
+          "description": "Alle, die du einlädst, arbeiten gleichzeitig mit ihrem eigenen Cursor. Eine Person prüft eine Seite im Browser, während eine andere einen Befehl im Terminal ausführt."
+        },
+        {
+          "label": "mit oder ohne Agent",
+          "title": "Mit deinem Agenten oder unter euch",
+          "description": "Dein Agent arbeitet mit seinem Cursor weiter, während du und jemand aus deinem Team zuseht, auf das Wichtige zeigt und einen Schritt übernehmt. Oder lass den Agenten weg und nutze den Desktop für eine Demo, ein Review oder Pair-Programming."
+        }
+      ],
+      "note": "Teilen ist in jedem Tarif enthalten, auch im kostenlosen.",
+      "demo": {
+        "you": "Du",
+        "teammate": "Ana",
+        "agent": "Agent",
+        "copyLink": "Link kopieren",
+        "peopleHere": "3 auf diesem Desktop",
+        "summary": "Drei Cursor auf einem gemeinsamen Desktop, deiner, der von Ana und der deines Agenten, jeder bewegt sich für sich."
+      }
+    },
     "api": {
       "eyebrow": "REST-API",
       "title": "Oder steuere ihn aus deinem eigenen Code",
