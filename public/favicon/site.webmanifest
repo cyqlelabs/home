@@ -1,7 +1,7 @@
 {
   "name": "Cyqle",
   "short_name": "Cyqle",
-  "description": "P2P cloud desktop for instant collaboration and AI automation",
+  "description": "Your AI agent's own cloud computer",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#03121b",
