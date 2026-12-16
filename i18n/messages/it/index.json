@@ -234,7 +234,6 @@
     "metaTitle": "Una sandbox per i tuoi agenti AI: desktop cloud isolati",
     "metaDescription": "Dai a ogni agente AI il suo desktop Linux isolato nel cloud, con un vero browser, accesso root, snapshot e una API REST. Guarda ogni clic e prendi il controllo quando si blocca. Piano gratuito disponibile.",
     "hero": {
-      "eyebrow": "Per chi sviluppa con agenti AI",
       "eyebrowAds": "Una sandbox per i tuoi agenti AI",
       "title": "Un <box>computer</box> tutto per il tuo agente",
       "subtitle": "Un desktop nel cloud dove Claude Code, Codex, OpenClaw o Hermes lavora lontano dal tuo portatile. Guardalo dal vivo e prendi il controllo quando si blocca a un login.",

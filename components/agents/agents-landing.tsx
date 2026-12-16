@@ -75,11 +75,14 @@ export default async function AgentsLanding({ locale, variant }: Props) {
       <section className="relative z-10 overflow-hidden bg-[#08182b] lg:min-h-screen">
         <div className="container relative mx-auto grid grid-cols-1 items-center gap-12 px-4 pb-20 pt-28 lg:min-h-screen lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-14 lg:pt-32">
           <div className="text-center lg:text-left">
-            <div className="reveal-on-load">
-              <p className="mb-5 font-mono text-xs uppercase tracking-[0.2em] text-teal-300">
-                {t(variant === 'agents' ? 'hero.eyebrowAds' : 'hero.eyebrow')}
-              </p>
-            </div>
+            {/* Only the /agents ad landing repeats the ad's wording above the title. */}
+            {variant === 'agents' && (
+              <div className="reveal-on-load">
+                <p className="mb-5 font-mono text-xs uppercase tracking-[0.2em] text-teal-300">
+                  {t('hero.eyebrowAds')}
+                </p>
+              </div>
+            )}
             <div className="reveal-on-load [animation-delay:0.08s]">
               <h1 className="text-balance text-4xl font-bold leading-[1.1] tracking-tight text-white [word-break:keep-all] md:text-6xl">
                 {t.rich('hero.title', {

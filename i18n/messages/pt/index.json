@@ -234,7 +234,6 @@
     "metaTitle": "Um sandbox para seus agentes de IA: desktops na nuvem isolados",
     "metaDescription": "Dê a cada agente de IA seu próprio desktop Linux isolado na nuvem, com navegador de verdade, acesso root, snapshots e uma API REST. Acompanhe cada clique e assuma o controle quando ele travar. Plano gratuito disponível.",
     "hero": {
-      "eyebrow": "Para desenvolvedores que rodam agentes de IA",
       "eyebrowAds": "Um sandbox para seus agentes de IA",
       "title": "Um <box>computador</box> só para o seu agente",
       "subtitle": "Um desktop na nuvem onde Claude Code, Codex, OpenClaw ou Hermes trabalha longe do seu notebook. Acompanhe ao vivo e assuma o controle quando ele travar em um login.",

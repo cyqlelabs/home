@@ -234,7 +234,6 @@
     "metaTitle": "Un sandbox para tus agentes de IA: escritorios aislados en la nube",
     "metaDescription": "Dale a cada agente de IA su propio escritorio Linux aislado en la nube, con navegador real, acceso root, snapshots y una API REST. Mira cada clic y toma el control cuando se atasca. Nivel gratis disponible.",
     "hero": {
-      "eyebrow": "Para desarrolladores que usan agentes de IA",
       "eyebrowAds": "Un sandbox para tus agentes de IA",
       "title": "Una <box>computadora</box> propia para tu agente",
       "subtitle": "Un escritorio en la nube donde Claude Code, Codex, OpenClaw o Hermes trabaja lejos de tu laptop. Míralo en vivo y toma el control cuando se atasque en un inicio de sesión.",
