@@ -316,6 +316,16 @@ export const trackCTA = {
       event_callback: callback,
     });
   },
+
+  footerLabs: (callback?: () => void) => {
+    trackEvent('click', {
+      event_category: 'Footer',
+      event_label: 'CyqleLabs',
+      button_location: 'footer_copyright',
+      button_text: 'CyqleLabs',
+      event_callback: callback,
+    });
+  },
 };
 
 // Helper function for links that navigate away - ensures tracking completes before navigation

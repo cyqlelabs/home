@@ -61,7 +61,8 @@ interface TrackedLinkProps {
     | 'footerAbout'
     | 'footerPrivacy'
     | 'footerTerms'
-    | 'footerCookies';
+    | 'footerCookies'
+    | 'footerLabs';
 }
 
 export default function TrackedLink({

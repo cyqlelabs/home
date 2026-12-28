@@ -119,7 +119,18 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-8 pb-4">
           <div className="text-center">
             <p className="text-gray-500 text-sm">
-              {t('footer.copyright', { year: year.toString() })}
+              {t.rich('footer.copyright', {
+                year: year.toString(),
+                lab: (name) => (
+                  <TrackedLink
+                    href="https://labs.cyqle.in/"
+                    trackingKey="footerLabs"
+                    className="underline underline-offset-4 hover:text-white transition-colors"
+                  >
+                    {name}
+                  </TrackedLink>
+                ),
+              })}
             </p>
           </div>
         </div>

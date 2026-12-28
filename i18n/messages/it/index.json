@@ -520,7 +520,7 @@
       "apiDocs": "Documentazione API",
       "contact": "Contatta il supporto"
     },
-    "copyright": "© {year} CyqleLabs. Tutti i diritti riservati.",
+    "copyright": "© {year} <lab>CyqleLabs</lab>. Tutti i diritti riservati.",
     "privacyPolicy": "Informativa sulla privacy",
     "termsOfService": "Termini di servizio",
     "cookies": "Cookie",
