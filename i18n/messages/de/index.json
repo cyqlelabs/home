@@ -37,8 +37,9 @@
         "features": {
           "time": "{hours} Stunden pro Monat",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Bis zu {mbps}mb/s Bandbreite",
+          "bandwidth": "Downloads mit bis zu {mbps} Mbit/s",
           "persistence": "Dateien bleiben im Ruhezustand erhalten",
+          "api": "API-Zugriff",
           "snapshots": "Öffentliche Snapshots"
         },
         "cta": "Kostenlos testen"
@@ -49,7 +50,7 @@
         "features": {
           "time": "Unbegrenzte Session-Zeit",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "{mbps}mb/s Bandbreite",
+          "bandwidth": "Downloads mit bis zu {mbps} Mbit/s",
           "persistence": "{gb} GB Persistenz",
           "snapshots": "Snapshot-Erstellung",
           "api": "API-Zugriff",
@@ -64,7 +65,7 @@
         "features": {
           "time": "Unbegrenzte Session-Zeit",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "{mbps}mb/s Bandbreite",
+          "bandwidth": "Downloads mit bis zu {mbps} Mbit/s",
           "persistence": "{gb} GB Persistenz",
           "snapshots": "Snapshot-Erstellung",
           "api": "API-Zugriff",
@@ -452,7 +453,7 @@
         },
         {
           "q": "Was passiert mit Dateien, wenn ein Lauf endet?",
-          "a": "Sie bleiben erhalten, auch im Gratis-Tarif. Wenn die Gratis-Minuten des Tages aufgebraucht sind, schläft der Gratis-Desktop mit seinen Dateien ein, und du oder dein Agent könnt ihn am nächsten Tag aufwecken. Ein Gratis-Desktop wird nach 14 Tagen Schlaf gelöscht, mit einer Warn-E-Mail vorab, oder sofort, wenn seine Dateien mehr als 2 GB belegen. In bezahlten Tarifen speichern Snapshots einen Desktop, den du immer wieder starten kannst."
+          "a": "Sie bleiben erhalten, auch im Gratis-Tarif. Wenn die Gratis-Stunden des Monats aufgebraucht sind, schläft der Gratis-Desktop mit seinen Dateien ein, und du oder dein Agent könnt ihn aufwecken, wenn sie am 1. zurückkommen. Ein Gratis-Desktop wird nach 14 Tagen Schlaf gelöscht, gezählt ab diesem 1., wenn die Stunden aufgebraucht waren, mit einer Warn-E-Mail vorab, oder sofort, wenn seine Dateien mehr als 2 GB belegen. In bezahlten Tarifen speichern Snapshots einen Desktop, den du immer wieder starten kannst."
         },
         {
           "q": "Kann eine Person mitten im Lauf übernehmen?",
@@ -464,7 +465,7 @@
         },
         {
           "q": "Was kostet das?",
-          "a": "Der kostenlose Tarif bietet kurze Sessions mit API-Zugriff, ohne Kosten. Bezahlte Tarife werden pro Desktop abgerechnet und bringen mehr Speicher, Snapshots, Sessions ohne Zeitlimit und einen eingebauten KI-Agenten mit. Die Tarife stehen weiter oben."
+          "a": "Der kostenlose Tarif bietet ein paar Stunden pro Monat mit API-Zugriff, ohne Kosten. Bezahlte Tarife werden pro Desktop abgerechnet und bringen mehr Speicher, Snapshots, Sessions ohne Zeitlimit und einen eingebauten KI-Agenten mit. Die Tarife stehen weiter oben."
         },
         {
           "q": "Welche Agenten funktionieren mit Cyqle?",
@@ -649,7 +650,7 @@
   "privacyPolicy": {
     "title": "Datenschutzerklärung",
     "lastUpdated": "Zuletzt aktualisiert",
-    "effectiveDate": "3. November 2026",
+    "effectiveDate": "29. Dezember 2026",
     "introduction": "Bei Cyqle verpflichten wir uns, Ihre Privatsphäre zu schützen und transparent darüber zu informieren, wie wir Ihre Daten erheben, verwenden und schützen. Diese Datenschutzerklärung entspricht den Datenschutzvorschriften von 2026, einschließlich DSGVO, CCPA und der EU-KI-Verordnung.",
     "privacy3Banner": "Privacy 3.0-konform – Volle Transparenz & Nutzerkontrolle",
     "quickOverview": {
@@ -793,7 +794,7 @@
           "title": "Wie lange Desktops aufbewahrt werden",
           "description": "Ein Desktop behält seine Dateien, bis Sie ihn löschen, innerhalb dieser Grenzen:",
           "item1": "Bezahlte Tarife: Desktops bleiben erhalten, solange Ihr Tarif aktiv ist. Endet Ihr Tarif, benachrichtigen wir Sie per E-Mail, der Desktop ruht 7 Tage im kostenlosen Tarif und wird danach gelöscht",
-          "item2": "Kostenloser Tarif: Wenn die kostenlosen Minuten des Tages aufgebraucht sind, ruht ein kostenloser Desktop und behält seine Dateien. Er wird nach 14 Tagen Ruhe gelöscht, mit einer vorherigen Warn-E-Mail, oder sofort, wenn seine Dateien mehr als 2 GB belegen",
+          "item2": "Kostenloser Tarif: Wenn die kostenlosen Stunden des Monats aufgebraucht sind, ruht ein kostenloser Desktop und behält seine Dateien. Er wird nach 14 Tagen Ruhe gelöscht, gezählt ab dem 1. des Folgemonats, wenn die Stunden aufgebraucht waren, mit einer vorherigen Warn-E-Mail, oder sofort, wenn seine Dateien mehr als 2 GB belegen",
           "item3": "Manuelle Löschung: Sie können jeden Desktop jederzeit in der App löschen"
         },
         "accountData": {
@@ -1171,7 +1172,7 @@
         },
         "dataRetention": {
           "title": "Datenspeicherung & Löschung",
-          "description": "Ihre Desktops behalten ihre Dateien, bis Sie sie löschen, innerhalb der Grenzen Ihres Tarifs. Ein kostenloser Desktop ruht, wenn die kostenlosen Minuten des Tages aufgebraucht sind, und wird nach 14 Tagen Ruhe gelöscht, mit einer vorherigen Warn-E-Mail, oder sofort, wenn seine Dateien mehr als 2 GB belegen. Ein bezahlter Desktop, dessen Tarif endet, ruht 7 Tage im kostenlosen Tarif und wird danach gelöscht. Ein gelöschter Desktop wird sofort entfernt, seine Wiederherstellungskopien innerhalb von 7 Tagen. Wenn Ihr Konto geschlossen wird, werden alle Ihre Desktops gelöscht. Cyqle haftet nicht für Datenverluste durch eine Löschung gemäß diesen Richtlinien."
+          "description": "Ihre Desktops behalten ihre Dateien, bis Sie sie löschen, innerhalb der Grenzen Ihres Tarifs. Ein kostenloser Desktop ruht, wenn die kostenlosen Stunden des Monats aufgebraucht sind, und wird nach 14 Tagen Ruhe gelöscht, gezählt ab dem 1. des Folgemonats, wenn die Stunden aufgebraucht waren, mit einer vorherigen Warn-E-Mail, oder sofort, wenn seine Dateien mehr als 2 GB belegen. Ein bezahlter Desktop, dessen Tarif endet, ruht 7 Tage im kostenlosen Tarif und wird danach gelöscht. Ein gelöschter Desktop wird sofort entfernt, seine Wiederherstellungskopien innerhalb von 7 Tagen. Wenn Ihr Konto geschlossen wird, werden alle Ihre Desktops gelöscht. Cyqle haftet nicht für Datenverluste durch eine Löschung gemäß diesen Richtlinien."
         }
       },
       "termination": {

@@ -37,8 +37,9 @@
         "features": {
           "time": "{hours} ore al mese",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Fino a {mbps}mb/s di banda",
+          "bandwidth": "Download fino a {mbps} Mbps",
           "persistence": "File conservati durante la sospensione",
+          "api": "Accesso API",
           "snapshots": "Snapshot pubblici"
         },
         "cta": "Prova gratis"
@@ -49,7 +50,7 @@
         "features": {
           "time": "Tempo di sessione illimitato",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "{mbps}mb/s di banda",
+          "bandwidth": "Download fino a {mbps} Mbps",
           "persistence": "{gb} GB di persistenza",
           "snapshots": "Creazione di snapshot",
           "api": "Accesso API",
@@ -64,7 +65,7 @@
         "features": {
           "time": "Tempo di sessione illimitato",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "{mbps}mb/s di banda",
+          "bandwidth": "Download fino a {mbps} Mbps",
           "persistence": "{gb} GB di persistenza",
           "snapshots": "Creazione di snapshot",
           "api": "Accesso API",
@@ -452,7 +453,7 @@
         },
         {
           "q": "Cosa succede ai file quando finisce un'esecuzione?",
-          "a": "Restano, anche con il piano gratuito. Quando finiscono i minuti gratuiti del giorno, il desktop gratuito va in sospensione con i suoi file, e tu o il tuo agente potete riattivarlo il giorno dopo. Un desktop gratuito viene eliminato dopo 14 giorni di sospensione, con un'email di avviso prima, oppure subito se i suoi file superano i 2 GB. Con i piani a pagamento, gli snapshot salvano un desktop da avviare tutte le volte che vuoi."
+          "a": "Restano, anche con il piano gratuito. Quando finiscono le ore gratuite del mese, il desktop gratuito va in sospensione con i suoi file, e tu o il tuo agente potete riattivarlo quando tornano, il primo del mese. Un desktop gratuito viene eliminato dopo 14 giorni di sospensione, contati da quel giorno se le ore erano finite, con un'email di avviso prima, oppure subito se i suoi file superano i 2 GB. Con i piani a pagamento, gli snapshot salvano un desktop da avviare tutte le volte che vuoi."
         },
         {
           "q": "Una persona può prendere il controllo a metà esecuzione?",
@@ -464,7 +465,7 @@
         },
         {
           "q": "Quanto costa?",
-          "a": "Il piano gratuito offre sessioni brevi con accesso all'API, senza costi. I piani a pagamento si pagano per desktop e aggiungono più spazio di archiviazione, snapshot, sessioni senza limiti di durata e un agente AI integrato. I piani sono descritti più sopra."
+          "a": "Il piano gratuito offre alcune ore al mese, con accesso all'API, senza costi. I piani a pagamento si pagano per desktop e aggiungono più spazio di archiviazione, snapshot, sessioni senza limiti di durata e un agente AI integrato. I piani sono descritti più sopra."
         },
         {
           "q": "Quali agenti funzionano con Cyqle?",
@@ -649,7 +650,7 @@
   "privacyPolicy": {
     "title": "Informativa sulla privacy",
     "lastUpdated": "Ultimo aggiornamento",
-    "effectiveDate": "3 novembre 2026",
+    "effectiveDate": "29 dicembre 2026",
     "introduction": "In Cyqle ci impegniamo a proteggere la privacy degli utenti e a fornire informazioni trasparenti su come raccogliamo, utilizziamo e proteggiamo i dati. La presente Informativa sulla Privacy è conforme alle normative sulla privacy del 2026, tra cui GDPR, CCPA e l'EU AI Act.",
     "privacy3Banner": "Conforme a Privacy 3.0 - trasparenza totale e controllo dell'utente",
     "quickOverview": {
@@ -793,7 +794,7 @@
           "title": "Per quanto tempo vengono conservati i desktop",
           "description": "Un desktop conserva i suoi file finché l'utente non lo elimina, entro questi limiti:",
           "item1": "Piani a Pagamento: i desktop vengono conservati finché il piano è attivo. Se il piano termina, inviamo un'email all'utente, il desktop resta in sospensione sul piano gratuito per 7 giorni e poi viene eliminato",
-          "item2": "Piano Gratuito: Quando finiscono i minuti gratuiti del giorno, un desktop gratuito va in sospensione e conserva i suoi file. Viene eliminato dopo 14 giorni di sospensione, con un'email di avviso prima, oppure subito se i suoi file superano i 2 GB",
+          "item2": "Piano Gratuito: Quando finiscono le ore gratuite del mese, un desktop gratuito va in sospensione e conserva i suoi file. Viene eliminato dopo 14 giorni di sospensione, contati dal primo del mese successivo se le ore erano finite, con un'email di avviso prima, oppure subito se i suoi file superano i 2 GB",
           "item3": "Eliminazione Manuale: l'utente può eliminare qualsiasi desktop in qualsiasi momento dall'app"
         },
         "accountData": {
@@ -1171,7 +1172,7 @@
         },
         "dataRetention": {
           "title": "Conservazione e cancellazione dei dati",
-          "description": "I desktop dell'utente conservano i loro file finché l'utente non li elimina, entro i limiti del suo piano. Un desktop gratuito va in sospensione quando finiscono i minuti gratuiti del giorno e viene eliminato dopo 14 giorni di sospensione, con un'email di avviso prima, oppure subito se i suoi file superano i 2 GB. Un desktop a pagamento il cui piano termina resta in sospensione sul piano gratuito per 7 giorni e poi viene eliminato. Un desktop eliminato viene rimosso subito, e le sue copie di ripristino entro 7 giorni. Alla chiusura dell'account, tutti i desktop dell'utente vengono eliminati. Cyqle non è responsabile della perdita di dati dovuta a un'eliminazione conforme a queste politiche."
+          "description": "I desktop dell'utente conservano i loro file finché l'utente non li elimina, entro i limiti del suo piano. Un desktop gratuito va in sospensione quando finiscono le ore gratuite del mese e viene eliminato dopo 14 giorni di sospensione, contati dal primo del mese successivo se le ore erano finite, con un'email di avviso prima, oppure subito se i suoi file superano i 2 GB. Un desktop a pagamento il cui piano termina resta in sospensione sul piano gratuito per 7 giorni e poi viene eliminato. Un desktop eliminato viene rimosso subito, e le sue copie di ripristino entro 7 giorni. Alla chiusura dell'account, tutti i desktop dell'utente vengono eliminati. Cyqle non è responsabile della perdita di dati dovuta a un'eliminazione conforme a queste politiche."
         }
       },
       "termination": {

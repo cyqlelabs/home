@@ -37,8 +37,9 @@
         "features": {
           "time": "{hours} horas por mês",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Até {mbps}mb/s de banda",
+          "bandwidth": "Downloads de até {mbps} Mbps",
           "persistence": "Arquivos mantidos em repouso",
+          "api": "Acesso à API",
           "snapshots": "Snapshots públicos"
         },
         "cta": "Experimente grátis"
@@ -49,7 +50,7 @@
         "features": {
           "time": "Tempo de sessão ilimitado",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "{mbps}mb/s de banda",
+          "bandwidth": "Downloads de até {mbps} Mbps",
           "persistence": "{gb} GB de persistência",
           "snapshots": "Criação de snapshots",
           "api": "Acesso à API",
@@ -64,7 +65,7 @@
         "features": {
           "time": "Tempo de sessão ilimitado",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "{mbps}mb/s de banda",
+          "bandwidth": "Downloads de até {mbps} Mbps",
           "persistence": "{gb} GB de persistência",
           "snapshots": "Criação de snapshots",
           "api": "Acesso à API",
@@ -452,7 +453,7 @@
         },
         {
           "q": "O que acontece com os arquivos quando uma execução termina?",
-          "a": "Eles ficam, também no plano gratuito. Quando os minutos gratuitos do dia acabam, o desktop gratuito dorme com seus arquivos, e você ou seu agente podem acordá-lo no dia seguinte. Um desktop gratuito é excluído após 14 dias dormindo, com um aviso por e-mail antes, ou na hora se os arquivos dele passarem de 2 GB. Nos planos pagos, os snapshots salvam um desktop que você pode iniciar quantas vezes quiser."
+          "a": "Eles ficam, também no plano gratuito. Quando as horas gratuitas do mês acabam, o desktop gratuito dorme com seus arquivos, e você ou seu agente podem acordá-lo quando elas voltam, no dia 1º. Um desktop gratuito é excluído após 14 dias dormindo, contados a partir desse dia 1º se as horas acabaram, com um aviso por e-mail antes, ou na hora se os arquivos dele passarem de 2 GB. Nos planos pagos, os snapshots salvam um desktop que você pode iniciar quantas vezes quiser."
         },
         {
           "q": "Uma pessoa pode assumir no meio de uma execução?",
@@ -464,7 +465,7 @@
         },
         {
           "q": "Quanto custa?",
-          "a": "O plano gratuito oferece sessões curtas com acesso à API, sem custo. Os planos pagos são cobrados por desktop e adicionam mais armazenamento, snapshots, sessões sem limite de tempo e um agente de IA integrado. Os planos estão acima."
+          "a": "O plano gratuito oferece algumas horas por mês, com acesso à API, sem custo. Os planos pagos são cobrados por desktop e adicionam mais armazenamento, snapshots, sessões sem limite de tempo e um agente de IA integrado. Os planos estão acima."
         },
         {
           "q": "Quais agentes funcionam com o Cyqle?",
@@ -649,7 +650,7 @@
   "privacyPolicy": {
     "title": "Política de Privacidade",
     "lastUpdated": "Última atualização",
-    "effectiveDate": "3 de novembro de 2026",
+    "effectiveDate": "29 de dezembro de 2026",
     "introduction": "Na Cyqle, temos o compromisso de proteger a sua privacidade e de fornecer informações transparentes sobre como coletamos, usamos e protegemos os seus dados. Esta Política de Privacidade está em conformidade com as regulamentações de privacidade de 2026, incluindo o GDPR, a CCPA e o EU AI Act.",
     "privacy3Banner": "Em conformidade com Privacidade 3.0 — transparência total e controle do usuário",
     "quickOverview": {
@@ -793,7 +794,7 @@
           "title": "Por quanto tempo os desktops são mantidos",
           "description": "Um desktop mantém seus arquivos até você excluí-lo, dentro destes limites:",
           "item1": "Planos Pagos: os desktops são mantidos enquanto seu plano está ativo. Se o seu plano terminar, enviamos um e-mail, o desktop fica em repouso no plano gratuito por 7 dias e depois é excluído",
-          "item2": "Plano Gratuito: Quando os minutos gratuitos do dia acabam, um desktop gratuito entra em repouso e mantém os arquivos. Ele é excluído após 14 dias em repouso, com um aviso prévio por e-mail, ou na hora se os arquivos passarem de 2 GB",
+          "item2": "Plano Gratuito: Quando as horas gratuitas do mês acabam, um desktop gratuito entra em repouso e mantém os arquivos. Ele é excluído após 14 dias em repouso, contados a partir do dia 1º do mês seguinte se as horas acabaram, com um aviso prévio por e-mail, ou na hora se os arquivos passarem de 2 GB",
           "item3": "Exclusão Manual: você pode excluir qualquer desktop a qualquer momento pelo app"
         },
         "accountData": {
@@ -1171,7 +1172,7 @@
         },
         "dataRetention": {
           "title": "Retenção e exclusão de dados",
-          "description": "Seus desktops mantêm os arquivos até você excluí-los, dentro dos limites do seu plano. Um desktop gratuito entra em repouso quando os minutos gratuitos do dia acabam e é excluído após 14 dias em repouso, com um aviso prévio por e-mail, ou na hora se os arquivos passarem de 2 GB. Um desktop pago cujo plano termina fica em repouso no plano gratuito por 7 dias e depois é excluído. Um desktop excluído é removido na hora, e as cópias de recuperação dele em até 7 dias. Quando sua conta é encerrada, todos os seus desktops são excluídos. A Cyqle não se responsabiliza por perda de dados decorrente de exclusão conforme estas políticas."
+          "description": "Seus desktops mantêm os arquivos até você excluí-los, dentro dos limites do seu plano. Um desktop gratuito entra em repouso quando as horas gratuitas do mês acabam e é excluído após 14 dias em repouso, contados a partir do dia 1º do mês seguinte se as horas acabaram, com um aviso prévio por e-mail, ou na hora se os arquivos passarem de 2 GB. Um desktop pago cujo plano termina fica em repouso no plano gratuito por 7 dias e depois é excluído. Um desktop excluído é removido na hora, e as cópias de recuperação dele em até 7 dias. Quando sua conta é encerrada, todos os seus desktops são excluídos. A Cyqle não se responsabiliza por perda de dados decorrente de exclusão conforme estas políticas."
         }
       },
       "termination": {

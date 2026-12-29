@@ -37,8 +37,9 @@
         "features": {
           "time": "{hours} Hours a Month",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Up to {mbps}mb/s bandwidth",
+          "bandwidth": "Downloads up to {mbps} Mbps",
           "persistence": "Files Kept While It Sleeps",
+          "api": "API Access",
           "snapshots": "Public Snapshots"
         },
         "cta": "Try for Free"
@@ -49,7 +50,7 @@
         "features": {
           "time": "Unlimited Session Time",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "{mbps}mb/s bandwidth",
+          "bandwidth": "Downloads up to {mbps} Mbps",
           "persistence": "{gb} GB persistence",
           "snapshots": "Snapshot Creation",
           "api": "API Access",
@@ -64,7 +65,7 @@
         "features": {
           "time": "Unlimited Session Time",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "{mbps}mb/s bandwidth",
+          "bandwidth": "Downloads up to {mbps} Mbps",
           "persistence": "{gb} GB persistence",
           "snapshots": "Snapshot Creation",
           "api": "API Access",
@@ -452,7 +453,7 @@
         },
         {
           "q": "What happens to files when a run ends?",
-          "a": "They stay, on the free plan too. When the day's free minutes run out, a free desktop sleeps with its files, and you or your agent can wake it the next day. A free desktop is removed after 14 days asleep, with an email warning first, or right away if its files take more than 2 GB. On paid plans, snapshots save a desktop you can boot again and again."
+          "a": "They stay, on the free plan too. When the month's free hours run out, a free desktop sleeps with its files, and you or your agent can wake it when they come back on the 1st. A free desktop is removed after 14 days asleep, counted from that 1st if its hours ran out, with an email warning first, or right away if its files take more than 2 GB. On paid plans, snapshots save a desktop you can boot again and again."
         },
         {
           "q": "Can a person take over in the middle of a run?",
@@ -464,7 +465,7 @@
         },
         {
           "q": "What does it cost?",
-          "a": "The free tier gives you short sessions with API access, at no cost. Paid plans are billed per desktop and add more storage, snapshots, unlimited session time, and a built-in AI agent. The plans are listed above."
+          "a": "The free plan gives you a few hours a month, with API access, at no cost. Paid plans are billed per desktop and add more storage, snapshots, unlimited session time, and a built-in AI agent. The plans are listed above."
         },
         {
           "q": "Which agents work with Cyqle?",
@@ -649,7 +650,7 @@
   "privacyPolicy": {
     "title": "Privacy Policy",
     "lastUpdated": "Last Updated",
-    "effectiveDate": "November 3, 2026",
+    "effectiveDate": "December 29, 2026",
     "introduction": "At Cyqle, we are committed to protecting your privacy and providing transparent information about how we collect, use, and protect your data. This Privacy Policy complies with 2026 privacy regulations including GDPR, CCPA, and the EU AI Act.",
     "privacy3Banner": "Privacy 3.0 Compliant - Full Transparency & User Control",
     "quickOverview": {
@@ -793,7 +794,7 @@
           "title": "How Long Desktops Are Kept",
           "description": "A desktop keeps its files until you delete it, within these limits:",
           "item1": "Paid Plans: Desktops are kept while your plan is active. If your plan ends, we email you, the desktop sleeps on the free plan for 7 days, and it is then deleted",
-          "item2": "Free Plan: When the day's free minutes run out, a free desktop sleeps and keeps its files. It is deleted after 14 days asleep, with an email warning first, or right away if its files take more than 2 GB",
+          "item2": "Free Plan: When the month's free hours run out, a free desktop sleeps and keeps its files. It is deleted after 14 days asleep, counted from the 1st of the next month if its hours ran out, with an email warning first, or right away if its files take more than 2 GB",
           "item3": "Manual Deletion: You can delete any desktop at any time from the app"
         },
         "accountData": {
@@ -1171,7 +1172,7 @@
         },
         "dataRetention": {
           "title": "Data Retention & Deletion",
-          "description": "Your desktops keep their files until you delete them, within the limits of your plan. A free desktop sleeps when the day's free minutes run out, and is deleted after 14 days asleep, with an email warning first, or right away if its files take more than 2 GB. A paid desktop whose plan ends sleeps on the free plan for 7 days and is then deleted. A deleted desktop is removed right away, and its recovery copies within 7 days. When your account is closed, all your desktops are deleted. Cyqle is not responsible for data loss due to deletion according to these policies."
+          "description": "Your desktops keep their files until you delete them, within the limits of your plan. A free desktop sleeps when the month's free hours run out, and is deleted after 14 days asleep, counted from the 1st of the next month if its hours ran out, with an email warning first, or right away if its files take more than 2 GB. A paid desktop whose plan ends sleeps on the free plan for 7 days and is then deleted. A deleted desktop is removed right away, and its recovery copies within 7 days. When your account is closed, all your desktops are deleted. Cyqle is not responsible for data loss due to deletion according to these policies."
         }
       },
       "termination": {
