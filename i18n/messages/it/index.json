@@ -464,6 +464,10 @@
           "a": "Crea lo snapshot di un desktop configurato, poi avvia un clone per attività tramite l'API. Ogni clone è un desktop a sé, e puoi eseguirne insieme quanti sono i desktop del tuo account."
         },
         {
+          "q": "A che velocità il mio agente può scaricare pacchetti e repository?",
+          "a": "Alla velocità di download del tuo piano, indicata in ogni piano. L'installazione di pacchetti, la clonazione di repository e il download di file arrivano fino a quella velocità. Ogni desktop conserva una parte della connessione per sé, quindi un download pesante sul desktop di un'altra persona non può consumare la tua."
+        },
+        {
           "q": "Quanto costa?",
           "a": "Il piano gratuito offre alcune ore al mese, con accesso all'API, senza costi. I piani a pagamento si pagano per desktop e aggiungono più spazio di archiviazione, snapshot, sessioni senza limiti di durata e un agente AI integrato. I piani sono descritti più sopra."
         },

@@ -464,6 +464,10 @@
           "a": "Sácale un snapshot a un escritorio configurado e inicia un clon por tarea desde la API. Cada clon es su propio escritorio, y puedes correr a la vez tantos como escritorios tengas en tu cuenta."
         },
         {
+          "q": "¿A qué velocidad puede descargar paquetes y repositorios mi agente?",
+          "a": "A la velocidad de descarga de tu plan, que aparece en cada plan. Instalar paquetes, clonar repositorios y descargar archivos alcanzan hasta esa velocidad. Cada escritorio conserva una parte de la conexión para sí mismo, así que una descarga grande en el escritorio de otra persona no puede dejarte sin la tuya."
+        },
+        {
           "q": "¿Cuánto cuesta?",
           "a": "El plan gratuito te da unas horas al mes, con acceso a la API, sin costo. Los planes de pago se cobran por escritorio y suman más almacenamiento, snapshots, sesiones sin límite de tiempo y un agente de IA integrado. Los planes están más arriba."
         },

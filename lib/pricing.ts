@@ -63,7 +63,7 @@ export const FALLBACK_PRICING: PricingData = {
       vcpu: 1,
       ramGB: 2,
       storageGB: 0,
-      bandwidthMbps: 10,
+      bandwidthMbps: 50,
       powerMultiplier: 1,
       monthlyMinutes: 300,
       aiCreditsPerMonth: 0,

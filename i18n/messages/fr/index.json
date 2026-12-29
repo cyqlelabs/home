@@ -464,6 +464,10 @@
           "a": "Prenez un snapshot d'un bureau configuré, puis lancez un clone par tâche via l'API. Chaque clone est un bureau à part entière, et vous pouvez en faire tourner simultanément autant que vous avez de bureaux sur votre compte."
         },
         {
+          "q": "À quelle vitesse mon agent peut-il télécharger des paquets et des dépôts ?",
+          "a": "À la vitesse de téléchargement de votre formule, indiquée sur chaque formule. L'installation de paquets, le clonage de dépôts et le téléchargement de fichiers atteignent jusqu'à cette vitesse. Chaque bureau garde une part de la connexion pour lui, donc un gros téléchargement sur le bureau d'une autre personne ne peut pas épuiser la vôtre."
+        },
+        {
           "q": "Combien ça coûte ?",
           "a": "La formule gratuite offre quelques heures par mois, avec un accès à l'API, sans frais. Les formules payantes sont facturées par bureau et ajoutent plus de stockage, les snapshots, des sessions sans limite de durée et un agent IA intégré. Les formules sont détaillées plus haut."
         },

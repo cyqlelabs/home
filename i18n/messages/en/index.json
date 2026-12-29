@@ -464,6 +464,10 @@
           "a": "Snapshot a configured desktop, then boot one clone per task through the API. Each clone is its own desktop, and you can run as many at once as you have desktops on your account."
         },
         {
+          "q": "How fast can my agent download packages and repositories?",
+          "a": "At your plan's download speed, shown on each plan. Package installs, repository clones and file downloads all run at up to that speed. Every desktop keeps a share of the connection for itself, so a big download on someone else's desktop can't use up yours."
+        },
+        {
           "q": "What does it cost?",
           "a": "The free plan gives you a few hours a month, with API access, at no cost. Paid plans are billed per desktop and add more storage, snapshots, unlimited session time, and a built-in AI agent. The plans are listed above."
         },

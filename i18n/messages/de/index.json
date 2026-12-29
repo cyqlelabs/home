@@ -464,6 +464,10 @@
           "a": "Mach einen Snapshot von einem eingerichteten Desktop und starte über die API einen Klon pro Aufgabe. Jeder Klon ist ein eigener Desktop, und du kannst so viele gleichzeitig laufen lassen, wie du Desktops in deinem Konto hast."
         },
         {
+          "q": "Wie schnell kann mein Agent Pakete und Repositorys herunterladen?",
+          "a": "Mit der Download-Geschwindigkeit deines Tarifs, die bei jedem Tarif steht. Paketinstallationen, Repository-Klone und Datei-Downloads laufen mit bis zu dieser Geschwindigkeit. Jeder Desktop behält einen eigenen Anteil an der Verbindung, daher kann ein großer Download auf einem fremden Desktop deinen nicht aufbrauchen."
+        },
+        {
           "q": "Was kostet das?",
           "a": "Der kostenlose Tarif bietet ein paar Stunden pro Monat mit API-Zugriff, ohne Kosten. Bezahlte Tarife werden pro Desktop abgerechnet und bringen mehr Speicher, Snapshots, Sessions ohne Zeitlimit und einen eingebauten KI-Agenten mit. Die Tarife stehen weiter oben."
         },
