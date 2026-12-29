@@ -22,6 +22,8 @@ const TIER_TO_PLAN: Record<string, PlanKey> = {
 export interface PlanData {
   monthly: number; // USD / month
   yearly: number; // USD / year, 0 => not sold yearly
+  monthlyInr: number; // INR / month with tax, 0 => sold in USD only
+  yearlyInr: number; // INR / year with tax
   creditPrice: number; // USD / credit (pay-as-you-go)
   vcpu: number;
   ramGB: number;
@@ -50,8 +52,29 @@ export interface PricingData {
   creditHours: number; // desktop hours per credit (creditMinutes / 60)
 }
 
-// $6, but $4.50.
-export const fmtPrice = (n: number) => n.toFixed(Number.isInteger(n) ? 0 : 2);
+export type Currency = 'usd' | 'inr';
+
+// $6, but $4.50; French and German put the sign last in a sentence. Rupees have
+// no paise, so ₹374.25 shows as ₹375.
+export function fmtMoney(amount: number, currency: Currency, locale?: string): string {
+  if (currency === 'inr') return `₹${Math.ceil(amount).toLocaleString('en-IN')}`;
+  const price = amount.toFixed(Number.isInteger(amount) ? 0 : 2);
+  return locale === 'fr' || locale === 'de' ? `${price} $` : `$${price}`;
+}
+
+// The plans with their monthly and yearly prices in one currency.
+export function plansIn(currency: Currency, plans: PricingData['plans']): PricingData['plans'] {
+  if (currency === 'usd') return plans;
+  const inRupees = (p: PlanData) => ({ ...p, monthly: p.monthlyInr, yearly: p.yearlyInr });
+  const { free, lite, standard, turbo, max } = plans;
+  return {
+    free: inRupees(free),
+    lite: inRupees(lite),
+    standard: inRupees(standard),
+    turbo: inRupees(turbo),
+    max: inRupees(max),
+  };
+}
 
 // Baked from the platform config; used verbatim only if the endpoint fails.
 export const FALLBACK_PRICING: PricingData = {
@@ -59,6 +82,8 @@ export const FALLBACK_PRICING: PricingData = {
     free: {
       monthly: 0,
       yearly: 0,
+      monthlyInr: 0,
+      yearlyInr: 0,
       creditPrice: 0,
       vcpu: 1,
       ramGB: 2,
@@ -75,6 +100,8 @@ export const FALLBACK_PRICING: PricingData = {
     lite: {
       monthly: 6,
       yearly: 54,
+      monthlyInr: 499,
+      yearlyInr: 4491,
       creditPrice: 0.2,
       vcpu: 1,
       ramGB: 2,
@@ -91,6 +118,8 @@ export const FALLBACK_PRICING: PricingData = {
     standard: {
       monthly: 12,
       yearly: 108,
+      monthlyInr: 999,
+      yearlyInr: 8991,
       creditPrice: 0.4,
       vcpu: 2,
       ramGB: 4,
@@ -107,6 +136,8 @@ export const FALLBACK_PRICING: PricingData = {
     turbo: {
       monthly: 23,
       yearly: 207,
+      monthlyInr: 1899,
+      yearlyInr: 17091,
       creditPrice: 0.77,
       vcpu: 4,
       ramGB: 8,
@@ -123,6 +154,8 @@ export const FALLBACK_PRICING: PricingData = {
     max: {
       monthly: 45,
       yearly: 405,
+      monthlyInr: 3699,
+      yearlyInr: 33291,
       creditPrice: 1.51,
       vcpu: 8,
       ramGB: 16,
@@ -147,7 +180,14 @@ export const FALLBACK_PRICING: PricingData = {
 
 interface RawTier {
   id: string;
-  pricing?: { monthly?: number; yearly?: number; creditMinutes?: number; creditPrice?: number };
+  pricing?: {
+    monthly?: number;
+    yearly?: number;
+    monthlyInr?: number;
+    yearlyInr?: number;
+    creditMinutes?: number;
+    creditPrice?: number;
+  };
   limits?: {
     monthlyMinutes?: number;
     maxStorageGB?: number;
@@ -183,6 +223,8 @@ function mapTier(tier: RawTier, centsPerCredit: number, fallback: PlanData): Pla
   return {
     monthly: p.monthly ?? 0,
     yearly: p.yearly ?? 0,
+    monthlyInr: p.monthlyInr ?? 0,
+    yearlyInr: p.yearlyInr ?? 0,
     creditPrice: p.creditPrice ?? 0,
     vcpu: l.vcpu ?? 0,
     ramGB: l.memoryGB ?? 0,

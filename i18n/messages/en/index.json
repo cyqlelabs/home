@@ -15,21 +15,23 @@
   },
   "pricing": {
     "title": "Pricing That Scales With You",
-    "descriptionMonthly": "Start free. Monthly plans from ${from}/month per desktop — AI credits included.",
-    "descriptionYearly": "Start free. Yearly plans from ${from}/month per desktop — AI credits included.",
+    "descriptionMonthly": "Start free. Monthly plans from {from}/month per desktop — AI credits included.",
+    "descriptionYearly": "Start free. Yearly plans from {from}/month per desktop — AI credits included.",
     "descriptionPayAsYouGo": "Start free. Pay as you go from ${from}/credit — {hours} hours of cloud desktop for less than a coffee. AI credits included.",
     "monthly": "/month",
     "credit": "/credit",
     "monthlyLabel": "Monthly",
     "yearlyLabel": "Yearly",
     "yearlySaving": "{months} months free",
-    "billedYearly": "${total} billed once a year",
-    "yearlyNudge": "or ${total} a year (${perMonth} a month)",
-    "saveAmount": "Save ${amount}",
+    "billedYearly": "{total} billed once a year",
+    "yearlyNudge": "or {total} a year ({perMonth} a month)",
+    "saveAmount": "Save {amount}",
+    "yearlyRefund": "Full refund within 14 days",
     "noCard": "No credit card",
     "payAsYouGoLabel": "Pay as You Go",
     "billingLegend": "Billed daily for actual usage",
     "perDesktop": "per desktop",
+    "perDesktopTaxIncluded": "per desktop, tax included",
     "plans": {
       "free": {
         "name": "Free",
@@ -431,7 +433,7 @@
       },
       "paid": {
         "name": "Paid plans",
-        "price": "from ${from}",
+        "price": "from {from}",
         "per": "per desktop / month",
         "time": "No session time limit",
         "storage": "More storage, and snapshots",
@@ -489,7 +491,7 @@
       "title": "Give your agent its own computer",
       "description": "Boot a desktop and install your agent. The free tier needs no credit card.",
       "button": "Start a free desktop",
-      "note": "Paid plans from ${from}/month per desktop."
+      "note": "Paid plans from {from}/month per desktop."
     },
     "worksWith": "Works with",
     "connect": {
@@ -1109,7 +1111,7 @@
         },
         "billing": {
           "title": "Billing Models",
-          "description": "We offer three billing options for paid subscriptions. Monthly Subscription: Pay a fixed monthly price with an included credit allocation that resets each billing period. Yearly Subscription: Pay for twelve months in advance at a reduced price. It renews every year until you cancel; cancelling stops the next renewal, and your plan stays active until the end of the year you paid for. Metered (Pay-as-you-go): Pay only for actual usage time with no recurring charges - buy credits as needed and credits are deducted per minute of session runtime. All billing options include your tier's allocation of credits for AI usage. Across Cyqle, 1 credit equals 10 hours (600 minutes) of desktop usage at the tier rate, and AI usage is measured in the same credits at USD $0.20 of AI usage per credit. You may upgrade, downgrade, or cancel your subscription at any time through your account dashboard."
+          "description": "We offer three billing options for paid subscriptions. Monthly Subscription: Pay a fixed monthly price with an included credit allocation that resets each billing period. Yearly Subscription: Pay for twelve months in advance at a reduced price. It renews every year until you cancel; cancelling stops the next renewal, and your plan stays active until the end of the year you paid for. You can ask for a full refund of your first yearly payment within 14 days of making it, by writing to support@cyqle.in; the subscription then ends immediately. This refund is available once per customer. Metered (Pay-as-you-go): Pay only for actual usage time with no recurring charges - buy credits as needed and credits are deducted per minute of session runtime. All billing options include your tier's allocation of credits for AI usage. Across Cyqle, 1 credit equals 10 hours (600 minutes) of desktop usage at the tier rate, and AI usage is measured in the same credits at USD $0.20 of AI usage per credit. You may upgrade, downgrade, or cancel your subscription at any time through your account dashboard."
         },
         "aiUsage": {
           "title": "AI Usage & Credit Packs",
@@ -1185,7 +1187,7 @@
         "intro": "Either party may terminate this agreement under the following conditions:",
         "byUser": {
           "title": "Termination by You",
-          "description": "You may terminate your account at any time by accessing your account settings and selecting the account closure option. Upon termination, your access to Cyqle will cease immediately. Any unused credits or prepaid subscription fees are non-refundable except as required by law."
+          "description": "You may terminate your account at any time by accessing your account settings and selecting the account closure option. Upon termination, your access to Cyqle will cease immediately. Any unused credits or prepaid subscription fees are non-refundable except for the 14-day refund on yearly subscriptions described under “Billing Models”, and as required by law."
         },
         "byCyqle": {
           "title": "Termination by Cyqle",

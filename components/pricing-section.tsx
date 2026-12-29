@@ -15,7 +15,7 @@ import {
 import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Check, Users, ArrowRight, CheckCircle2, Loader2 } from 'lucide-react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import {
   Dialog,
   DialogContent,
@@ -25,7 +25,8 @@ import {
 } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { fmtPrice, type PlanData, type PricingData } from '@/lib/pricing';
+import { usePlanCurrency } from '@/hooks/use-plan-currency';
+import { fmtMoney, plansIn, type Currency, type PlanData, type PricingData } from '@/lib/pricing';
 
 type ProTier = 'standard' | 'turbo' | 'max';
 type PlanId = 'free' | 'lite' | 'pro';
@@ -70,6 +71,9 @@ const fmtCredits = (n: number) => String(n);
 
 export default function PricingSection({ pricing }: { pricing: PricingData }) {
   const t = useTranslations('pricing');
+  const locale = useLocale();
+  const currency = usePlanCurrency(pricing);
+  const planData = plansIn(currency, pricing.plans);
   const [proTier, setProTier] = useState<ProTier>('standard');
   const [pricingMode, setPricingMode] = useState<PricingMode>('monthly');
   const yearlyTab = useRef<HTMLButtonElement>(null);
@@ -123,11 +127,11 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
 
   // The effective figures for a card: "pro" resolves to the selected power tier.
   const planDataFor = (plan: PlanId): PlanData =>
-    plan === 'pro' ? pricing.plans[proTier] : pricing.plans[plan];
+    plan === 'pro' ? planData[proTier] : planData[plan];
 
   // Yearly shows only when every paid plan has a yearly price. The tag names the
   // smallest saving, in whole months, that every plan gives.
-  const paidPlans = Object.values(pricing.plans).filter((p) => p.monthly > 0);
+  const paidPlans = Object.values(planData).filter((p) => p.monthly > 0);
   const sellsYearly = paidPlans.every((p) => p.yearly > 0);
   const monthsFree = Math.floor(Math.min(...paidPlans.map((p) => 12 - p.yearly / p.monthly)));
 
@@ -151,9 +155,13 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
         <h2 className="text-3xl md:text-4xl font-bold mb-4">{t('title')}</h2>
         <p className="text-xl text-gray-400 mb-8">
           {pricingMode === 'monthly' &&
-            t('descriptionMonthly', { from: pricing.plans.lite.monthly })}
+            t('descriptionMonthly', {
+              from: fmtMoney(planData.lite.monthly, currency, locale),
+            })}
           {pricingMode === 'yearly' &&
-            t('descriptionYearly', { from: fmtPrice(pricing.plans.lite.yearly / 12) })}
+            t('descriptionYearly', {
+              from: fmtMoney(planData.lite.yearly / 12, currency, locale),
+            })}
           {pricingMode === 'payAsYouGo' &&
             t('descriptionPayAsYouGo', {
               from: pricing.plans.lite.creditPrice.toFixed(2),
@@ -224,7 +232,7 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
 
             {plan === 'free' ? (
               <CardContent>
-                <span className={PRICE}>$0</span>
+                <span className={PRICE}>{fmtMoney(0, currency)}</span>
                 <p className="mt-4 text-sm text-gray-400">{t('noCard')}</p>
               </CardContent>
             ) : (
@@ -232,6 +240,7 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
                 <PaidPrice
                   t={t}
                   mode={pricingMode}
+                  currency={currency}
                   planData={planDataFor(plan)}
                   creditHours={pricing.creditHours}
                   monthsFree={monthsFree}
@@ -415,6 +424,7 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
 type PaidPriceProps = {
   t: ReturnType<typeof useTranslations>;
   mode: PricingMode;
+  currency: Currency;
   planData: PlanData;
   creditHours: number;
   monthsFree: number;
@@ -424,25 +434,29 @@ type PaidPriceProps = {
 const PRICE = 'text-5xl font-bold tracking-tight tabular-nums text-white';
 
 function PaidPrice(props: PaidPriceProps) {
-  const { t, mode, planData } = props;
+  const { t, mode, currency, planData } = props;
   const price = {
-    monthly: fmtPrice(planData.monthly),
-    yearly: fmtPrice(planData.yearly / 12),
-    payAsYouGo: planData.creditPrice.toFixed(2),
+    monthly: fmtMoney(planData.monthly, currency),
+    yearly: fmtMoney(planData.yearly / 12, currency),
+    payAsYouGo: `$${planData.creditPrice.toFixed(2)}`,
   }[mode];
 
   return (
     <>
       <div className="flex flex-wrap items-end gap-x-3">
-        <span className={PRICE}>${price}</span>
+        <span className={PRICE}>{price}</span>
         <span className="pb-0.5 text-sm leading-tight text-gray-400">
-          {mode === 'yearly' && <del className="mr-1.5">${fmtPrice(planData.monthly)}</del>}
+          {mode === 'yearly' && (
+            <del className="mr-1.5">{fmtMoney(planData.monthly, currency)}</del>
+          )}
           {mode === 'payAsYouGo' ? (
             t('credit')
           ) : (
             <>
               {t('monthly')}
-              <span className="block">{t('perDesktop')}</span>
+              <span className="block">
+                {t(currency === 'inr' ? 'perDesktopTaxIncluded' : 'perDesktop')}
+              </span>
             </>
           )}
         </span>
@@ -454,8 +468,10 @@ function PaidPrice(props: PaidPriceProps) {
 
 // The lines under a paid plan's price. A yearly plan shows its twelve months as
 // bars, the free ones in green.
-function PriceNote({ t, mode, planData, creditHours, monthsFree, onYearly }: PaidPriceProps) {
+function PriceNote(props: PaidPriceProps) {
+  const { t, mode, currency, planData, creditHours, monthsFree, onYearly } = props;
   const { monthly, yearly } = planData;
+  const locale = useLocale();
 
   if (mode === 'payAsYouGo') {
     return (
@@ -476,7 +492,10 @@ function PriceNote({ t, mode, planData, creditHours, monthsFree, onYearly }: Pai
         onClick={onYearly}
         className="mt-1 py-3 text-left text-sm font-medium text-green-400 underline decoration-green-400/40 underline-offset-4 transition-colors hover:decoration-green-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-400"
       >
-        {t('yearlyNudge', { total: yearly, perMonth: fmtPrice(yearly / 12) })}
+        {t('yearlyNudge', {
+          total: fmtMoney(yearly, currency, locale),
+          perMonth: fmtMoney(yearly / 12, currency, locale),
+        })}
       </button>
     );
   }
@@ -500,11 +519,14 @@ function PriceNote({ t, mode, planData, creditHours, monthsFree, onYearly }: Pai
         })}
       </div>
       <div className="mt-3 flex flex-wrap justify-between gap-x-3 gap-y-1 text-sm">
-        <span className="text-gray-300">{t('billedYearly', { total: yearly })}</span>
+        <span className="text-gray-300">
+          {t('billedYearly', { total: fmtMoney(yearly, currency, locale) })}
+        </span>
         <span className="font-semibold text-green-400">
-          {t('saveAmount', { amount: fmtPrice(monthly * 12 - yearly) })}
+          {t('saveAmount', { amount: fmtMoney(monthly * 12 - yearly, currency, locale) })}
         </span>
       </div>
+      <p className="mt-1 text-sm text-gray-400">{t('yearlyRefund')}</p>
     </>
   );
 }

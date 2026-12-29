@@ -15,21 +15,23 @@
   },
   "pricing": {
     "title": "Preços que acompanham o seu crescimento",
-    "descriptionMonthly": "Comece grátis. Planos mensais a partir de ${from}/mês por desktop — com créditos de IA inclusos.",
-    "descriptionYearly": "Comece grátis. Planos anuais a partir de ${from}/mês por desktop — com créditos de IA inclusos.",
+    "descriptionMonthly": "Comece grátis. Planos mensais a partir de {from}/mês por desktop — com créditos de IA inclusos.",
+    "descriptionYearly": "Comece grátis. Planos anuais a partir de {from}/mês por desktop — com créditos de IA inclusos.",
     "descriptionPayAsYouGo": "Comece grátis. Pague conforme o uso a partir de ${from}/crédito — {hours} horas de desktop na nuvem por menos que um café. Com créditos de IA inclusos.",
     "monthly": "/mês",
     "credit": "/crédito",
     "monthlyLabel": "Mensal",
     "yearlyLabel": "Anual",
     "yearlySaving": "{months} meses grátis",
-    "billedYearly": "${total} cobrados uma vez por ano",
-    "yearlyNudge": "ou ${total} por ano (${perMonth} por mês)",
-    "saveAmount": "Economize ${amount}",
+    "billedYearly": "{total} cobrados uma vez por ano",
+    "yearlyNudge": "ou {total} por ano ({perMonth} por mês)",
+    "saveAmount": "Economize {amount}",
+    "yearlyRefund": "Reembolso total em até 14 dias",
     "noCard": "Sem cartão de crédito",
     "payAsYouGoLabel": "Pague conforme o uso",
     "billingLegend": "Cobrança diária pelo uso real",
     "perDesktop": "por desktop",
+    "perDesktopTaxIncluded": "por desktop, impostos incluídos",
     "plans": {
       "free": {
         "name": "Grátis",
@@ -431,7 +433,7 @@
       },
       "paid": {
         "name": "Planos pagos",
-        "price": "a partir de ${from}",
+        "price": "a partir de {from}",
         "per": "por desktop / mês",
         "time": "Sem limite de tempo por sessão",
         "storage": "Mais armazenamento e snapshots",
@@ -489,7 +491,7 @@
       "title": "Dê ao seu agente um computador só dele",
       "description": "Inicie um desktop e instale seu agente. O plano gratuito não pede cartão de crédito.",
       "button": "Iniciar um desktop grátis",
-      "note": "Planos pagos a partir de ${from}/mês por desktop."
+      "note": "Planos pagos a partir de {from}/mês por desktop."
     },
     "worksWith": "Funciona com",
     "connect": {
@@ -1109,7 +1111,7 @@
         },
         "billing": {
           "title": "Modelos de cobrança",
-          "description": "Oferecemos três opções de cobrança para assinaturas pagas. Assinatura Mensal: Pague um valor fixo mensal com uma alocação de créditos inclusa, renovada a cada período de cobrança. Assinatura Anual: Pague doze meses adiantados por um preço reduzido. Ela é renovada todo ano até você cancelar; o cancelamento interrompe a próxima renovação e seu plano continua ativo até o fim do ano pago. Cobrança por uso (pay-as-you-go): Pague apenas pelo tempo de uso real, sem cobranças recorrentes — compre créditos conforme necessário e os créditos são deduzidos por minuto de execução da sessão. Todas as opções de cobrança incluem a alocação de créditos para uso de IA do seu plano. Em todo o Cyqle, 1 crédito equivale a 10 horas (600 minutos) de uso de desktop na taxa do plano, e o uso de IA é medido nos mesmos créditos a USD $0.20 de uso de IA por crédito. Você pode fazer upgrade, downgrade ou cancelar sua assinatura a qualquer momento pelo painel da sua conta."
+          "description": "Oferecemos três opções de cobrança para assinaturas pagas. Assinatura Mensal: Pague um valor fixo mensal com uma alocação de créditos inclusa, renovada a cada período de cobrança. Assinatura Anual: Pague doze meses adiantados por um preço reduzido. Ela é renovada todo ano até você cancelar; o cancelamento interrompe a próxima renovação e seu plano continua ativo até o fim do ano pago. Você pode pedir o reembolso total do seu primeiro pagamento anual em até 14 dias após o pagamento, escrevendo para support@cyqle.in; a assinatura então termina imediatamente. Esse reembolso é concedido uma única vez por cliente. Cobrança por uso (pay-as-you-go): Pague apenas pelo tempo de uso real, sem cobranças recorrentes — compre créditos conforme necessário e os créditos são deduzidos por minuto de execução da sessão. Todas as opções de cobrança incluem a alocação de créditos para uso de IA do seu plano. Em todo o Cyqle, 1 crédito equivale a 10 horas (600 minutos) de uso de desktop na taxa do plano, e o uso de IA é medido nos mesmos créditos a USD $0.20 de uso de IA por crédito. Você pode fazer upgrade, downgrade ou cancelar sua assinatura a qualquer momento pelo painel da sua conta."
         },
         "aiUsage": {
           "title": "Uso de IA e pacotes de créditos",
@@ -1185,7 +1187,7 @@
         "intro": "Qualquer das partes pode rescindir este contrato nas seguintes condições:",
         "byUser": {
           "title": "Rescisão por você",
-          "description": "Você pode encerrar sua conta a qualquer momento acessando as configurações da conta e selecionando a opção de encerramento. Após o encerramento, seu acesso ao Cyqle cessará imediatamente. Quaisquer créditos não utilizados ou taxas de assinatura pré-pagas não são reembolsáveis, exceto quando exigido por lei."
+          "description": "Você pode encerrar sua conta a qualquer momento acessando as configurações da conta e selecionando a opção de encerramento. Após o encerramento, seu acesso ao Cyqle cessará imediatamente. Quaisquer créditos não utilizados ou taxas de assinatura pré-pagas não são reembolsáveis, exceto pelo reembolso de 14 dias das assinaturas anuais descrito em “Modelos de cobrança” e quando exigido por lei."
         },
         "byCyqle": {
           "title": "Rescisão pela Cyqle",

@@ -4,6 +4,7 @@ import Navbar from '@/components/navbar';
 import Footer from '@/components/footer';
 import ParallaxBackground from '@/components/parallax-background';
 import PricingSection from '@/components/pricing-section';
+import { LiteNote, LitePrice } from '@/components/agents/lite-price';
 import TrackedLink from '@/components/tracked-link';
 import { Button } from '@/components/ui/button';
 import {
@@ -17,7 +18,7 @@ import SandboxDemo, { type SandboxLabels } from '@/components/agents/sandbox-dem
 import CollabDemo, { type CollabLabels } from '@/components/agents/collab-demo';
 import { AGENT_MARKS, WorksWith } from '@/components/agents/agent-marks';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { fmtPrice, getPricing } from '@/lib/pricing';
+import { getPricing } from '@/lib/pricing';
 
 const ENDPOINTS = [
   { method: 'POST', path: '/v1/sessions', key: 'boot' },
@@ -41,9 +42,8 @@ type Props = {
 
 export default async function AgentsLanding({ locale, variant }: Props) {
   const t = await getTranslations('agentsPage');
-  const tPlans = await getTranslations('pricing');
   const pricing = await getPricing();
-  const { free, lite, max } = pricing.plans;
+  const { free, max } = pricing.plans;
 
   const compareRows = t.raw('compare.rows') as Array<{
     label: string;
@@ -574,20 +574,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
               <Reveal delay={0.1} className="h-full">
                 <div className="flex h-full flex-col rounded-xl border border-dashed border-teal-400/50 bg-teal-400/[0.04] p-7">
                   <h3 className="text-lg font-semibold text-white">{t('pricing.paid.name')}</h3>
-                  <p className="mt-2 text-4xl font-bold text-white">
-                    {t('pricing.paid.price', { from: lite.monthly })}
-                    <span className="mt-1 block text-base font-normal text-gray-400">
-                      {t('pricing.paid.per')}
-                    </span>
-                  </p>
-                  {lite.yearly > 0 && (
-                    <p className="mt-3 text-sm font-medium text-green-400">
-                      {tPlans('yearlyNudge', {
-                        total: lite.yearly,
-                        perMonth: fmtPrice(lite.yearly / 12),
-                      })}
-                    </p>
-                  )}
+                  <LitePrice pricing={pricing} />
                   <ul className="mt-6 flex-1 space-y-3 text-gray-300">
                     <li className="flex gap-3">
                       <Check className="mt-1 h-4 w-4 shrink-0 text-teal-300" aria-hidden="true" />
@@ -664,7 +651,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
               </TrackedLink>
             </Button>
             <p className="mt-6 text-sm text-gray-400">
-              {t('finalCta.note', { from: lite.monthly })}
+              <LiteNote pricing={pricing} />
             </p>
           </Reveal>
         </div>

@@ -15,21 +15,23 @@
   },
   "pricing": {
     "title": "Precios que escalan contigo",
-    "descriptionMonthly": "Empieza gratis. Planes mensuales desde ${from}/mes por escritorio — con créditos de IA incluidos.",
-    "descriptionYearly": "Empieza gratis. Planes anuales desde ${from}/mes por escritorio — con créditos de IA incluidos.",
+    "descriptionMonthly": "Empieza gratis. Planes mensuales desde {from}/mes por escritorio — con créditos de IA incluidos.",
+    "descriptionYearly": "Empieza gratis. Planes anuales desde {from}/mes por escritorio — con créditos de IA incluidos.",
     "descriptionPayAsYouGo": "Empieza gratis. Paga desde ${from}/crédito — {hours} horas de escritorio cloud por menos que un café. Con créditos de IA incluidos.",
     "monthly": "/mes",
     "credit": "/crédito",
     "monthlyLabel": "Mensual",
     "yearlyLabel": "Anual",
     "yearlySaving": "{months} meses gratis",
-    "billedYearly": "${total} en un solo pago al año",
-    "yearlyNudge": "o ${total} al año (${perMonth} al mes)",
-    "saveAmount": "Ahorra ${amount}",
+    "billedYearly": "{total} en un solo pago al año",
+    "yearlyNudge": "o {total} al año ({perMonth} al mes)",
+    "saveAmount": "Ahorra {amount}",
+    "yearlyRefund": "Reembolso completo en los primeros 14 días",
     "noCard": "Sin tarjeta de crédito",
     "payAsYouGoLabel": "Pagas lo que usas",
     "billingLegend": "Se cobra a diario, solo por uso real",
     "perDesktop": "por escritorio",
+    "perDesktopTaxIncluded": "por escritorio, impuestos incluidos",
     "plans": {
       "free": {
         "name": "Gratis",
@@ -431,7 +433,7 @@
       },
       "paid": {
         "name": "Planes de pago",
-        "price": "desde ${from}",
+        "price": "desde {from}",
         "per": "por escritorio / mes",
         "time": "Sin límite de tiempo por sesión",
         "storage": "Más almacenamiento y snapshots",
@@ -489,7 +491,7 @@
       "title": "Dale a tu agente su propia computadora",
       "description": "Inicia un escritorio e instala tu agente. El nivel gratis no pide tarjeta de crédito.",
       "button": "Prueba un escritorio gratis",
-      "note": "Planes de pago desde ${from} al mes por escritorio."
+      "note": "Planes de pago desde {from} al mes por escritorio."
     },
     "worksWith": "Funciona con",
     "connect": {
@@ -1109,7 +1111,7 @@
         },
         "billing": {
           "title": "Modelos de facturación",
-          "description": "Ofrecemos tres opciones de facturación para suscripciones de pago. Suscripción Mensual: Pague un precio mensual fijo con una asignación de créditos incluida que se reinicia cada período de facturación. Suscripción Anual: Pague doce meses por adelantado a un precio reducido. Se renueva cada año hasta que la cancele; al cancelar se detiene la próxima renovación y su plan sigue activo hasta el final del año pagado. Medido (Pago por uso): Pague solo por el tiempo de uso real sin cargos recurrentes - compre créditos según sea necesario y los créditos se deducen por minuto de tiempo de sesión. Todas las opciones de facturación incluyen la asignación de créditos para uso de IA de su nivel. En todo Cyqle, 1 crédito equivale a 10 horas (600 minutos) de uso de escritorio a la tarifa del nivel, y el uso de IA se mide en los mismos créditos a razón de USD $0.20 de uso de IA por crédito. Puede actualizar, degradar o cancelar su suscripción en cualquier momento a través del panel de su cuenta."
+          "description": "Ofrecemos tres opciones de facturación para suscripciones de pago. Suscripción Mensual: Pague un precio mensual fijo con una asignación de créditos incluida que se reinicia cada período de facturación. Suscripción Anual: Pague doce meses por adelantado a un precio reducido. Se renueva cada año hasta que la cancele; al cancelar se detiene la próxima renovación y su plan sigue activo hasta el final del año pagado. Puede pedir el reembolso completo de su primer pago anual dentro de los 14 días posteriores al pago, escribiendo a support@cyqle.in; la suscripción termina entonces de inmediato. Este reembolso se ofrece una sola vez por cliente. Medido (Pago por uso): Pague solo por el tiempo de uso real sin cargos recurrentes - compre créditos según sea necesario y los créditos se deducen por minuto de tiempo de sesión. Todas las opciones de facturación incluyen la asignación de créditos para uso de IA de su nivel. En todo Cyqle, 1 crédito equivale a 10 horas (600 minutos) de uso de escritorio a la tarifa del nivel, y el uso de IA se mide en los mismos créditos a razón de USD $0.20 de uso de IA por crédito. Puede actualizar, degradar o cancelar su suscripción en cualquier momento a través del panel de su cuenta."
         },
         "aiUsage": {
           "title": "Uso de IA y Packs de Créditos",
@@ -1185,7 +1187,7 @@
         "intro": "Cualquiera de las partes puede terminar este acuerdo bajo las siguientes condiciones:",
         "byUser": {
           "title": "Terminación por usted",
-          "description": "Puede terminar su cuenta en cualquier momento accediendo a la configuración de su cuenta y seleccionando la opción de cierre de cuenta. Tras la terminación, su acceso a Cyqle cesará inmediatamente. Los créditos no utilizados o las tarifas de suscripción prepagadas no son reembolsables excepto según lo exija la ley."
+          "description": "Puede terminar su cuenta en cualquier momento accediendo a la configuración de su cuenta y seleccionando la opción de cierre de cuenta. Tras la terminación, su acceso a Cyqle cesará inmediatamente. Los créditos no utilizados o las tarifas de suscripción prepagadas no son reembolsables, salvo el reembolso de 14 días de las suscripciones anuales descrito en «Modelos de facturación» y lo que exija la ley."
         },
         "byCyqle": {
           "title": "Terminación por Cyqle",
