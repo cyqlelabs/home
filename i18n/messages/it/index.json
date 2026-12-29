@@ -16,10 +16,17 @@
   "pricing": {
     "title": "Prezzi che si adattano alla tua crescita",
     "descriptionMonthly": "Inizia gratis. Piani mensili da ${from}/mese per desktop — crediti AI inclusi.",
+    "descriptionYearly": "Inizia gratis. Piani annuali da ${from}/mese per desktop — crediti AI inclusi.",
     "descriptionPayAsYouGo": "Inizia gratis. Paghi a consumo da ${from}/credito — {hours} ore di desktop cloud per meno di un caffè. Crediti AI inclusi.",
     "monthly": "/mese",
     "credit": "/credito",
     "monthlyLabel": "Mensile",
+    "yearlyLabel": "Annuale",
+    "yearlySaving": "{months} mesi gratis",
+    "billedYearly": "${total} addebitati una volta all'anno",
+    "yearlyNudge": "o ${total} all''anno (${perMonth} al mese)",
+    "saveAmount": "Risparmi ${amount}",
+    "noCard": "Senza carta di credito",
     "payAsYouGoLabel": "A consumo",
     "billingLegend": "Addebito giornaliero in base all'uso effettivo",
     "perDesktop": "per desktop",
@@ -1030,7 +1037,7 @@
   "termsOfService": {
     "title": "Termini di servizio",
     "lastUpdated": "Ultimo aggiornamento",
-    "effectiveDate": "14 gennaio 2026",
+    "effectiveDate": "29 dicembre 2026",
     "introduction": "Benvenuto su Cyqle. I presenti Termini di Servizio regolano l'accesso alla nostra piattaforma di ambienti desktop cloud e il relativo utilizzo. Utilizzando Cyqle, l'utente accetta di essere vincolato dai presenti termini.",
     "quickSummary": {
       "title": "Sintesi rapida",
@@ -1097,13 +1104,13 @@
         },
         "billing": {
           "title": "Modelli di fatturazione",
-          "description": "Offriamo due opzioni di fatturazione per gli abbonamenti a pagamento. Abbonamento Mensile: si paga un canone mensile fisso con una dotazione di crediti inclusa che si rinnova a ogni ciclo di fatturazione. A Consumo (misurato): si paga solo il tempo di utilizzo effettivo, senza costi ricorrenti - i crediti si acquistano secondo necessità e vengono scalati per ogni minuto di esecuzione della sessione. Entrambi i modelli di fatturazione includono la dotazione di crediti per l'utilizzo dell'AI prevista dal proprio piano. In tutto Cyqle, 1 credito equivale a 10 ore (600 minuti) di utilizzo del desktop alla tariffa del piano, e l'utilizzo dell'AI si misura negli stessi crediti a USD $0.20 di utilizzo AI per credito. È possibile passare a un piano superiore o inferiore, oppure annullare l'abbonamento, in qualsiasi momento dalla dashboard del proprio account."
+          "description": "Offriamo tre opzioni di fatturazione per gli abbonamenti a pagamento. Abbonamento Mensile: si paga un canone mensile fisso con una dotazione di crediti inclusa che si rinnova a ogni ciclo di fatturazione. Abbonamento Annuale: si pagano dodici mesi in anticipo a un prezzo ridotto. Si rinnova ogni anno fino alla disdetta; la disdetta interrompe il rinnovo successivo e il piano resta attivo fino alla fine dell'anno pagato. A Consumo (misurato): si paga solo il tempo di utilizzo effettivo, senza costi ricorrenti - i crediti si acquistano secondo necessità e vengono scalati per ogni minuto di esecuzione della sessione. Tutte le opzioni di fatturazione includono la dotazione di crediti per l'utilizzo dell'AI prevista dal proprio piano. In tutto Cyqle, 1 credito equivale a 10 ore (600 minuti) di utilizzo del desktop alla tariffa del piano, e l'utilizzo dell'AI si misura negli stessi crediti a USD $0.20 di utilizzo AI per credito. È possibile passare a un piano superiore o inferiore, oppure annullare l'abbonamento, in qualsiasi momento dalla dashboard del proprio account."
         },
         "aiUsage": {
           "title": "Utilizzo dell'AI e pacchetti di crediti",
           "description": "Le funzionalità AI di Cyqle (incluso Factor, l'Agente IA interno) consumano crediti. I seguenti termini disciplinano come l'utilizzo dell'AI viene assegnato, misurato e acquistato:",
           "point1": "L'utilizzo dell'AI attinge prima alla dotazione di crediti AI inclusa nel proprio piano e poi ai pacchetti di crediti acquistati. I crediti AI inclusi si rigenerano automaticamente e non si accumulano.",
-          "point2": "Negli abbonamenti mensili, l'utilizzo dell'AI che eccede i crediti inclusi viene scalato dai crediti acquistati oppure misurato e fatturato alla tariffa di credito vigente. Negli slot a consumo (pay-as-you-go), l'utilizzo dell'AI che eccede i crediti inclusi si paga con i pacchetti di crediti acquistati; quando i crediti si esauriscono, le successive esecuzioni AI vengono rifiutate - non viene mai addebitato nulla a posteriori.",
+          "point2": "Negli abbonamenti mensili e annuali, l'utilizzo dell'AI che eccede i crediti inclusi viene scalato dai crediti acquistati oppure misurato e fatturato alla tariffa di credito vigente. Negli slot a consumo (pay-as-you-go), l'utilizzo dell'AI che eccede i crediti inclusi si paga con i pacchetti di crediti acquistati; quando i crediti si esauriscono, le successive esecuzioni AI vengono rifiutate - non viene mai addebitato nulla a posteriori.",
           "point3": "I pacchetti di crediti (Starter, Plus, Power) sono acquisti una tantum elaborati dal nostro fornitore di servizi di pagamento - non sono addebiti ricorrenti. I crediti acquistati non scadono finché l'account rimane in regola.",
           "point4": "I crediti non hanno valore in denaro, non sono trasferibili tra account e non sono rimborsabili, salvo ove richiesto dalla legge applicabile. Le quantità e le tariffe dei crediti pubblicate possono variare in modo prospettico; le modifiche non riducono mai i crediti già acquistati.",
           "point5": "Il Piano gratuito non include l'utilizzo dell'AI. Le funzionalità AI richiedono un piano a pagamento o crediti acquistati, e ogni utilizzo dell'AI è soggetto alla Politica di uso accettabile riportata di seguito."

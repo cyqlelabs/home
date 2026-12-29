@@ -24,6 +24,8 @@ const inter = localFont({
     { path: '../../public/fonts/inter-latin.woff2', weight: '100 900', style: 'normal' },
     { path: '../../public/fonts/inter-latin-ext.woff2', weight: '100 900', style: 'normal' },
   ],
+  // The files hold Latin letters only; other scripts use the reader's own sans-serif.
+  fallback: ['system-ui', 'sans-serif'],
   display: 'swap',
 });
 

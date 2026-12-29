@@ -14,7 +14,7 @@ import {
 } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { Check, Star, Users, ArrowRight, CheckCircle2, Loader2 } from 'lucide-react';
+import { Check, Users, ArrowRight, CheckCircle2, Loader2 } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import {
   Dialog,
@@ -29,7 +29,26 @@ import type { PlanData, PricingData } from '@/lib/pricing';
 
 type ProTier = 'standard' | 'turbo' | 'max';
 type PlanId = 'free' | 'lite' | 'pro';
-type PricingMode = 'monthly' | 'payAsYouGo';
+type PricingMode = 'monthly' | 'yearly' | 'payAsYouGo';
+
+// The app's name for each paid plan and billing, for the signup link.
+const APP_TIER: Record<ProTier | 'lite', string> = {
+  lite: 'lite',
+  standard: 'pro-standard',
+  turbo: 'pro-turbo',
+  max: 'pro-max',
+};
+const APP_BILLING: Record<PricingMode, string> = {
+  monthly: 'monthly',
+  yearly: 'yearly',
+  payAsYouGo: 'metered',
+};
+
+const MODE_TAB =
+  'h-full shrink-0 rounded-full px-2.5 text-xs text-gray-400 hover:text-white sm:px-5 sm:text-sm data-[state=active]:bg-[#FF7600] data-[state=active]:text-white';
+
+// $6, but $4.50.
+const fmtPrice = (n: number) => n.toFixed(Number.isInteger(n) ? 0 : 2);
 
 // Credits can be fractional (e.g. 34.5); keep the dot-decimal the rest of the
 // pricing UI uses rather than a locale-formatted number.
@@ -93,186 +112,171 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
 
   const getPrice = (plan: PlanId) => {
     const pd = planDataFor(plan);
-    if (plan === 'free') return '$0.00';
-    return pricingMode === 'monthly' ? `$${pd.monthly}` : `$${pd.creditPrice.toFixed(2)}`;
+    if (plan === 'free') return '$0';
+    if (pricingMode === 'payAsYouGo') return `$${pd.creditPrice.toFixed(2)}`;
+    return `$${fmtPrice(pricingMode === 'yearly' ? pd.yearly / 12 : pd.monthly)}`;
+  };
+
+  // Yearly shows only when every paid plan has a yearly price. The tag names the
+  // smallest saving, in whole months, that every plan gives.
+  const paidPlans = Object.values(pricing.plans).filter((p) => p.monthly > 0);
+  const sellsYearly = paidPlans.every((p) => p.yearly > 0);
+  const monthsFree = Math.floor(Math.min(...paidPlans.map((p) => 12 - p.yearly / p.monthly)));
+
+  // The app opens its plan picker on the plan chosen here, once signed up.
+  const signupHref = (plan: PlanId) => {
+    const base = 'https://app.cyqle.in/signup';
+    if (plan === 'free') return base;
+    const tier = APP_TIER[plan === 'pro' ? proTier : 'lite'];
+    return `${base}?upgrade=${tier}&billing=${APP_BILLING[pricingMode]}`;
   };
 
   return (
     <div className="container mx-auto px-4">
-      <style jsx>{`
-        @keyframes pulse-star {
-          0%,
-          100% {
-            transform: scale(1);
-            box-shadow: 0 2px 8px rgba(255, 215, 0, 0.5);
-          }
-          50% {
-            transform: scale(1.1);
-            box-shadow: 0 4px 16px rgba(255, 215, 0, 0.8);
-          }
-        }
-        @keyframes pulse-green {
-          0%,
-          100% {
-            text-shadow: 0 0 8px rgba(74, 222, 128, 0.6);
-          }
-          50% {
-            text-shadow: 0 0 16px rgba(74, 222, 128, 0.9);
-          }
-        }
-      `}</style>
       <div className="text-center mb-10">
         <h2 className="text-3xl md:text-4xl font-bold mb-4">{t('title')}</h2>
         <p className="text-xl text-gray-400 mb-8">
-          {pricingMode === 'monthly'
-            ? t('descriptionMonthly', { from: pricing.plans.lite.monthly })
-            : t('descriptionPayAsYouGo', {
-                from: pricing.plans.lite.creditPrice.toFixed(2),
-                hours: pricing.creditHours,
-              })}
+          {pricingMode === 'monthly' &&
+            t('descriptionMonthly', { from: pricing.plans.lite.monthly })}
+          {pricingMode === 'yearly' &&
+            t('descriptionYearly', { from: fmtPrice(pricing.plans.lite.yearly / 12) })}
+          {pricingMode === 'payAsYouGo' &&
+            t('descriptionPayAsYouGo', {
+              from: pricing.plans.lite.creditPrice.toFixed(2),
+              hours: pricing.creditHours,
+            })}
         </p>
 
         {/* Pricing Mode Toggle */}
-        <div className="flex justify-center mb-12">
-          <div className="relative inline-block">
-            <Tabs
-              value={pricingMode}
-              onValueChange={(v) => setPricingMode(v as PricingMode)}
-              className="w-auto"
+        <Tabs
+          value={pricingMode}
+          onValueChange={(v) => setPricingMode(v as PricingMode)}
+          className={`mb-12 ${sellsYearly ? 'mt-14' : ''}`}
+        >
+          <TabsList className="h-12 max-w-full rounded-full border border-gray-800 bg-gray-900">
+            <TabsTrigger value="monthly" className={MODE_TAB}>
+              {t('monthlyLabel')}
+            </TabsTrigger>
+            {sellsYearly && (
+              <TabsTrigger value="yearly" className={`relative ${MODE_TAB}`}>
+                {t('yearlyLabel')}
+                {monthsFree > 0 && (
+                  <span className="pointer-events-none absolute bottom-full left-1/2 mb-3 -translate-x-1/2 rounded-full bg-green-400 px-2.5 py-0.5 text-xs font-bold text-green-950 after:absolute after:left-1/2 after:top-full after:-translate-x-1/2 after:border-4 after:border-transparent after:border-t-green-400">
+                    {t('yearlySaving', { months: monthsFree })}
+                  </span>
+                )}
+              </TabsTrigger>
+            )}
+            <TabsTrigger
+              value="payAsYouGo"
+              className={`${MODE_TAB} shrink whitespace-normal leading-tight sm:whitespace-nowrap`}
             >
-              <TabsList className="bg-gray-900 border border-gray-800">
-                <TabsTrigger
-                  value="monthly"
-                  className="data-[state=active]:bg-[#FF7600] data-[state=active]:text-white text-gray-400"
-                >
-                  {t('monthlyLabel')}
-                </TabsTrigger>
-                <TabsTrigger
-                  value="payAsYouGo"
-                  className="data-[state=active]:bg-[#FF7600] data-[state=active]:text-white text-gray-400"
-                >
-                  {t('payAsYouGoLabel')}
-                </TabsTrigger>
-              </TabsList>
-            </Tabs>
-            <div
-              className="absolute -top-2 -left-2 bg-[#FFD700] rounded-full w-6 h-6 flex items-center justify-center pointer-events-none"
-              style={{
-                boxShadow: '0 2px 8px rgba(255, 215, 0, 0.5)',
-                animation: 'pulse-star 2s ease-in-out infinite',
-              }}
-            >
-              <Star className="w-4 h-4 text-[#1a1a1a] fill-[#1a1a1a]" />
-            </div>
-          </div>
-        </div>
+              {t('payAsYouGoLabel')}
+            </TabsTrigger>
+          </TabsList>
+        </Tabs>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-10">
-        {plans.map((plan) => {
-          const price = getPrice(plan);
-
-          return (
-            <Card
-              key={plan}
-              className={`bg-gray-900/50 backdrop-blur-xl border-gray-800 flex flex-col transition-all duration-300 ${
-                plan === 'lite'
-                  ? 'border-[#FF7600] shadow-lg shadow-[#FF7600]/10 scale-105 z-10'
-                  : 'hover:border-gray-700'
-              }`}
-            >
-              <CardHeader>
+      {/* Every card spans the same four rows, so prices, features and buttons line up. */}
+      <div className="grid grid-cols-1 gap-8 max-w-6xl mx-auto mb-14 md:grid-cols-3 md:gap-x-6 md:gap-y-0">
+        {plans.map((plan) => (
+          <Card
+            key={plan}
+            className={`flex flex-col rounded-2xl transition-colors duration-300 md:row-span-4 md:grid md:grid-rows-subgrid ${
+              plan === 'lite'
+                ? 'border-[#FF7600] bg-gray-900/50 bg-[radial-gradient(120%_45%_at_50%_0%,rgba(255,118,0,0.22),transparent)] shadow-[0_0_70px_-20px_rgba(255,118,0,0.55)] md:-my-4 md:py-4'
+                : 'border-gray-800 bg-gray-900/50 hover:border-gray-700'
+            }`}
+          >
+            <CardHeader>
+              <div className="flex min-h-9 flex-wrap items-center justify-between gap-x-4 gap-y-2">
                 <CardTitle className="text-2xl text-white">{t(`plans.${plan}.name`)}</CardTitle>
-                <CardDescription className="text-gray-400">
-                  {t(`plans.${plan}.description`)}
-                </CardDescription>
-              </CardHeader>
-              <CardContent className="flex-1">
-                {/* Pro Tier Selector */}
                 {plan === 'pro' && (
-                  <div className="mb-4">
-                    <Tabs
-                      value={proTier}
-                      onValueChange={(v) => setProTier(v as ProTier)}
-                      className="w-full"
-                    >
-                      <TabsList className="grid w-full grid-cols-3 bg-gray-900 border border-gray-800 h-8">
-                        {(['standard', 'turbo', 'max'] as ProTier[]).map((tierKey) => (
-                          <TabsTrigger
-                            key={tierKey}
-                            value={tierKey}
-                            className="data-[state=active]:bg-[#FF7600] data-[state=active]:text-white text-gray-400 text-xs px-2"
-                          >
-                            {t(`powerTiers.tiers.${tierKey}.name`)}
-                          </TabsTrigger>
-                        ))}
-                      </TabsList>
-                    </Tabs>
-                  </div>
+                  <Tabs value={proTier} onValueChange={(v) => setProTier(v as ProTier)}>
+                    <TabsList className="h-9 rounded-full border border-gray-800 bg-black/40">
+                      {(['standard', 'turbo', 'max'] as ProTier[]).map((tierKey) => (
+                        <TabsTrigger
+                          key={tierKey}
+                          value={tierKey}
+                          className="h-7 rounded-full px-3 text-xs text-gray-400 hover:text-white data-[state=active]:bg-white data-[state=active]:text-black"
+                        >
+                          {t(`powerTiers.tiers.${tierKey}.name`)}
+                        </TabsTrigger>
+                      ))}
+                    </TabsList>
+                  </Tabs>
                 )}
+              </div>
+              <CardDescription className="text-gray-400">
+                {t(`plans.${plan}.description`)}
+              </CardDescription>
+            </CardHeader>
 
-                <div className="mb-6">
-                  <span className="text-4xl font-bold text-white">{price}</span>
-                  {plan !== 'free' && (
-                    <>
-                      <span className="text-gray-400 ml-2">
-                        {pricingMode === 'monthly' ? t('monthly') : t('credit')}
-                      </span>
-                      {pricingMode === 'payAsYouGo' && (
-                        <div className="mt-2">
-                          <span
-                            className="text-sm text-green-400 font-semibold block"
-                            style={{
-                              animation: 'pulse-green 2s ease-in-out infinite',
-                            }}
-                          >
-                            {t('creditEqualsHours', { hours: pricing.creditHours })}
-                          </span>
-                          <span className="text-xs text-gray-500">{t('billingLegend')}</span>
-                        </div>
-                      )}
-                      {(plan === 'lite' || plan === 'pro') && pricingMode === 'monthly' && (
-                        <Badge variant="secondary" className="ml-2 text-[10px] px-1 py-0 h-5">
-                          {t('perDesktop')}
-                        </Badge>
-                      )}
-                    </>
-                  )}
-                </div>
+            <CardContent className={plan === 'free' ? '' : 'min-h-36'}>
+              <div className="flex flex-wrap items-end gap-x-3">
+                <span className="text-5xl font-bold tracking-tight tabular-nums text-white">
+                  {getPrice(plan)}
+                </span>
+                {plan !== 'free' && (
+                  <span className="pb-0.5 text-sm leading-tight text-gray-400">
+                    {pricingMode === 'yearly' && (
+                      <del className="mr-1.5 text-gray-400">${planDataFor(plan).monthly}</del>
+                    )}
+                    {pricingMode === 'payAsYouGo' ? t('credit') : t('monthly')}
+                    {pricingMode !== 'payAsYouGo' && (
+                      <span className="block">{t('perDesktop')}</span>
+                    )}
+                  </span>
+                )}
+              </div>
+              {plan === 'free' ? (
+                <p className="mt-4 text-sm text-gray-400">{t('noCard')}</p>
+              ) : (
+                <PriceNote
+                  t={t}
+                  mode={pricingMode}
+                  planData={planDataFor(plan)}
+                  creditHours={pricing.creditHours}
+                  monthsFree={monthsFree}
+                  onYearly={sellsYearly ? () => setPricingMode('yearly') : undefined}
+                />
+              )}
+            </CardContent>
 
-                <FeatureList plan={plan} t={t} planData={planDataFor(plan)} />
-              </CardContent>
-              <CardFooter>
-                <Button
-                  asChild
-                  className={`w-full ${
-                    plan === 'pro'
-                      ? 'bg-white text-black hover:bg-gray-200'
-                      : plan === 'lite'
-                        ? 'bg-[#FF7600] hover:bg-[#FF7600]/90 text-white'
-                        : 'bg-transparent border border-gray-700 text-white hover:bg-gray-800'
-                  }`}
+            <CardContent className="flex-1">
+              <FeatureList plan={plan} t={t} planData={planDataFor(plan)} />
+            </CardContent>
+
+            <CardFooter>
+              <Button
+                asChild
+                className={`h-11 w-full rounded-lg text-base ${
+                  plan === 'pro'
+                    ? 'bg-white text-black hover:bg-gray-200'
+                    : plan === 'lite'
+                      ? 'bg-[#FF7600] hover:bg-[#FF7600]/90 text-white'
+                      : 'bg-transparent border border-gray-700 text-white hover:bg-gray-800'
+                }`}
+              >
+                <a
+                  href={signupHref(plan)}
+                  onClick={(e) => {
+                    trackCTA.pricingPlan(plan, pricingMode, plan === 'pro' ? proTier : undefined);
+                    // Carry the ad's UTMs to signup, as TrackedLink does; the browser
+                    // follows the href as it stands once this handler returns.
+                    e.currentTarget.href = appendUtmParams(signupHref(plan));
+                  }}
                 >
-                  <a
-                    href="https://app.cyqle.in/signup"
-                    onClick={(e) => {
-                      trackCTA.pricingPlan(plan, pricingMode, plan === 'pro' ? proTier : undefined);
-                      // Carry the ad's UTMs to signup, as TrackedLink does; the browser
-                      // follows the href as it stands once this handler returns.
-                      e.currentTarget.href = appendUtmParams('https://app.cyqle.in/signup');
-                    }}
-                  >
-                    {t(`plans.${plan}.cta`)}
-                  </a>
-                </Button>
-              </CardFooter>
-            </Card>
-          );
-        })}
+                  {t(`plans.${plan}.cta`)}
+                </a>
+              </Button>
+            </CardFooter>
+          </Card>
+        ))}
       </div>
 
       {/* AI Credit Packs */}
-      <div className="max-w-6xl mx-auto mb-10 rounded-lg border border-gray-800 bg-gray-900/30 p-6 sm:p-8">
+      <div className="max-w-6xl mx-auto mb-10 rounded-2xl border border-gray-800 bg-gray-900/30 p-6 sm:p-8">
         <div className="text-center mb-6">
           <h3 className="text-xl font-semibold text-white mb-2">{t('creditPacks.title')}</h3>
           <p className="text-sm text-gray-400 max-w-2xl mx-auto">{t('creditPacks.description')}</p>
@@ -281,7 +285,7 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
           {pricing.creditPacks.map((pack) => (
             <div
               key={pack.id}
-              className={`relative rounded-lg border p-4 text-center ${
+              className={`relative rounded-xl border p-5 text-center ${
                 pack.highlight ? 'border-[#FF7600] bg-[#FF7600]/5' : 'border-gray-800 bg-black/30'
               }`}
             >
@@ -298,18 +302,18 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
                 {t('creditPacks.packCredits', { credits: pack.userCredits })}
               </p>
               {pack.approxTasks != null && (
-                <p className="text-xs text-gray-500">
+                <p className="text-xs text-gray-400">
                   {t('creditPacks.packTasks', { tasks: pack.approxTasks })}
                 </p>
               )}
             </div>
           ))}
         </div>
-        <p className="text-xs text-gray-500 text-center">{t('creditPacks.note')}</p>
+        <p className="text-xs text-gray-400 text-center">{t('creditPacks.note')}</p>
       </div>
 
       {/* Custom Quote CTA */}
-      <div className="max-w-6xl mx-auto mb-20 flex flex-col sm:flex-row items-center justify-between gap-6 rounded-lg border border-dashed border-gray-700 bg-gray-900/30 p-6 sm:p-8">
+      <div className="max-w-6xl mx-auto mb-20 flex flex-col sm:flex-row items-center justify-between gap-6 rounded-2xl border border-dashed border-gray-700 bg-gray-900/30 p-6 sm:p-8">
         <div className="flex items-center gap-4">
           <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#FF7600]/10">
             <Users className="h-6 w-6 text-[#FF7600]" />
@@ -417,6 +421,77 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
   );
 }
 
+// The lines under a paid plan's price. A yearly plan shows its twelve months as
+// bars, the free ones in green.
+function PriceNote({
+  t,
+  mode,
+  planData,
+  creditHours,
+  monthsFree,
+  onYearly,
+}: {
+  t: ReturnType<typeof useTranslations>;
+  mode: PricingMode;
+  planData: PlanData;
+  creditHours: number;
+  monthsFree: number;
+  onYearly?: () => void;
+}) {
+  const { monthly, yearly } = planData;
+
+  if (mode === 'payAsYouGo') {
+    return (
+      <div className="mt-4 text-sm">
+        <p className="font-semibold text-green-400">
+          {t('creditEqualsHours', { hours: creditHours })}
+        </p>
+        <p className="mt-1 text-gray-400">{t('billingLegend')}</p>
+      </div>
+    );
+  }
+
+  if (mode === 'monthly') {
+    if (!onYearly) return null;
+    return (
+      <button
+        type="button"
+        onClick={onYearly}
+        className="mt-4 text-left text-sm font-medium text-green-400 underline decoration-green-400/40 underline-offset-4 transition-colors hover:decoration-green-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-400"
+      >
+        {t('yearlyNudge', { total: yearly, perMonth: fmtPrice(yearly / 12) })}
+      </button>
+    );
+  }
+
+  return (
+    <>
+      <div className="mt-5 flex gap-1" aria-hidden="true">
+        {Array.from({ length: 12 }, (_, month) => {
+          const isFree = month >= 12 - monthsFree;
+          return (
+            <span
+              key={month}
+              className={`h-2 flex-1 rounded-full ${
+                isFree
+                  ? 'bg-green-400 fill-mode-backwards motion-safe:animate-in motion-safe:fade-in motion-safe:zoom-in-0'
+                  : 'bg-white/20'
+              }`}
+              style={isFree ? { animationDelay: `${(month - 12 + monthsFree) * 90}ms` } : undefined}
+            />
+          );
+        })}
+      </div>
+      <div className="mt-3 flex flex-wrap justify-between gap-x-3 gap-y-1 text-sm">
+        <span className="text-gray-300">{t('billedYearly', { total: yearly })}</span>
+        <span className="font-semibold text-green-400">
+          {t('saveAmount', { amount: monthly * 12 - yearly })}
+        </span>
+      </div>
+    </>
+  );
+}
+
 function FeatureList({
   plan,
   t,
@@ -460,13 +535,15 @@ function FeatureList({
 
         if (feature === 'aiAgent' && hasCredits) {
           return (
-            <li key={feature} className="flex items-center gap-2 text-gray-300">
-              <Check className={checkClass} />
-              <span>{content}</span>
-              <CreditBadge
-                label={t(`plans.${plan}.features.aiCredits`, bag)}
-                tip={t('aiCreditsTooltip')}
-              />
+            <li key={feature} className="flex items-start gap-3 text-gray-300">
+              <Check className={`mt-1 ${checkClass}`} />
+              <div className="relative flex flex-1 flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                <span>{content}</span>
+                <CreditBadge
+                  label={t(`plans.${plan}.features.aiCredits`, bag)}
+                  tip={t('aiCreditsTooltip')}
+                />
+              </div>
             </li>
           );
         }
@@ -508,7 +585,7 @@ function CreditBadge({ label, tip }: { label: string; tip: string }) {
   return (
     <span
       ref={ref}
-      className="relative ml-auto inline-flex"
+      className="inline-flex"
       onMouseEnter={() => setOpen(true)}
       onMouseLeave={() => setOpen(false)}
     >
@@ -525,10 +602,9 @@ function CreditBadge({ label, tip }: { label: string; tip: string }) {
       {open && (
         <span
           role="tooltip"
-          className="absolute bottom-full right-0 z-50 mb-2 w-56 rounded-md border border-gray-700 bg-gray-950 px-3 py-2 text-left text-xs font-normal leading-relaxed text-gray-200 shadow-lg"
+          className="absolute inset-x-0 bottom-full z-50 mb-2 rounded-md border border-gray-700 bg-gray-950 px-3 py-2 text-left text-xs font-normal leading-relaxed text-gray-200 shadow-lg"
         >
           {tip}
-          <span className="absolute right-4 top-full h-2 w-2 -translate-y-1/2 rotate-45 border-b border-r border-gray-700 bg-gray-950" />
         </span>
       )}
     </span>

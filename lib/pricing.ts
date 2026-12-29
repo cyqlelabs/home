@@ -21,6 +21,7 @@ const TIER_TO_PLAN: Record<string, PlanKey> = {
 
 export interface PlanData {
   monthly: number; // USD / month
+  yearly: number; // USD / year, 0 => not sold yearly
   creditPrice: number; // USD / credit (pay-as-you-go)
   vcpu: number;
   ramGB: number;
@@ -54,6 +55,7 @@ export const FALLBACK_PRICING: PricingData = {
   plans: {
     free: {
       monthly: 0,
+      yearly: 0,
       creditPrice: 0,
       vcpu: 1,
       ramGB: 2,
@@ -69,6 +71,7 @@ export const FALLBACK_PRICING: PricingData = {
     },
     lite: {
       monthly: 6,
+      yearly: 54,
       creditPrice: 0.2,
       vcpu: 1,
       ramGB: 2,
@@ -84,6 +87,7 @@ export const FALLBACK_PRICING: PricingData = {
     },
     standard: {
       monthly: 12,
+      yearly: 108,
       creditPrice: 0.4,
       vcpu: 2,
       ramGB: 4,
@@ -99,6 +103,7 @@ export const FALLBACK_PRICING: PricingData = {
     },
     turbo: {
       monthly: 23,
+      yearly: 207,
       creditPrice: 0.77,
       vcpu: 4,
       ramGB: 8,
@@ -114,6 +119,7 @@ export const FALLBACK_PRICING: PricingData = {
     },
     max: {
       monthly: 45,
+      yearly: 405,
       creditPrice: 1.51,
       vcpu: 8,
       ramGB: 16,
@@ -138,7 +144,7 @@ export const FALLBACK_PRICING: PricingData = {
 
 interface RawTier {
   id: string;
-  pricing?: { monthly?: number; creditMinutes?: number; creditPrice?: number };
+  pricing?: { monthly?: number; yearly?: number; creditMinutes?: number; creditPrice?: number };
   limits?: {
     monthlyMinutes?: number;
     maxStorageGB?: number;
@@ -173,6 +179,7 @@ function mapTier(tier: RawTier, centsPerCredit: number, fallback: PlanData): Pla
   const llmMonthlyCents = l.llmMonthlyCostCents ?? 0;
   return {
     monthly: p.monthly ?? 0,
+    yearly: p.yearly ?? 0,
     creditPrice: p.creditPrice ?? 0,
     vcpu: l.vcpu ?? 0,
     ramGB: l.memoryGB ?? 0,

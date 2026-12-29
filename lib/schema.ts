@@ -55,7 +55,7 @@ export const softwareApplicationSchema: WithContext<SoftwareApplication> = {
     price: '0',
     priceCurrency: 'USD',
     availability: 'https://schema.org/InStock',
-    description: 'Free plan available; paid plans billed monthly or by usage',
+    description: 'Free plan available; paid plans billed monthly, yearly or by usage',
   },
   featureList: [
     'Real-Time Collaboration',

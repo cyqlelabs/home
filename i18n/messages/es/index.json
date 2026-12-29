@@ -16,10 +16,17 @@
   "pricing": {
     "title": "Precios que escalan contigo",
     "descriptionMonthly": "Empieza gratis. Planes mensuales desde ${from}/mes por escritorio — con créditos de IA incluidos.",
+    "descriptionYearly": "Empieza gratis. Planes anuales desde ${from}/mes por escritorio — con créditos de IA incluidos.",
     "descriptionPayAsYouGo": "Empieza gratis. Paga desde ${from}/crédito — {hours} horas de escritorio cloud por menos que un café. Con créditos de IA incluidos.",
     "monthly": "/mes",
     "credit": "/crédito",
     "monthlyLabel": "Mensual",
+    "yearlyLabel": "Anual",
+    "yearlySaving": "{months} meses gratis",
+    "billedYearly": "${total} en un solo pago al año",
+    "yearlyNudge": "o ${total} al año (${perMonth} al mes)",
+    "saveAmount": "Ahorra ${amount}",
+    "noCard": "Sin tarjeta de crédito",
     "payAsYouGoLabel": "Pagas lo que usas",
     "billingLegend": "Se cobra a diario, solo por uso real",
     "perDesktop": "por escritorio",
@@ -1030,7 +1037,7 @@
   "termsOfService": {
     "title": "Términos del Servicio",
     "lastUpdated": "Última actualización",
-    "effectiveDate": "14 de enero de 2026",
+    "effectiveDate": "29 de diciembre de 2026",
     "introduction": "Bienvenido a Cyqle. Estos Términos del Servicio rigen su acceso y uso de nuestra plataforma de entornos de escritorio en la nube. Al usar Cyqle, usted acepta estar sujeto a estos términos.",
     "quickSummary": {
       "title": "Resumen rápido",
@@ -1097,13 +1104,13 @@
         },
         "billing": {
           "title": "Modelos de facturación",
-          "description": "Ofrecemos dos opciones de facturación para suscripciones de pago. Suscripción Mensual: Pague un precio mensual fijo con una asignación de créditos incluida que se reinicia cada período de facturación. Medido (Pago por uso): Pague solo por el tiempo de uso real sin cargos recurrentes - compre créditos según sea necesario y los créditos se deducen por minuto de tiempo de sesión. Ambos modelos de facturación incluyen la asignación de créditos para uso de IA de su nivel. En todo Cyqle, 1 crédito equivale a 10 horas (600 minutos) de uso de escritorio a la tarifa del nivel, y el uso de IA se mide en los mismos créditos a razón de USD $0.20 de uso de IA por crédito. Puede actualizar, degradar o cancelar su suscripción en cualquier momento a través del panel de su cuenta."
+          "description": "Ofrecemos tres opciones de facturación para suscripciones de pago. Suscripción Mensual: Pague un precio mensual fijo con una asignación de créditos incluida que se reinicia cada período de facturación. Suscripción Anual: Pague doce meses por adelantado a un precio reducido. Se renueva cada año hasta que la cancele; al cancelar se detiene la próxima renovación y su plan sigue activo hasta el final del año pagado. Medido (Pago por uso): Pague solo por el tiempo de uso real sin cargos recurrentes - compre créditos según sea necesario y los créditos se deducen por minuto de tiempo de sesión. Todas las opciones de facturación incluyen la asignación de créditos para uso de IA de su nivel. En todo Cyqle, 1 crédito equivale a 10 horas (600 minutos) de uso de escritorio a la tarifa del nivel, y el uso de IA se mide en los mismos créditos a razón de USD $0.20 de uso de IA por crédito. Puede actualizar, degradar o cancelar su suscripción en cualquier momento a través del panel de su cuenta."
         },
         "aiUsage": {
           "title": "Uso de IA y Packs de Créditos",
           "description": "Las funciones de IA de Cyqle (incluido Factor, el Agente de IA propio) consumen créditos. Los siguientes términos rigen cómo se asigna, mide y compra el uso de IA:",
           "point1": "El uso de IA se descuenta primero de la asignación de créditos de IA incluida en su plan y luego de los packs de créditos comprados. Los créditos de IA incluidos se reponen automáticamente y no se acumulan.",
-          "point2": "En las suscripciones mensuales, el uso de IA que exceda sus créditos incluidos se descuenta de los créditos comprados o se mide y factura a la tarifa de crédito vigente. En los slots medidos (pago por uso), el uso de IA que exceda los créditos incluidos se paga con packs de créditos comprados; cuando no quedan créditos, las siguientes ejecuciones de IA se rechazan - nunca se le factura a posteriori.",
+          "point2": "En las suscripciones mensuales y anuales, el uso de IA que exceda sus créditos incluidos se descuenta de los créditos comprados o se mide y factura a la tarifa de crédito vigente. En los slots medidos (pago por uso), el uso de IA que exceda los créditos incluidos se paga con packs de créditos comprados; cuando no quedan créditos, las siguientes ejecuciones de IA se rechazan - nunca se le factura a posteriori.",
           "point3": "Los packs de créditos (Starter, Plus, Power) son compras únicas procesadas por nuestro proveedor de pagos - no son cargos recurrentes. Los créditos comprados no caducan mientras su cuenta permanezca al día.",
           "point4": "Los créditos no tienen valor en efectivo, no son transferibles entre cuentas y no son reembolsables salvo que la ley aplicable lo exija. Las cantidades y tarifas de créditos publicadas pueden cambiar de forma prospectiva; los cambios nunca reducen los créditos que usted ya haya comprado.",
           "point5": "El nivel Gratis no incluye uso de IA. Las funciones de IA requieren un plan de pago o créditos comprados, y todo uso de IA está sujeto a la Política de Uso Aceptable a continuación."

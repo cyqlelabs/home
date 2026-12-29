@@ -16,10 +16,17 @@
   "pricing": {
     "title": "Preços que acompanham o seu crescimento",
     "descriptionMonthly": "Comece grátis. Planos mensais a partir de ${from}/mês por desktop — com créditos de IA inclusos.",
+    "descriptionYearly": "Comece grátis. Planos anuais a partir de ${from}/mês por desktop — com créditos de IA inclusos.",
     "descriptionPayAsYouGo": "Comece grátis. Pague conforme o uso a partir de ${from}/crédito — {hours} horas de desktop na nuvem por menos que um café. Com créditos de IA inclusos.",
     "monthly": "/mês",
     "credit": "/crédito",
     "monthlyLabel": "Mensal",
+    "yearlyLabel": "Anual",
+    "yearlySaving": "{months} meses grátis",
+    "billedYearly": "${total} cobrados uma vez por ano",
+    "yearlyNudge": "ou ${total} por ano (${perMonth} por mês)",
+    "saveAmount": "Economize ${amount}",
+    "noCard": "Sem cartão de crédito",
     "payAsYouGoLabel": "Pague conforme o uso",
     "billingLegend": "Cobrança diária pelo uso real",
     "perDesktop": "por desktop",
@@ -1030,7 +1037,7 @@
   "termsOfService": {
     "title": "Termos de Serviço",
     "lastUpdated": "Última atualização",
-    "effectiveDate": "14 de janeiro de 2026",
+    "effectiveDate": "29 de dezembro de 2026",
     "introduction": "Bem-vindo ao Cyqle. Estes Termos de Serviço regem o seu acesso e uso da nossa plataforma de ambientes de desktop na nuvem. Ao usar o Cyqle, você concorda em se vincular a estes termos.",
     "quickSummary": {
       "title": "Resumo rápido",
@@ -1097,13 +1104,13 @@
         },
         "billing": {
           "title": "Modelos de cobrança",
-          "description": "Oferecemos duas opções de cobrança para assinaturas pagas. Assinatura Mensal: Pague um valor fixo mensal com uma alocação de créditos inclusa, renovada a cada período de cobrança. Cobrança por uso (pay-as-you-go): Pague apenas pelo tempo de uso real, sem cobranças recorrentes — compre créditos conforme necessário e os créditos são deduzidos por minuto de execução da sessão. Ambos os modelos de cobrança incluem a alocação de créditos para uso de IA do seu plano. Em todo o Cyqle, 1 crédito equivale a 10 horas (600 minutos) de uso de desktop na taxa do plano, e o uso de IA é medido nos mesmos créditos a USD $0.20 de uso de IA por crédito. Você pode fazer upgrade, downgrade ou cancelar sua assinatura a qualquer momento pelo painel da sua conta."
+          "description": "Oferecemos três opções de cobrança para assinaturas pagas. Assinatura Mensal: Pague um valor fixo mensal com uma alocação de créditos inclusa, renovada a cada período de cobrança. Assinatura Anual: Pague doze meses adiantados por um preço reduzido. Ela é renovada todo ano até você cancelar; o cancelamento interrompe a próxima renovação e seu plano continua ativo até o fim do ano pago. Cobrança por uso (pay-as-you-go): Pague apenas pelo tempo de uso real, sem cobranças recorrentes — compre créditos conforme necessário e os créditos são deduzidos por minuto de execução da sessão. Todas as opções de cobrança incluem a alocação de créditos para uso de IA do seu plano. Em todo o Cyqle, 1 crédito equivale a 10 horas (600 minutos) de uso de desktop na taxa do plano, e o uso de IA é medido nos mesmos créditos a USD $0.20 de uso de IA por crédito. Você pode fazer upgrade, downgrade ou cancelar sua assinatura a qualquer momento pelo painel da sua conta."
         },
         "aiUsage": {
           "title": "Uso de IA e pacotes de créditos",
           "description": "Os recursos de IA do Cyqle (incluindo o Factor, o Agente de IA próprio) consomem créditos. Os termos a seguir regem como o uso de IA é alocado, medido e comprado:",
           "point1": "O uso de IA consome primeiro a alocação de créditos de IA inclusa no seu plano e depois os pacotes de créditos comprados. Os créditos de IA inclusos são repostos automaticamente e não são cumulativos.",
-          "point2": "Em assinaturas mensais, o uso de IA que exceder seus créditos inclusos é deduzido dos créditos comprados ou medido e cobrado na taxa de crédito vigente. Em slots com cobrança por uso (pay-as-you-go), o uso de IA que exceder os créditos inclusos é pago com pacotes de créditos comprados; quando não restam créditos, novas execuções de IA são recusadas — você nunca é cobrado retroativamente.",
+          "point2": "Em assinaturas mensais e anuais, o uso de IA que exceder seus créditos inclusos é deduzido dos créditos comprados ou medido e cobrado na taxa de crédito vigente. Em slots com cobrança por uso (pay-as-you-go), o uso de IA que exceder os créditos inclusos é pago com pacotes de créditos comprados; quando não restam créditos, novas execuções de IA são recusadas — você nunca é cobrado retroativamente.",
           "point3": "Os pacotes de créditos (Starter, Plus, Power) são compras únicas processadas pelo nosso provedor de pagamentos — não são cobranças recorrentes. Os créditos comprados não expiram enquanto sua conta permanecer em situação regular.",
           "point4": "Os créditos não têm valor em dinheiro, não são transferíveis entre contas e não são reembolsáveis, exceto quando exigido pela legislação aplicável. As quantidades e taxas de créditos publicadas podem mudar prospectivamente; as mudanças nunca reduzem os créditos que você já comprou.",
           "point5": "O Plano Grátis não inclui uso de IA. Os recursos de IA exigem um plano pago ou créditos comprados, e todo uso de IA está sujeito à Política de Uso Aceitável abaixo."

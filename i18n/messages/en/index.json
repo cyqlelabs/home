@@ -16,10 +16,17 @@
   "pricing": {
     "title": "Pricing That Scales With You",
     "descriptionMonthly": "Start free. Monthly plans from ${from}/month per desktop — AI credits included.",
+    "descriptionYearly": "Start free. Yearly plans from ${from}/month per desktop — AI credits included.",
     "descriptionPayAsYouGo": "Start free. Pay as you go from ${from}/credit — {hours} hours of cloud desktop for less than a coffee. AI credits included.",
     "monthly": "/month",
     "credit": "/credit",
     "monthlyLabel": "Monthly",
+    "yearlyLabel": "Yearly",
+    "yearlySaving": "{months} months free",
+    "billedYearly": "${total} billed once a year",
+    "yearlyNudge": "or ${total} a year (${perMonth} a month)",
+    "saveAmount": "Save ${amount}",
+    "noCard": "No credit card",
     "payAsYouGoLabel": "Pay as You Go",
     "billingLegend": "Billed daily for actual usage",
     "perDesktop": "per desktop",
@@ -1030,7 +1037,7 @@
   "termsOfService": {
     "title": "Terms of Service",
     "lastUpdated": "Last Updated",
-    "effectiveDate": "January 14, 2026",
+    "effectiveDate": "December 29, 2026",
     "introduction": "Welcome to Cyqle. These Terms of Service govern your access to and use of our cloud desktop environment platform. By using Cyqle, you agree to be bound by these terms.",
     "quickSummary": {
       "title": "Quick Summary",
@@ -1097,13 +1104,13 @@
         },
         "billing": {
           "title": "Billing Models",
-          "description": "We offer two billing options for paid subscriptions. Monthly Subscription: Pay a fixed monthly price with an included credit allocation that resets each billing period. Metered (Pay-as-you-go): Pay only for actual usage time with no recurring charges - buy credits as needed and credits are deducted per minute of session runtime. Both billing models include your tier's allocation of credits for AI usage. Across Cyqle, 1 credit equals 10 hours (600 minutes) of desktop usage at the tier rate, and AI usage is measured in the same credits at USD $0.20 of AI usage per credit. You may upgrade, downgrade, or cancel your subscription at any time through your account dashboard."
+          "description": "We offer three billing options for paid subscriptions. Monthly Subscription: Pay a fixed monthly price with an included credit allocation that resets each billing period. Yearly Subscription: Pay for twelve months in advance at a reduced price. It renews every year until you cancel; cancelling stops the next renewal, and your plan stays active until the end of the year you paid for. Metered (Pay-as-you-go): Pay only for actual usage time with no recurring charges - buy credits as needed and credits are deducted per minute of session runtime. All billing options include your tier's allocation of credits for AI usage. Across Cyqle, 1 credit equals 10 hours (600 minutes) of desktop usage at the tier rate, and AI usage is measured in the same credits at USD $0.20 of AI usage per credit. You may upgrade, downgrade, or cancel your subscription at any time through your account dashboard."
         },
         "aiUsage": {
           "title": "AI Usage & Credit Packs",
           "description": "Cyqle's AI features (including Factor, the In-House AI Agent) consume credits. The following terms govern how AI usage is allocated, metered, and purchased:",
           "point1": "AI usage draws first on the AI credit allocation included with your plan, then on purchased credit packs. Included AI credits replenish automatically and do not roll over.",
-          "point2": "On monthly subscriptions, AI usage beyond your included credits is drawn from purchased credits or metered and billed at the prevailing credit rate. On metered (pay-as-you-go) slots, AI usage beyond the included credits is paid from purchased credit packs; when no credits remain, further AI runs are declined - you are never billed after the fact.",
+          "point2": "On monthly and yearly subscriptions, AI usage beyond your included credits is drawn from purchased credits or metered and billed at the prevailing credit rate. On metered (pay-as-you-go) slots, AI usage beyond the included credits is paid from purchased credit packs; when no credits remain, further AI runs are declined - you are never billed after the fact.",
           "point3": "Credit packs (Starter, Plus, Power) are one-time purchases processed by our payment provider - they are not recurring charges. Purchased credits do not expire while your account remains in good standing.",
           "point4": "Credits have no cash value, are not transferable between accounts, and are non-refundable except as required by applicable law. Published credit amounts and rates may change prospectively; changes never reduce credits you have already purchased.",
           "point5": "The Free tier does not include AI usage. AI features require a paid plan or purchased credits, and all AI usage is subject to the Acceptable Use Policy below."
