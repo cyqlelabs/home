@@ -31,6 +31,19 @@ type ProTier = 'standard' | 'turbo' | 'max';
 type PlanId = 'free' | 'lite' | 'pro';
 type PricingMode = 'monthly' | 'yearly' | 'payAsYouGo';
 
+const PLAIN_CARD = 'border-gray-800 hover:border-gray-700';
+const PLAN_STYLE: Record<PlanId, { card: string; button: string }> = {
+  free: {
+    card: PLAIN_CARD,
+    button: 'bg-transparent border border-gray-700 text-white hover:bg-gray-800',
+  },
+  lite: {
+    card: 'border-[#FF7600] bg-[radial-gradient(120%_45%_at_50%_0%,rgba(255,118,0,0.22),transparent)] shadow-[0_0_70px_-20px_rgba(255,118,0,0.55)] md:-my-4 md:py-4',
+    button: 'bg-[#FF7600] hover:bg-[#FF7600]/90 text-white',
+  },
+  pro: { card: PLAIN_CARD, button: 'bg-white text-black hover:bg-gray-200' },
+};
+
 // The app's name for each paid plan and billing, for the signup link.
 const APP_TIER: Record<ProTier | 'lite', string> = {
   lite: 'lite',
@@ -44,8 +57,12 @@ const APP_BILLING: Record<PricingMode, string> = {
   payAsYouGo: 'metered',
 };
 
+// Reaches past the button's edges, to 44px, so it is easy to tap.
+const TAP_AREA = 'relative after:absolute after:inset-x-0';
+
 const MODE_TAB =
-  'h-full shrink-0 rounded-full px-2.5 text-xs text-gray-400 hover:text-white sm:px-5 sm:text-sm data-[state=active]:bg-[#FF7600] data-[state=active]:text-white';
+  TAP_AREA +
+  ' after:-inset-y-1 h-full shrink-0 rounded-full px-2.5 text-xs text-gray-400 hover:text-white sm:px-5 sm:text-sm data-[state=active]:bg-[#FF7600] data-[state=active]:text-white';
 
 // Credits can be fractional (e.g. 34.5); keep the dot-decimal the rest of the
 // pricing UI uses rather than a locale-formatted number.
@@ -55,6 +72,7 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
   const t = useTranslations('pricing');
   const [proTier, setProTier] = useState<ProTier>('standard');
   const [pricingMode, setPricingMode] = useState<PricingMode>('monthly');
+  const yearlyTab = useRef<HTMLButtonElement>(null);
   const [quoteOpen, setQuoteOpen] = useState(false);
   const [quoteEmail, setQuoteEmail] = useState('');
   const [quoteSeats, setQuoteSeats] = useState('');
@@ -107,18 +125,17 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
   const planDataFor = (plan: PlanId): PlanData =>
     plan === 'pro' ? pricing.plans[proTier] : pricing.plans[plan];
 
-  const getPrice = (plan: PlanId) => {
-    const pd = planDataFor(plan);
-    if (plan === 'free') return '$0';
-    if (pricingMode === 'payAsYouGo') return `$${pd.creditPrice.toFixed(2)}`;
-    return `$${fmtPrice(pricingMode === 'yearly' ? pd.yearly / 12 : pd.monthly)}`;
-  };
-
   // Yearly shows only when every paid plan has a yearly price. The tag names the
   // smallest saving, in whole months, that every plan gives.
   const paidPlans = Object.values(pricing.plans).filter((p) => p.monthly > 0);
   const sellsYearly = paidPlans.every((p) => p.yearly > 0);
   const monthsFree = Math.floor(Math.min(...paidPlans.map((p) => 12 - p.yearly / p.monthly)));
+
+  // The link that calls this disappears with it, so focus moves to the tab.
+  const showYearly = () => {
+    setPricingMode('yearly');
+    yearlyTab.current?.focus({ preventScroll: true });
+  };
 
   // The app opens its plan picker on the plan chosen here, once signed up.
   const signupHref = (plan: PlanId) => {
@@ -155,7 +172,7 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
               {t('monthlyLabel')}
             </TabsTrigger>
             {sellsYearly && (
-              <TabsTrigger value="yearly" className={`relative ${MODE_TAB}`}>
+              <TabsTrigger value="yearly" ref={yearlyTab} className={MODE_TAB}>
                 {t('yearlyLabel')}
                 {monthsFree > 0 && (
                   <span className="pointer-events-none absolute bottom-full left-1/2 mb-3 -translate-x-1/2 rounded-full bg-green-400 px-2.5 py-0.5 text-xs font-bold text-green-950 after:absolute after:left-1/2 after:top-full after:-translate-x-1/2 after:border-4 after:border-transparent after:border-t-green-400">
@@ -179,11 +196,7 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
         {plans.map((plan) => (
           <Card
             key={plan}
-            className={`flex flex-col rounded-2xl transition-colors duration-300 md:row-span-4 md:grid md:grid-rows-subgrid ${
-              plan === 'lite'
-                ? 'border-[#FF7600] bg-gray-900/50 bg-[radial-gradient(120%_45%_at_50%_0%,rgba(255,118,0,0.22),transparent)] shadow-[0_0_70px_-20px_rgba(255,118,0,0.55)] md:-my-4 md:py-4'
-                : 'border-gray-800 bg-gray-900/50 hover:border-gray-700'
-            }`}
+            className={`flex flex-col rounded-2xl bg-gray-900/50 transition-colors duration-300 md:row-span-4 md:grid md:grid-rows-subgrid ${PLAN_STYLE[plan].card}`}
           >
             <CardHeader>
               <div className="flex min-h-9 flex-wrap items-center justify-between gap-x-4 gap-y-2">
@@ -195,7 +208,7 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
                         <TabsTrigger
                           key={tierKey}
                           value={tierKey}
-                          className="h-7 rounded-full px-3 text-xs text-gray-400 hover:text-white data-[state=active]:bg-white data-[state=active]:text-black"
+                          className={`${TAP_AREA} after:-inset-y-2 h-7 rounded-full px-3 text-xs text-gray-400 hover:text-white data-[state=active]:bg-white data-[state=active]:text-black`}
                         >
                           {t(`powerTiers.tiers.${tierKey}.name`)}
                         </TabsTrigger>
@@ -209,36 +222,23 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
               </CardDescription>
             </CardHeader>
 
-            <CardContent className={plan === 'free' ? '' : 'min-h-36'}>
-              <div className="flex flex-wrap items-end gap-x-3">
-                <span className="text-5xl font-bold tracking-tight tabular-nums text-white">
-                  {getPrice(plan)}
-                </span>
-                {plan !== 'free' && (
-                  <span className="pb-0.5 text-sm leading-tight text-gray-400">
-                    {pricingMode === 'yearly' && (
-                      <del className="mr-1.5 text-gray-400">${planDataFor(plan).monthly}</del>
-                    )}
-                    {pricingMode === 'payAsYouGo' ? t('credit') : t('monthly')}
-                    {pricingMode !== 'payAsYouGo' && (
-                      <span className="block">{t('perDesktop')}</span>
-                    )}
-                  </span>
-                )}
-              </div>
-              {plan === 'free' ? (
+            {plan === 'free' ? (
+              <CardContent>
+                <span className={PRICE}>$0</span>
                 <p className="mt-4 text-sm text-gray-400">{t('noCard')}</p>
-              ) : (
-                <PriceNote
+              </CardContent>
+            ) : (
+              <CardContent className="min-h-36">
+                <PaidPrice
                   t={t}
                   mode={pricingMode}
                   planData={planDataFor(plan)}
                   creditHours={pricing.creditHours}
                   monthsFree={monthsFree}
-                  onYearly={sellsYearly ? () => setPricingMode('yearly') : undefined}
+                  onYearly={sellsYearly ? showYearly : undefined}
                 />
-              )}
-            </CardContent>
+              </CardContent>
+            )}
 
             <CardContent className="flex-1">
               <FeatureList plan={plan} t={t} planData={planDataFor(plan)} />
@@ -247,13 +247,7 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
             <CardFooter>
               <Button
                 asChild
-                className={`h-11 w-full rounded-lg text-base ${
-                  plan === 'pro'
-                    ? 'bg-white text-black hover:bg-gray-200'
-                    : plan === 'lite'
-                      ? 'bg-[#FF7600] hover:bg-[#FF7600]/90 text-white'
-                      : 'bg-transparent border border-gray-700 text-white hover:bg-gray-800'
-                }`}
+                className={`h-11 w-full rounded-lg text-base ${PLAN_STYLE[plan].button}`}
               >
                 <a
                   href={signupHref(plan)}
@@ -418,23 +412,49 @@ export default function PricingSection({ pricing }: { pricing: PricingData }) {
   );
 }
 
-// The lines under a paid plan's price. A yearly plan shows its twelve months as
-// bars, the free ones in green.
-function PriceNote({
-  t,
-  mode,
-  planData,
-  creditHours,
-  monthsFree,
-  onYearly,
-}: {
+type PaidPriceProps = {
   t: ReturnType<typeof useTranslations>;
   mode: PricingMode;
   planData: PlanData;
   creditHours: number;
   monthsFree: number;
   onYearly?: () => void;
-}) {
+};
+
+const PRICE = 'text-5xl font-bold tracking-tight tabular-nums text-white';
+
+function PaidPrice(props: PaidPriceProps) {
+  const { t, mode, planData } = props;
+  const price = {
+    monthly: fmtPrice(planData.monthly),
+    yearly: fmtPrice(planData.yearly / 12),
+    payAsYouGo: planData.creditPrice.toFixed(2),
+  }[mode];
+
+  return (
+    <>
+      <div className="flex flex-wrap items-end gap-x-3">
+        <span className={PRICE}>${price}</span>
+        <span className="pb-0.5 text-sm leading-tight text-gray-400">
+          {mode === 'yearly' && <del className="mr-1.5">${fmtPrice(planData.monthly)}</del>}
+          {mode === 'payAsYouGo' ? (
+            t('credit')
+          ) : (
+            <>
+              {t('monthly')}
+              <span className="block">{t('perDesktop')}</span>
+            </>
+          )}
+        </span>
+      </div>
+      <PriceNote {...props} />
+    </>
+  );
+}
+
+// The lines under a paid plan's price. A yearly plan shows its twelve months as
+// bars, the free ones in green.
+function PriceNote({ t, mode, planData, creditHours, monthsFree, onYearly }: PaidPriceProps) {
   const { monthly, yearly } = planData;
 
   if (mode === 'payAsYouGo') {
@@ -454,7 +474,7 @@ function PriceNote({
       <button
         type="button"
         onClick={onYearly}
-        className="mt-4 text-left text-sm font-medium text-green-400 underline decoration-green-400/40 underline-offset-4 transition-colors hover:decoration-green-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-400"
+        className="mt-1 py-3 text-left text-sm font-medium text-green-400 underline decoration-green-400/40 underline-offset-4 transition-colors hover:decoration-green-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-400"
       >
         {t('yearlyNudge', { total: yearly, perMonth: fmtPrice(yearly / 12) })}
       </button>
@@ -482,7 +502,7 @@ function PriceNote({
       <div className="mt-3 flex flex-wrap justify-between gap-x-3 gap-y-1 text-sm">
         <span className="text-gray-300">{t('billedYearly', { total: yearly })}</span>
         <span className="font-semibold text-green-400">
-          {t('saveAmount', { amount: monthly * 12 - yearly })}
+          {t('saveAmount', { amount: fmtPrice(monthly * 12 - yearly) })}
         </span>
       </div>
     </>
