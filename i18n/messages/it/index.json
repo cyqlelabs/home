@@ -39,7 +39,7 @@
         "features": {
           "time": "{hours} ore al mese",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Download fino a {mbps} Mbps",
+          "bandwidth": "Download fino a {gbps} Gbps",
           "persistence": "File conservati durante la sospensione",
           "api": "Accesso API",
           "snapshots": "Snapshot pubblici"
@@ -52,7 +52,7 @@
         "features": {
           "time": "Tempo di sessione illimitato",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Download fino a {mbps} Mbps",
+          "bandwidth": "Download fino a {gbps} Gbps",
           "persistence": "{gb} GB di persistenza",
           "snapshots": "Creazione di snapshot",
           "api": "Accesso API",
@@ -67,7 +67,7 @@
         "features": {
           "time": "Tempo di sessione illimitato",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Download fino a {mbps} Mbps",
+          "bandwidth": "Download fino a {gbps} Gbps",
           "persistence": "{gb} GB di persistenza",
           "snapshots": "Creazione di snapshot",
           "api": "Accesso API",
@@ -467,7 +467,7 @@
         },
         {
           "q": "A che velocità il mio agente può scaricare pacchetti e repository?",
-          "a": "Alla velocità di download del tuo piano, indicata in ogni piano. L'installazione di pacchetti, la clonazione di repository e il download di file arrivano fino a quella velocità. Ogni desktop conserva una parte della connessione per sé, quindi un download pesante sul desktop di un'altra persona non può consumare la tua."
+          "a": "Fino a 1 Gbps con tutti i piani, anche quello gratuito. Vale per installare pacchetti, clonare repository e scaricare file. Le installazioni pesanti dipendono anche dal processore, quindi i piani con più vCPU possono finirle prima. Ogni desktop conserva una parte della connessione per sé, quindi un download pesante sul desktop di un'altra persona non può consumare la tua."
         },
         {
           "q": "Quanto costa?",

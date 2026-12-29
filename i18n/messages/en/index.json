@@ -39,7 +39,7 @@
         "features": {
           "time": "{hours} Hours a Month",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Downloads up to {mbps} Mbps",
+          "bandwidth": "Downloads up to {gbps} Gbps",
           "persistence": "Files Kept While It Sleeps",
           "api": "API Access",
           "snapshots": "Public Snapshots"
@@ -52,7 +52,7 @@
         "features": {
           "time": "Unlimited Session Time",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Downloads up to {mbps} Mbps",
+          "bandwidth": "Downloads up to {gbps} Gbps",
           "persistence": "{gb} GB persistence",
           "snapshots": "Snapshot Creation",
           "api": "API Access",
@@ -67,7 +67,7 @@
         "features": {
           "time": "Unlimited Session Time",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Downloads up to {mbps} Mbps",
+          "bandwidth": "Downloads up to {gbps} Gbps",
           "persistence": "{gb} GB persistence",
           "snapshots": "Snapshot Creation",
           "api": "API Access",
@@ -467,7 +467,7 @@
         },
         {
           "q": "How fast can my agent download packages and repositories?",
-          "a": "At your plan's download speed, shown on each plan. Package installs, repository clones and file downloads all run at up to that speed. Every desktop keeps a share of the connection for itself, so a big download on someone else's desktop can't use up yours."
+          "a": "Up to 1 Gbps on every plan, including Free. That covers package installs, repository clones and file downloads. Large installs also depend on the processor, so plans with more vCPUs can finish them sooner. Every desktop keeps a share of the connection for itself, so a big download on someone else's desktop can't use up yours."
         },
         {
           "q": "What does it cost?",

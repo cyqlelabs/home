@@ -39,7 +39,7 @@
         "features": {
           "time": "{hours} horas por mês",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Downloads de até {mbps} Mbps",
+          "bandwidth": "Downloads de até {gbps} Gbps",
           "persistence": "Arquivos mantidos em repouso",
           "api": "Acesso à API",
           "snapshots": "Snapshots públicos"
@@ -52,7 +52,7 @@
         "features": {
           "time": "Tempo de sessão ilimitado",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Downloads de até {mbps} Mbps",
+          "bandwidth": "Downloads de até {gbps} Gbps",
           "persistence": "{gb} GB de persistência",
           "snapshots": "Criação de snapshots",
           "api": "Acesso à API",
@@ -67,7 +67,7 @@
         "features": {
           "time": "Tempo de sessão ilimitado",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Downloads de até {mbps} Mbps",
+          "bandwidth": "Downloads de até {gbps} Gbps",
           "persistence": "{gb} GB de persistência",
           "snapshots": "Criação de snapshots",
           "api": "Acesso à API",
@@ -467,7 +467,7 @@
         },
         {
           "q": "A que velocidade meu agente pode baixar pacotes e repositórios?",
-          "a": "Na velocidade de download do seu plano, indicada em cada plano. Instalar pacotes, clonar repositórios e baixar arquivos chegam até essa velocidade. Cada desktop mantém uma parte da conexão só para si, então um download grande no desktop de outra pessoa não consome a sua."
+          "a": "Até 1 Gbps em todos os planos, inclusive no gratuito. Isso vale para instalar pacotes, clonar repositórios e baixar arquivos. Instalações grandes também dependem do processador, então planos com mais vCPUs podem terminá-las antes. Cada desktop mantém uma parte da conexão só para si, então um download grande no desktop de outra pessoa não consome a sua."
         },
         {
           "q": "Quanto custa?",

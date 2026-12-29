@@ -39,7 +39,7 @@
         "features": {
           "time": "每月 {hours} 小时",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "下载最高 {mbps} Mbps",
+          "bandwidth": "下载最高 {gbps} Gbps",
           "persistence": "休眠期间保留文件",
           "api": "API 访问权限",
           "snapshots": "公共快照"
@@ -52,7 +52,7 @@
         "features": {
           "time": "会话时长不限",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "下载最高 {mbps} Mbps",
+          "bandwidth": "下载最高 {gbps} Gbps",
           "persistence": "{gb} GB 持久化存储",
           "snapshots": "支持创建快照",
           "api": "API 访问权限",
@@ -67,7 +67,7 @@
         "features": {
           "time": "会话时长不限",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "下载最高 {mbps} Mbps",
+          "bandwidth": "下载最高 {gbps} Gbps",
           "persistence": "{gb} GB 持久化存储",
           "snapshots": "支持创建快照",
           "api": "API 访问权限",
@@ -467,7 +467,7 @@
         },
         {
           "q": "我的智能体下载软件包和代码仓库的速度有多快？",
-          "a": "以你套餐的下载速度为上限，每个套餐中都有标明。安装软件包、克隆代码仓库和下载文件都可以达到这一速度。每台桌面都保留自己的一份带宽，因此别人桌面上的大型下载不会占用你的那一份。"
+          "a": "所有套餐（包括免费版）最高都是 1 Gbps，适用于安装软件包、克隆代码仓库和下载文件。大型安装还取决于处理器，因此 vCPU 更多的套餐可能更快完成。每台桌面都保留自己的一份带宽，因此别人桌面上的大型下载不会占用你的那一份。"
         },
         {
           "q": "价格如何？",

@@ -39,7 +39,7 @@
         "features": {
           "time": "{hours} horas al mes",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Descargas de hasta {mbps} Mbps",
+          "bandwidth": "Descargas de hasta {gbps} Gbps",
           "persistence": "Tus archivos quedan guardados",
           "api": "Acceso a la API",
           "snapshots": "Snapshots públicos"
@@ -52,7 +52,7 @@
         "features": {
           "time": "Sesiones ilimitadas",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Descargas de hasta {mbps} Mbps",
+          "bandwidth": "Descargas de hasta {gbps} Gbps",
           "persistence": "{gb} GB para guardar",
           "snapshots": "Creación de snapshots",
           "api": "Acceso a la API",
@@ -67,7 +67,7 @@
         "features": {
           "time": "Sesiones ilimitadas",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Descargas de hasta {mbps} Mbps",
+          "bandwidth": "Descargas de hasta {gbps} Gbps",
           "persistence": "{gb} GB para guardar",
           "snapshots": "Creación de snapshots",
           "api": "Acceso a la API",
@@ -467,7 +467,7 @@
         },
         {
           "q": "¿A qué velocidad puede descargar paquetes y repositorios mi agente?",
-          "a": "A la velocidad de descarga de tu plan, que aparece en cada plan. Instalar paquetes, clonar repositorios y descargar archivos alcanzan hasta esa velocidad. Cada escritorio conserva una parte de la conexión para sí mismo, así que una descarga grande en el escritorio de otra persona no puede dejarte sin la tuya."
+          "a": "Hasta 1 Gbps en todos los planes, incluido el gratis. Eso vale para instalar paquetes, clonar repositorios y descargar archivos. Las instalaciones grandes también dependen del procesador, así que los planes con más vCPU pueden terminarlas antes. Cada escritorio conserva una parte de la conexión para sí mismo, así que una descarga grande en el escritorio de otra persona no puede dejarte sin la tuya."
         },
         {
           "q": "¿Cuánto cuesta?",

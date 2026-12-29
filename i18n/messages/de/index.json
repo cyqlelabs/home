@@ -39,7 +39,7 @@
         "features": {
           "time": "{hours} Stunden pro Monat",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Downloads mit bis zu {mbps} Mbit/s",
+          "bandwidth": "Downloads mit bis zu {gbps} Gbit/s",
           "persistence": "Dateien bleiben im Ruhezustand erhalten",
           "api": "API-Zugriff",
           "snapshots": "Öffentliche Snapshots"
@@ -52,7 +52,7 @@
         "features": {
           "time": "Unbegrenzte Session-Zeit",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Downloads mit bis zu {mbps} Mbit/s",
+          "bandwidth": "Downloads mit bis zu {gbps} Gbit/s",
           "persistence": "{gb} GB Persistenz",
           "snapshots": "Snapshot-Erstellung",
           "api": "API-Zugriff",
@@ -67,7 +67,7 @@
         "features": {
           "time": "Unbegrenzte Session-Zeit",
           "specs": "{vcpu} vCPU / {ram} GB RAM",
-          "bandwidth": "Downloads mit bis zu {mbps} Mbit/s",
+          "bandwidth": "Downloads mit bis zu {gbps} Gbit/s",
           "persistence": "{gb} GB Persistenz",
           "snapshots": "Snapshot-Erstellung",
           "api": "API-Zugriff",
@@ -467,7 +467,7 @@
         },
         {
           "q": "Wie schnell kann mein Agent Pakete und Repositorys herunterladen?",
-          "a": "Mit der Download-Geschwindigkeit deines Tarifs, die bei jedem Tarif steht. Paketinstallationen, Repository-Klone und Datei-Downloads laufen mit bis zu dieser Geschwindigkeit. Jeder Desktop behält einen eigenen Anteil an der Verbindung, daher kann ein großer Download auf einem fremden Desktop deinen nicht aufbrauchen."
+          "a": "Mit bis zu 1 Gbit/s in jedem Tarif, auch im kostenlosen. Das gilt für Paketinstallationen, Repository-Klone und Datei-Downloads. Große Installationen hängen auch vom Prozessor ab, daher können Tarife mit mehr vCPUs schneller fertig sein. Jeder Desktop behält einen eigenen Anteil an der Verbindung, daher kann ein großer Download auf einem fremden Desktop deinen nicht aufbrauchen."
         },
         {
           "q": "Was kostet das?",

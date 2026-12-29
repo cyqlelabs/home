@@ -554,7 +554,7 @@ function FeatureList({
     hours: planData.monthlyMinutes / 60,
     vcpu: planData.vcpu,
     ram: planData.ramGB,
-    mbps: planData.bandwidthMbps,
+    gbps: planData.bandwidthMbps / 1000,
     gb: planData.storageGB,
     credits: fmtCredits(planData.aiCreditsPerMonth),
   };

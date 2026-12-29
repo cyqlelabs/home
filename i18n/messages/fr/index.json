@@ -39,7 +39,7 @@
         "features": {
           "time": "{hours} heures par mois",
           "specs": "{vcpu} vCPU / {ram} Go de RAM",
-          "bandwidth": "Téléchargements jusqu'à {mbps} Mb/s",
+          "bandwidth": "Téléchargements jusqu'à {gbps} Gb/s",
           "persistence": "Fichiers conservés pendant la veille",
           "api": "Accès API",
           "snapshots": "Snapshots publics"
@@ -52,7 +52,7 @@
         "features": {
           "time": "Durée de session illimitée",
           "specs": "{vcpu} vCPU / {ram} Go de RAM",
-          "bandwidth": "Téléchargements jusqu'à {mbps} Mb/s",
+          "bandwidth": "Téléchargements jusqu'à {gbps} Gb/s",
           "persistence": "{gb} Go de persistance",
           "snapshots": "Création de snapshots",
           "api": "Accès API",
@@ -67,7 +67,7 @@
         "features": {
           "time": "Durée de session illimitée",
           "specs": "{vcpu} vCPU / {ram} Go de RAM",
-          "bandwidth": "Téléchargements jusqu'à {mbps} Mb/s",
+          "bandwidth": "Téléchargements jusqu'à {gbps} Gb/s",
           "persistence": "{gb} Go de persistance",
           "snapshots": "Création de snapshots",
           "api": "Accès API",
@@ -467,7 +467,7 @@
         },
         {
           "q": "À quelle vitesse mon agent peut-il télécharger des paquets et des dépôts ?",
-          "a": "À la vitesse de téléchargement de votre formule, indiquée sur chaque formule. L'installation de paquets, le clonage de dépôts et le téléchargement de fichiers atteignent jusqu'à cette vitesse. Chaque bureau garde une part de la connexion pour lui, donc un gros téléchargement sur le bureau d'une autre personne ne peut pas épuiser la vôtre."
+          "a": "Jusqu'à 1 Gb/s sur toutes les formules, y compris la gratuite. Cela vaut pour l'installation de paquets, le clonage de dépôts et le téléchargement de fichiers. Les grosses installations dépendent aussi du processeur : les formules avec plus de vCPU peuvent les terminer plus vite. Chaque bureau garde une part de la connexion pour lui, donc un gros téléchargement sur le bureau d'une autre personne ne peut pas épuiser la vôtre."
         },
         {
           "q": "Combien ça coûte ?",
