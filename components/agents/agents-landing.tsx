@@ -17,7 +17,7 @@ import SandboxDemo, { type SandboxLabels } from '@/components/agents/sandbox-dem
 import CollabDemo, { type CollabLabels } from '@/components/agents/collab-demo';
 import { AGENT_MARKS, WorksWith } from '@/components/agents/agent-marks';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { getPricing } from '@/lib/pricing';
+import { fmtPrice, getPricing } from '@/lib/pricing';
 
 const ENDPOINTS = [
   { method: 'POST', path: '/v1/sessions', key: 'boot' },
@@ -41,6 +41,7 @@ type Props = {
 
 export default async function AgentsLanding({ locale, variant }: Props) {
   const t = await getTranslations('agentsPage');
+  const tPlans = await getTranslations('pricing');
   const pricing = await getPricing();
   const { free, lite, max } = pricing.plans;
 
@@ -547,8 +548,8 @@ export default async function AgentsLanding({ locale, variant }: Props) {
                       <Check className="mt-1 h-4 w-4 shrink-0 text-teal-300" aria-hidden="true" />
                       {t('pricing.free.api')}
                     </li>
-                    <li className="flex gap-3 text-gray-400">
-                      <Minus className="mt-1 h-4 w-4 shrink-0" aria-hidden="true" />
+                    <li className="flex gap-3">
+                      <Check className="mt-1 h-4 w-4 shrink-0 text-teal-300" aria-hidden="true" />
                       {t('pricing.free.fresh')}
                     </li>
                     <li className="flex gap-3 text-gray-400">
@@ -579,6 +580,14 @@ export default async function AgentsLanding({ locale, variant }: Props) {
                       {t('pricing.paid.per')}
                     </span>
                   </p>
+                  {lite.yearly > 0 && (
+                    <p className="mt-3 text-sm font-medium text-green-400">
+                      {tPlans('yearlyNudge', {
+                        total: lite.yearly,
+                        perMonth: fmtPrice(lite.yearly / 12),
+                      })}
+                    </p>
+                  )}
                   <ul className="mt-6 flex-1 space-y-3 text-gray-300">
                     <li className="flex gap-3">
                       <Check className="mt-1 h-4 w-4 shrink-0 text-teal-300" aria-hidden="true" />

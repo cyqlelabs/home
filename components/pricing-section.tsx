@@ -25,7 +25,7 @@ import {
 } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import type { PlanData, PricingData } from '@/lib/pricing';
+import { fmtPrice, type PlanData, type PricingData } from '@/lib/pricing';
 
 type ProTier = 'standard' | 'turbo' | 'max';
 type PlanId = 'free' | 'lite' | 'pro';
@@ -46,9 +46,6 @@ const APP_BILLING: Record<PricingMode, string> = {
 
 const MODE_TAB =
   'h-full shrink-0 rounded-full px-2.5 text-xs text-gray-400 hover:text-white sm:px-5 sm:text-sm data-[state=active]:bg-[#FF7600] data-[state=active]:text-white';
-
-// $6, but $4.50.
-const fmtPrice = (n: number) => n.toFixed(Number.isInteger(n) ? 0 : 2);
 
 // Credits can be fractional (e.g. 34.5); keep the dot-decimal the rest of the
 // pricing UI uses rather than a locale-formatted number.

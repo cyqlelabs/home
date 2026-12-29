@@ -50,6 +50,9 @@ export interface PricingData {
   creditHours: number; // desktop hours per credit (creditMinutes / 60)
 }
 
+// $6, but $4.50.
+export const fmtPrice = (n: number) => n.toFixed(Number.isInteger(n) ? 0 : 2);
+
 // Baked from the platform config; used verbatim only if the endpoint fails.
 export const FALLBACK_PRICING: PricingData = {
   plans: {
