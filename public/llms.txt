@@ -12,5 +12,6 @@
 ## Product
 
 - [Agents](https://cyqle.in/en/agents): a sandbox desktop for your own AI agents
+- [Linux machine API](https://cyqle.in/en/linux-api): start a Linux machine from your own code, run commands on it and delete it; includes Python, Node.js, curl and n8n samples and a cost calculator
 - [Factor](https://cyqle.in/en/factor): Cyqle's built-in agent
 - [Pricing](https://cyqle.in/en#pricing)

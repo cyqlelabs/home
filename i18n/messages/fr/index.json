@@ -483,6 +483,134 @@
       "otherAgents": "Un autre agent ? Cyqle lui fournit un prompt avec le même accès."
     }
   },
+  "linuxApiPage": {
+    "metaTitle": "API de machines Linux : démarrer, exécuter, supprimer | Cyqle",
+    "metaDescription": "Démarrez une machine Linux cloud depuis votre code, exécutez n'importe quelle commande en root, lisez la sortie et supprimez-la. 5 heures gratuites par mois, puis à l'heure.",
+    "docs": "Documentation de l'API",
+    "hero": {
+      "title": "Une machine Linux que votre code démarre, utilise et supprime",
+      "subtitle": "Appelez l'API, exécutez n'importe quelle commande, lisez la sortie. Pour les tâches que votre plateforme ne peut pas exécuter et le code que votre IA vient d'écrire.",
+      "cta": "Obtenir votre clé API",
+      "note": "{hours} heures gratuites par mois, sans carte. Ensuite {hourly} l'heure, comptée à la minute."
+    },
+    "run": {
+      "tabs": "Exemples de code",
+      "copy": "Copier le code",
+      "copied": "Copié",
+      "copyWorkflow": "Copier le workflow",
+      "n8nHint": "Copiez le workflow et collez-le dans votre éditeur n8n. Mettez votre clé et votre commande dans le nœud Settings.",
+      "replay": "Relancer",
+      "start": "Démarrer",
+      "run": "Exécuter",
+      "delete": "Supprimer",
+      "starting": "La machine démarre",
+      "running": "La commande s'exécute",
+      "deleted": "La machine est supprimée",
+      "billed": "Supprimée. Une minute sur la plus petite machine coûte {cost}."
+    },
+    "places": {
+      "title": "Quand votre plateforme ne peut pas exécuter la commande",
+      "items": [
+        {
+          "where": "n8n Cloud",
+          "limit": "Le nœud qui exécute des commandes n'y est pas disponible.",
+          "answer": "Appelez Cyqle depuis un nœud HTTP Request et récupérez la sortie."
+        },
+        {
+          "where": "Cloudflare Workers",
+          "limit": "Un Worker ne peut pas lancer un autre programme.",
+          "answer": "Envoyez une requête et confiez cette partie à une vraie machine Linux."
+        },
+        {
+          "where": "Votre propre serveur",
+          "limit": "Une tâche lourde ralentit tout le reste.",
+          "answer": "Exécutez-la sur une machine qui ne fait rien d'autre."
+        },
+        {
+          "where": "Le code écrit par votre IA",
+          "limit": "Vous n'avez pas relu chaque ligne avant de le lancer.",
+          "answer": "S'il casse quelque chose, supprimez la machine et démarrez-en une neuve."
+        }
+      ],
+      "trademarks": "n8n et Cloudflare sont des marques de leurs propriétaires. Cyqle ne leur est pas affilié."
+    },
+    "cost": {
+      "title": "Ce que coûteraient vos tâches",
+      "intro": "Réglez les curseurs sur vos propres chiffres. Les {hours} premières heures de chaque mois sont gratuites sur la plus petite machine. Les prix sont en dollars américains.",
+      "labels": {
+        "size": "Taille de la machine",
+        "sizeOption": "{vcpu} CPU, {ram} Go",
+        "jobs": "Tâches par jour",
+        "minutes": "Minutes par tâche",
+        "hours": "{hours} heures par mois avec {vcpu} CPU et {ram} Go",
+        "perMonth": "par mois",
+        "free": "Cela tient dans les {freeHours} heures gratuites. Aucune carte n'est nécessaire.",
+        "metered": "Paiement à l'heure : {hourly} l'heure. Vous ne payez rien aujourd'hui et votre carte est débitée une fois par mois pour les heures utilisées.",
+        "monthly": "Le forfait mensuel coûte {price} par machine, sans frais horaires. Ici, il revient moins cher que le paiement à l'heure.",
+        "machines": "Il vous faut {count} machines en parallèle, avec un forfait chacune.",
+        "ctaFree": "Obtenir votre clé API",
+        "ctaMetered": "Commencer à l'heure",
+        "ctaMonthly": "Choisir le forfait mensuel"
+      }
+    },
+    "machine": {
+      "title": "Ce que contient la machine",
+      "installed": {
+        "title": "Prête à l'emploi",
+        "text": "Python 3, Node.js, Git, un compilateur C, curl, jq et ImageMagick sont déjà installés."
+      },
+      "root": {
+        "title": "Accès root",
+        "text": "Installez avec apt ou npm tout ce dont la tâche a besoin."
+      },
+      "size": {
+        "title": "La taille qu'il vous faut",
+        "text": "De 1 CPU et 2 Go de mémoire à {vcpu} CPU et {ram} Go, avec des téléchargements jusqu'à {gbps} Gbit/s."
+      },
+      "time": {
+        "title": "Tâches courtes et longues",
+        "text": "Attendez la sortie d'une commande jusqu'à 5 minutes, ou lancez-en une plus longue en arrière-plan et revenez la consulter."
+      },
+      "screen": {
+        "title": "Un écran et un navigateur",
+        "text": "Faites des captures, cliquez et tapez via l'API, ou ouvrez la machine et regardez."
+      },
+      "saved": {
+        "title": "Des fichiers à conserver",
+        "text": "Mettez une machine en pause pour garder ses fichiers, jusqu'à 14 jours avec l'offre gratuite. Le temps de pause n'est pas facturé. Si vous la supprimez, ils disparaissent."
+      }
+    },
+    "faq": {
+      "title": "Avant de commencer",
+      "parallel": {
+        "q": "Puis-je utiliser plusieurs machines à la fois ?",
+        "a": "Chaque forfait fait tourner une machine à la fois. Vous pouvez lui envoyer de nombreuses commandes, ou ajouter un second forfait pour avoir deux machines en parallèle."
+      },
+      "crash": {
+        "q": "Et si mon code s'arrête avant de supprimer la machine ?",
+        "a": "Une machine gratuite se met en veille après 15 minutes sans activité. Une machine payante continue de tourner, et d'être facturée, jusqu'à ce que vous la supprimiez ou la mettiez en pause. Les exemples de cette page la suppriment même si la tâche échoue."
+      },
+      "billing": {
+        "q": "Comment fonctionne le paiement à l'heure ?",
+        "a": "Vous ne payez rien à l'inscription. Votre carte est débitée une fois par mois pour le temps d'utilisation de vos machines, compté à la minute, à partir de {hourly} l'heure."
+      },
+      "speed": {
+        "q": "Combien de temps une machine met-elle à démarrer ?",
+        "a": "En général moins de 30 secondes. Pour de nombreuses tâches courtes, démarrez une seule machine et envoyez-lui toutes les commandes."
+      },
+      "agent": {
+        "q": "Mon agent IA peut-il l'utiliser sans mon code ?",
+        "a": "Oui. Claude Code, Codex, Gemini CLI et d'autres agents se connectent à Cyqle et utilisent la machine directement. Vous apportez votre agent et son abonnement IA."
+      },
+      "need": {
+        "q": "Que faut-il pour s'inscrire ?",
+        "a": "Une adresse e-mail que vous pouvez vérifier. Les heures gratuites ne demandent pas de carte."
+      }
+    },
+    "final": {
+      "title": "Exécutez votre première commande sur une machine que vous pouvez supprimer"
+    }
+  },
   "footer": {
     "description": "L'ordinateur dans le cloud de votre agent IA. Regardez-le travailler et prenez la main quand il bloque.",
     "product": {

@@ -240,48 +240,51 @@ function mapTier(tier: RawTier, centsPerCredit: number, fallback: PlanData): Pla
   };
 }
 
+/** The platform's current prices. Throws when it can't be reached. */
+export async function fetchPricing(): Promise<PricingData> {
+  const res = await fetch(PUBLIC_TIERS_URL, { next: { revalidate: 300 } });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const json = await res.json();
+  const data = json?.data;
+  const rawTiers: RawTier[] = data?.tiers ?? [];
+  if (!rawTiers.length) throw new Error('no tiers');
+
+  const centsPerCredit = data?.parity?.centsPerCredit ?? 20;
+
+  const plans = { ...FALLBACK_PRICING.plans };
+  for (const tier of rawTiers) {
+    const key = TIER_TO_PLAN[tier.id];
+    if (key) plans[key] = mapTier(tier, centsPerCredit, plans[key]);
+  }
+
+  const rawPacks: RawPack[] = data?.creditPacks ?? [];
+  const creditPacks: CreditPack[] = rawPacks.length
+    ? rawPacks.map((pack) => ({
+        id: pack.id,
+        priceUSD: pack.priceUSD ?? 0,
+        userCredits: centsPerCredit > 0 ? Math.round((pack.creditsCents ?? 0) / centsPerCredit) : 0,
+        approxTasks: pack.approxTasks ?? null,
+        highlight: !!pack.highlight,
+      }))
+    : FALLBACK_PRICING.creditPacks;
+
+  // creditMinutes is uniform across tiers; read it off the first that has one.
+  const creditMinutes = rawTiers.find((t) => t.pricing?.creditMinutes)?.pricing?.creditMinutes;
+
+  return {
+    plans,
+    creditPacks,
+    creditHours: creditMinutes ? creditMinutes / 60 : FALLBACK_PRICING.creditHours,
+  };
+}
+
 /**
- * Fetch the canonical pricing from the platform. Server-side only; cached with
- * ISR so admin edits (re-polled into the endpoint) propagate without a redeploy.
- * Falls back to shipped defaults if the endpoint is unavailable.
+ * The prices for a page, read when the site is built. Falls back to shipped
+ * defaults if the platform is unavailable.
  */
 export async function getPricing(): Promise<PricingData> {
   try {
-    const res = await fetch(PUBLIC_TIERS_URL, { next: { revalidate: 300 } });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const json = await res.json();
-    const data = json?.data;
-    const rawTiers: RawTier[] = data?.tiers ?? [];
-    if (!rawTiers.length) throw new Error('no tiers');
-
-    const centsPerCredit = data?.parity?.centsPerCredit ?? 20;
-
-    const plans = { ...FALLBACK_PRICING.plans };
-    for (const tier of rawTiers) {
-      const key = TIER_TO_PLAN[tier.id];
-      if (key) plans[key] = mapTier(tier, centsPerCredit, plans[key]);
-    }
-
-    const rawPacks: RawPack[] = data?.creditPacks ?? [];
-    const creditPacks: CreditPack[] = rawPacks.length
-      ? rawPacks.map((pack) => ({
-          id: pack.id,
-          priceUSD: pack.priceUSD ?? 0,
-          userCredits:
-            centsPerCredit > 0 ? Math.round((pack.creditsCents ?? 0) / centsPerCredit) : 0,
-          approxTasks: pack.approxTasks ?? null,
-          highlight: !!pack.highlight,
-        }))
-      : FALLBACK_PRICING.creditPacks;
-
-    // creditMinutes is uniform across tiers; read it off the first that has one.
-    const creditMinutes = rawTiers.find((t) => t.pricing?.creditMinutes)?.pricing?.creditMinutes;
-
-    return {
-      plans,
-      creditPacks,
-      creditHours: creditMinutes ? creditMinutes / 60 : FALLBACK_PRICING.creditHours,
-    };
+    return await fetchPricing();
   } catch {
     return FALLBACK_PRICING;
   }

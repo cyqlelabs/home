@@ -483,6 +483,134 @@
       "otherAgents": "用的是其他智能体？Cyqle 会提供具有相同权限的提示词。"
     }
   },
+  "linuxApiPage": {
+    "metaTitle": "Linux 机器 API：启动、运行、删除 | Cyqle",
+    "metaDescription": "用代码启动一台云端 Linux 机器，以 root 身份运行任意命令，读取输出，然后删除。每月 5 小时免费，之后按小时付费。",
+    "docs": "API 文档",
+    "hero": {
+      "title": "一台由你的代码启动、使用和删除的 Linux 机器",
+      "subtitle": "调用 API，运行任意命令，读取输出。适合你的平台无法运行的任务，以及 AI 刚写好的代码。",
+      "cta": "获取 API 密钥",
+      "note": "每月免费 {hours} 小时，无需绑卡。之后每小时 {hourly}，按分钟计算。"
+    },
+    "run": {
+      "tabs": "代码示例",
+      "copy": "复制代码",
+      "copied": "已复制",
+      "copyWorkflow": "复制工作流",
+      "n8nHint": "复制工作流并粘贴到你的 n8n 画布，然后在 Settings 节点中填入密钥和命令。",
+      "replay": "再运行一次",
+      "start": "启动",
+      "run": "运行",
+      "delete": "删除",
+      "starting": "机器正在启动",
+      "running": "命令正在运行",
+      "deleted": "机器已删除",
+      "billed": "已删除。最小的机器每分钟费用为 {cost}。"
+    },
+    "places": {
+      "title": "当你的平台无法运行这条命令",
+      "items": [
+        {
+          "where": "n8n Cloud",
+          "limit": "那里没有可以运行命令的节点。",
+          "answer": "用 HTTP Request 节点调用 Cyqle，拿回输出。"
+        },
+        {
+          "where": "Cloudflare Workers",
+          "limit": "Worker 无法启动其他程序。",
+          "answer": "发送一个请求，把这部分交给一台完整的 Linux 机器。"
+        },
+        {
+          "where": "你自己的服务器",
+          "limit": "繁重的任务会拖慢其他一切。",
+          "answer": "在一台只做这件事的机器上运行。"
+        },
+        {
+          "where": "AI 写的代码",
+          "limit": "运行前你并没有读过每一行。",
+          "answer": "如果它弄坏了什么，删除机器，再启动一台干净的。"
+        }
+      ],
+      "trademarks": "n8n 和 Cloudflare 是其各自所有者的商标。Cyqle 与它们没有关联。"
+    },
+    "cost": {
+      "title": "你的任务要花多少钱",
+      "intro": "把滑块调到你自己的数字。最小的机器每月前 {hours} 小时免费。价格以美元计。",
+      "labels": {
+        "size": "机器配置",
+        "sizeOption": "{vcpu} CPU，{ram} GB",
+        "jobs": "每天任务数",
+        "minutes": "每个任务的分钟数",
+        "hours": "每月 {hours} 小时，{vcpu} CPU 和 {ram} GB",
+        "perMonth": "每月",
+        "free": "在 {freeHours} 小时免费额度之内，无需绑卡。",
+        "metered": "按小时付费：每小时 {hourly}。今天无需付款，每月按实际使用的小时数从你的卡中扣款一次。",
+        "monthly": "包月套餐每台机器 {price}，不再按小时收费，因此这里比按小时付费更便宜。",
+        "machines": "你需要 {count} 台机器同时运行，每台一个套餐。",
+        "ctaFree": "获取 API 密钥",
+        "ctaMetered": "开始按小时付费",
+        "ctaMonthly": "选择包月套餐"
+      }
+    },
+    "machine": {
+      "title": "机器上有什么",
+      "installed": {
+        "title": "开箱即用",
+        "text": "已安装 Python 3、Node.js、Git、C 编译器、curl、jq 和 ImageMagick。"
+      },
+      "root": {
+        "title": "root 权限",
+        "text": "任务需要的其他软件可以用 apt 或 npm 安装。"
+      },
+      "size": {
+        "title": "你需要的配置",
+        "text": "从 1 CPU、2 GB 内存到 {vcpu} CPU、{ram} GB，下载速度最高 {gbps} Gbps。"
+      },
+      "time": {
+        "title": "短任务和长任务",
+        "text": "命令输出最多可等待 5 分钟；更长的任务可以在后台启动，稍后再查看。"
+      },
+      "screen": {
+        "title": "屏幕和浏览器",
+        "text": "通过 API 截图、点击和输入，或者打开机器直接观看。"
+      },
+      "saved": {
+        "title": "可以保留的文件",
+        "text": "暂停机器即可保留文件，免费套餐最长 14 天。暂停期间不计费。删除机器后文件也会消失。"
+      }
+    },
+    "faq": {
+      "title": "开始之前",
+      "parallel": {
+        "q": "可以同时运行多台机器吗？",
+        "a": "每个套餐同一时间运行一台机器。你可以向它发送多条命令，也可以再加一个套餐，让两台机器同时运行。"
+      },
+      "crash": {
+        "q": "如果我的代码在删除机器之前就停止了呢？",
+        "a": "免费机器在 15 分钟没有活动后会休眠。付费机器会继续运行并计费，直到你删除或暂停它。本页的示例即使任务失败也会删除机器。"
+      },
+      "billing": {
+        "q": "按小时付费是怎么算的？",
+        "a": "注册时无需付款。每月按机器的运行时间从你的卡中扣款一次，按分钟计算，每小时 {hourly} 起。"
+      },
+      "speed": {
+        "q": "启动一台机器要多久？",
+        "a": "通常不到 30 秒。如果有很多短任务，启动一台机器，把所有命令都发给它。"
+      },
+      "agent": {
+        "q": "我的 AI 智能体可以不经过我的代码直接使用吗？",
+        "a": "可以。Claude Code、Codex、Gemini CLI 等智能体可以连接 Cyqle 并直接使用机器。智能体及其 AI 套餐由你自备。"
+      },
+      "need": {
+        "q": "注册需要什么？",
+        "a": "一个可以验证的邮箱。使用免费时长无需绑卡。"
+      }
+    },
+    "final": {
+      "title": "在一台可以删除的机器上运行你的第一条命令"
+    }
+  },
   "footer": {
     "description": "你的 AI 智能体专属的云端电脑。看着它工作，卡住时由你接手。",
     "product": {

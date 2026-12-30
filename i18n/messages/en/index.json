@@ -483,6 +483,134 @@
       "otherAgents": "Another agent? Cyqle gives it a prompt with the same access."
     }
   },
+  "linuxApiPage": {
+    "metaTitle": "Linux Machine API: Start, Run a Command, Delete | Cyqle",
+    "metaDescription": "Start a cloud Linux machine from your code, run any command as root, read the output and delete it. 5 free hours a month, then pay by the hour.",
+    "docs": "API docs",
+    "hero": {
+      "title": "A Linux machine your code can start, use and delete",
+      "subtitle": "Call the API, run any command, read the output. Use it for the jobs your platform can't run and the code your AI just wrote.",
+      "cta": "Get your API key",
+      "note": "{hours} free hours every month, no card. Then {hourly} an hour, counted by the minute."
+    },
+    "run": {
+      "tabs": "Code samples",
+      "copy": "Copy code",
+      "copied": "Copied",
+      "copyWorkflow": "Copy workflow",
+      "n8nHint": "Copy the workflow and paste it on your n8n canvas. Put your key and your command in the Settings node.",
+      "replay": "Run again",
+      "start": "Start",
+      "run": "Run",
+      "delete": "Delete",
+      "starting": "The machine is starting",
+      "running": "The command is running",
+      "deleted": "The machine is deleted",
+      "billed": "Deleted. One minute on the smallest machine costs {cost}."
+    },
+    "places": {
+      "title": "When your platform can't run the command",
+      "items": [
+        {
+          "where": "n8n Cloud",
+          "limit": "The node that runs shell commands isn't available there.",
+          "answer": "Call Cyqle from an HTTP Request node and get the output back."
+        },
+        {
+          "where": "Cloudflare Workers",
+          "limit": "A Worker can't start another program.",
+          "answer": "Send a request and let a full Linux machine do that part."
+        },
+        {
+          "where": "Your own server",
+          "limit": "A heavy job slows down everything else on it.",
+          "answer": "Run the job on a machine that does nothing else."
+        },
+        {
+          "where": "Code your AI wrote",
+          "limit": "You haven't read every line before it runs.",
+          "answer": "If it breaks something, delete the machine and start a clean one."
+        }
+      ],
+      "trademarks": "n8n and Cloudflare are trademarks of their owners. Cyqle isn't affiliated with them."
+    },
+    "cost": {
+      "title": "What your jobs would cost",
+      "intro": "Move the sliders to your own numbers. The first {hours} hours each month are free on the smallest machine. Prices are in US dollars.",
+      "labels": {
+        "size": "Machine size",
+        "sizeOption": "{vcpu} CPU, {ram} GB",
+        "jobs": "Jobs per day",
+        "minutes": "Minutes per job",
+        "hours": "{hours} hours a month on {vcpu} CPU and {ram} GB",
+        "perMonth": "a month",
+        "free": "This fits in the {freeHours} free hours. You don't need a card.",
+        "metered": "Pay per hour: {hourly} an hour. You pay nothing today and your card is charged once a month for the hours you use.",
+        "monthly": "The monthly plan costs {price} per machine and has no hourly charge, so it's cheaper than paying per hour here.",
+        "machines": "You need {count} machines running side by side, one plan each.",
+        "ctaFree": "Get your API key",
+        "ctaMetered": "Start paying per hour",
+        "ctaMonthly": "Choose the monthly plan"
+      }
+    },
+    "machine": {
+      "title": "What you get on the machine",
+      "installed": {
+        "title": "Ready to use",
+        "text": "Python 3, Node.js, Git, a C compiler, curl, jq and ImageMagick are already installed."
+      },
+      "root": {
+        "title": "Root access",
+        "text": "Install anything else the job needs with apt or npm."
+      },
+      "size": {
+        "title": "The size you need",
+        "text": "From 1 CPU and 2 GB of memory up to {vcpu} CPUs and {ram} GB, with downloads at up to {gbps} Gbps."
+      },
+      "time": {
+        "title": "Short and long jobs",
+        "text": "Wait up to 5 minutes for a command's output, or start a longer one in the background and check on it."
+      },
+      "screen": {
+        "title": "A screen and a browser",
+        "text": "Take screenshots, click and type through the API, or open the machine and watch."
+      },
+      "saved": {
+        "title": "Files you can keep",
+        "text": "Pause a machine to keep its files, for up to 14 days on the free plan. Paused time isn't billed. Delete it and they're gone."
+      }
+    },
+    "faq": {
+      "title": "Before you start",
+      "parallel": {
+        "q": "Can I run several machines at once?",
+        "a": "Each plan runs one machine at a time. You can send it many commands, or add a second plan to run two machines side by side."
+      },
+      "crash": {
+        "q": "What if my code stops before it deletes the machine?",
+        "a": "A free machine goes to sleep after 15 minutes without activity. A paid one keeps running, and billing, until you delete or pause it. The samples on this page delete it even when the job fails."
+      },
+      "billing": {
+        "q": "How does paying per hour work?",
+        "a": "You pay nothing when you sign up. Your card is charged once a month for the time your machines ran, counted by the minute, from {hourly} an hour."
+      },
+      "speed": {
+        "q": "How long does a machine take to start?",
+        "a": "Usually under 30 seconds. For many short jobs, start one machine and send all the commands to it."
+      },
+      "agent": {
+        "q": "Can my AI agent use it without my code?",
+        "a": "Yes. Claude Code, Codex, Gemini CLI and other agents can connect to Cyqle and use the machine directly. You bring your own agent and its AI plan."
+      },
+      "need": {
+        "q": "What do I need to sign up?",
+        "a": "An email address you can verify. The free hours don't need a card."
+      }
+    },
+    "final": {
+      "title": "Run your first command on a machine you can delete"
+    }
+  },
   "footer": {
     "description": "Your AI agent's own cloud computer. Watch it work and take over when it gets stuck.",
     "product": {

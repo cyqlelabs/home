@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/about',
     '/factor',
     '/agents',
+    '/linux-api',
     '/cookies',
     '/privacy-policy',
     '/terms-of-service',

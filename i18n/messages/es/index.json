@@ -483,6 +483,134 @@
       "otherAgents": "¿Otro agente? Cyqle le da un prompt con el mismo acceso."
     }
   },
+  "linuxApiPage": {
+    "metaTitle": "API de máquinas Linux: inicia, ejecuta y elimina | Cyqle",
+    "metaDescription": "Inicia una máquina Linux en la nube desde tu código, ejecuta cualquier comando como root, lee la salida y elimínala. 5 horas gratis al mes; después pagas por hora.",
+    "docs": "Documentación de la API",
+    "hero": {
+      "title": "Una máquina Linux que tu código inicia, usa y elimina",
+      "subtitle": "Llama a la API, ejecuta cualquier comando y lee la salida. Úsala para las tareas que tu plataforma no puede ejecutar y para el código que tu IA acaba de escribir.",
+      "cta": "Obtener tu clave de API",
+      "note": "{hours} horas gratis cada mes, sin tarjeta. Después, {hourly} por hora, contada por minuto."
+    },
+    "run": {
+      "tabs": "Ejemplos de código",
+      "copy": "Copiar código",
+      "copied": "Copiado",
+      "copyWorkflow": "Copiar flujo",
+      "n8nHint": "Copia el flujo y pégalo en tu lienzo de n8n. Pon tu clave y tu comando en el nodo Settings.",
+      "replay": "Repetir",
+      "start": "Iniciar",
+      "run": "Ejecutar",
+      "delete": "Eliminar",
+      "starting": "La máquina se está iniciando",
+      "running": "El comando se está ejecutando",
+      "deleted": "La máquina está eliminada",
+      "billed": "Eliminada. Un minuto en la máquina más pequeña cuesta {cost}."
+    },
+    "places": {
+      "title": "Cuando tu plataforma no puede ejecutar el comando",
+      "items": [
+        {
+          "where": "n8n Cloud",
+          "limit": "El nodo que ejecuta comandos no está disponible ahí.",
+          "answer": "Llama a Cyqle desde un nodo HTTP Request y recibe la salida."
+        },
+        {
+          "where": "Cloudflare Workers",
+          "limit": "Un Worker no puede iniciar otro programa.",
+          "answer": "Envía una solicitud y deja esa parte a una máquina Linux completa."
+        },
+        {
+          "where": "Tu propio servidor",
+          "limit": "Una tarea pesada hace más lento todo lo demás.",
+          "answer": "Ejecútala en una máquina que no hace nada más."
+        },
+        {
+          "where": "Código que escribió tu IA",
+          "limit": "No leíste cada línea antes de ejecutarlo.",
+          "answer": "Si rompe algo, elimina la máquina e inicia una limpia."
+        }
+      ],
+      "trademarks": "n8n y Cloudflare son marcas de sus respectivos dueños. Cyqle no está afiliado a ellos."
+    },
+    "cost": {
+      "title": "Cuánto costarían tus tareas",
+      "intro": "Mueve los controles hasta tus propios números. Las primeras {hours} horas de cada mes son gratis en la máquina más pequeña. Los precios están en dólares estadounidenses.",
+      "labels": {
+        "size": "Tamaño de la máquina",
+        "sizeOption": "{vcpu} CPU, {ram} GB",
+        "jobs": "Tareas por día",
+        "minutes": "Minutos por tarea",
+        "hours": "{hours} horas al mes con {vcpu} CPU y {ram} GB",
+        "perMonth": "al mes",
+        "free": "Entra en las {freeHours} horas gratis. No necesitas tarjeta.",
+        "metered": "Pago por hora: {hourly} la hora. Hoy no pagas nada y se cobra a tu tarjeta una vez al mes por las horas que uses.",
+        "monthly": "El plan mensual cuesta {price} por máquina y no cobra por hora, así que aquí sale más barato que pagar por hora.",
+        "machines": "Necesitas {count} máquinas funcionando a la vez, un plan para cada una.",
+        "ctaFree": "Obtener tu clave de API",
+        "ctaMetered": "Empezar con pago por hora",
+        "ctaMonthly": "Elegir el plan mensual"
+      }
+    },
+    "machine": {
+      "title": "Qué trae la máquina",
+      "installed": {
+        "title": "Lista para usar",
+        "text": "Python 3, Node.js, Git, un compilador de C, curl, jq e ImageMagick ya están instalados."
+      },
+      "root": {
+        "title": "Acceso root",
+        "text": "Instala con apt o npm lo que necesite la tarea."
+      },
+      "size": {
+        "title": "El tamaño que necesitas",
+        "text": "Desde 1 CPU y 2 GB de memoria hasta {vcpu} CPU y {ram} GB, con descargas de hasta {gbps} Gbps."
+      },
+      "time": {
+        "title": "Tareas cortas y largas",
+        "text": "Espera hasta 5 minutos la salida de un comando, o inicia uno más largo en segundo plano y revísalo después."
+      },
+      "screen": {
+        "title": "Pantalla y navegador",
+        "text": "Toma capturas, haz clic y escribe desde la API, o abre la máquina y mira."
+      },
+      "saved": {
+        "title": "Archivos que puedes conservar",
+        "text": "Pausa la máquina para conservar sus archivos, hasta 14 días en el plan gratis. El tiempo en pausa no se cobra. Si la eliminas, se borran."
+      }
+    },
+    "faq": {
+      "title": "Antes de empezar",
+      "parallel": {
+        "q": "¿Puedo usar varias máquinas a la vez?",
+        "a": "Cada plan usa una máquina a la vez. Puedes enviarle muchos comandos, o agregar un segundo plan para tener dos máquinas en paralelo."
+      },
+      "crash": {
+        "q": "¿Qué pasa si mi código se detiene antes de eliminar la máquina?",
+        "a": "Una máquina gratis se duerme tras 15 minutos sin actividad. Una de pago sigue funcionando, y cobrando, hasta que la elimines o la pauses. Los ejemplos de esta página la eliminan aunque la tarea falle."
+      },
+      "billing": {
+        "q": "¿Cómo funciona el pago por hora?",
+        "a": "No pagas nada al registrarte. Se cobra a tu tarjeta una vez al mes por el tiempo que funcionaron tus máquinas, contado por minuto, desde {hourly} la hora."
+      },
+      "speed": {
+        "q": "¿Cuánto tarda en iniciar una máquina?",
+        "a": "Normalmente menos de 30 segundos. Si tienes muchas tareas cortas, inicia una máquina y envíale todos los comandos."
+      },
+      "agent": {
+        "q": "¿Mi agente de IA puede usarla sin mi código?",
+        "a": "Sí. Claude Code, Codex, Gemini CLI y otros agentes se conectan a Cyqle y usan la máquina directamente. Tú traes tu agente y su plan de IA."
+      },
+      "need": {
+        "q": "¿Qué necesito para registrarme?",
+        "a": "Un correo que puedas verificar. Las horas gratis no piden tarjeta."
+      }
+    },
+    "final": {
+      "title": "Ejecuta tu primer comando en una máquina que puedes eliminar"
+    }
+  },
   "footer": {
     "description": "La computadora en la nube de tu agente de IA. Mira cómo trabaja y toma el control cuando se atasca.",
     "product": {

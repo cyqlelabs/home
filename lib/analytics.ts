@@ -180,6 +180,61 @@ export const trackCTA = {
     });
   },
 
+  linuxApiHeroSignup: (callback?: () => void) => {
+    trackEvent('click', {
+      event_category: 'Linux API',
+      event_label: 'Linux API Hero - Get your API key',
+      button_location: 'linux_api_hero',
+      button_text: 'Get your API key',
+      destination: 'https://app.cyqle.in/signup?next=/agents',
+      event_callback: callback,
+    });
+  },
+
+  linuxApiFinalSignup: (callback?: () => void) => {
+    trackEvent('click', {
+      event_category: 'Linux API',
+      event_label: 'Linux API Final CTA - Get your API key',
+      button_location: 'linux_api_final',
+      button_text: 'Get your API key',
+      destination: 'https://app.cyqle.in/signup?next=/agents',
+      event_callback: callback,
+    });
+  },
+
+  linuxApiCostKey: (callback?: () => void) => {
+    trackEvent('click', {
+      event_category: 'Linux API',
+      event_label: 'Linux API Cost - Get your API key',
+      button_location: 'linux_api_cost',
+      button_text: 'Get your API key',
+      destination: 'https://app.cyqle.in/signup?next=/agents',
+      event_callback: callback,
+    });
+  },
+
+  linuxApiCostPlan: (callback?: () => void) => {
+    trackEvent('click', {
+      event_category: 'Linux API',
+      event_label: 'Linux API Cost - Choose a paid plan',
+      button_location: 'linux_api_cost',
+      button_text: 'Choose a paid plan',
+      destination: 'https://app.cyqle.in/signup?upgrade',
+      event_callback: callback,
+    });
+  },
+
+  linuxApiDocs: (callback?: () => void) => {
+    trackEvent('click', {
+      event_category: 'Linux API',
+      event_label: 'Linux API - API docs',
+      button_location: 'linux_api',
+      button_text: 'API docs',
+      destination: 'https://api.cyqle.in/docs/',
+      event_callback: callback,
+    });
+  },
+
   agentsHeroSignup: (callback?: () => void) => {
     trackEvent('click', {
       event_category: 'Agents',

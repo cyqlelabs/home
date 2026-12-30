@@ -483,6 +483,134 @@
       "otherAgents": "Ein anderer Agent? Cyqle gibt ihm einen Prompt mit demselben Zugriff."
     }
   },
+  "linuxApiPage": {
+    "metaTitle": "Linux-Maschinen per API: starten, ausführen, löschen | Cyqle",
+    "metaDescription": "Starte eine Linux-Maschine in der Cloud aus deinem Code, führe jeden Befehl als Root aus, lies die Ausgabe und lösche sie. 5 Stunden im Monat gratis, danach pro Stunde.",
+    "docs": "API-Dokumentation",
+    "hero": {
+      "title": "Eine Linux-Maschine, die dein Code startet, nutzt und löscht",
+      "subtitle": "Ruf die API auf, führ einen beliebigen Befehl aus, lies die Ausgabe. Für Jobs, die deine Plattform nicht ausführen kann, und für Code, den deine KI gerade geschrieben hat.",
+      "cta": "API-Schlüssel holen",
+      "note": "{hours} Stunden im Monat gratis, ohne Karte. Danach {hourly} pro Stunde, minutengenau gezählt."
+    },
+    "run": {
+      "tabs": "Codebeispiele",
+      "copy": "Code kopieren",
+      "copied": "Kopiert",
+      "copyWorkflow": "Workflow kopieren",
+      "n8nHint": "Kopiere den Workflow und füge ihn in deinen n8n-Editor ein. Trage deinen Schlüssel und deinen Befehl im Node Settings ein.",
+      "replay": "Nochmal",
+      "start": "Starten",
+      "run": "Ausführen",
+      "delete": "Löschen",
+      "starting": "Die Maschine startet",
+      "running": "Der Befehl läuft",
+      "deleted": "Die Maschine ist gelöscht",
+      "billed": "Gelöscht. Eine Minute auf der kleinsten Maschine kostet {cost}."
+    },
+    "places": {
+      "title": "Wenn deine Plattform den Befehl nicht ausführen kann",
+      "items": [
+        {
+          "where": "n8n Cloud",
+          "limit": "Der Node für Shell-Befehle ist dort nicht verfügbar.",
+          "answer": "Ruf Cyqle über einen HTTP-Request-Node auf und erhalte die Ausgabe."
+        },
+        {
+          "where": "Cloudflare Workers",
+          "limit": "Ein Worker kann kein anderes Programm starten.",
+          "answer": "Schick eine Anfrage und überlass das einer vollständigen Linux-Maschine."
+        },
+        {
+          "where": "Dein eigener Server",
+          "limit": "Ein schwerer Job bremst alles andere aus.",
+          "answer": "Lass ihn auf einer Maschine laufen, die sonst nichts tut."
+        },
+        {
+          "where": "Code von deiner KI",
+          "limit": "Du hast nicht jede Zeile gelesen, bevor er läuft.",
+          "answer": "Geht etwas kaputt, lösch die Maschine und starte eine frische."
+        }
+      ],
+      "trademarks": "n8n und Cloudflare sind Marken ihrer Inhaber. Cyqle ist nicht mit ihnen verbunden."
+    },
+    "cost": {
+      "title": "Was deine Jobs kosten würden",
+      "intro": "Stell die Regler auf deine eigenen Zahlen. Die ersten {hours} Stunden im Monat sind auf der kleinsten Maschine gratis. Preise in US-Dollar.",
+      "labels": {
+        "size": "Größe der Maschine",
+        "sizeOption": "{vcpu} CPU, {ram} GB",
+        "jobs": "Jobs pro Tag",
+        "minutes": "Minuten pro Job",
+        "hours": "{hours} Stunden im Monat mit {vcpu} CPU und {ram} GB",
+        "perMonth": "im Monat",
+        "free": "Das passt in die {freeHours} Gratisstunden. Du brauchst keine Karte.",
+        "metered": "Zahlung pro Stunde: {hourly} pro Stunde. Heute zahlst du nichts, deine Karte wird einmal im Monat für die genutzten Stunden belastet.",
+        "monthly": "Der Monatsplan kostet {price} pro Maschine und hat keine Stundengebühr. Hier ist er günstiger als die Zahlung pro Stunde.",
+        "machines": "Du brauchst {count} Maschinen gleichzeitig, jede mit eigenem Plan.",
+        "ctaFree": "API-Schlüssel holen",
+        "ctaMetered": "Pro Stunde zahlen",
+        "ctaMonthly": "Monatsplan wählen"
+      }
+    },
+    "machine": {
+      "title": "Was auf der Maschine ist",
+      "installed": {
+        "title": "Sofort nutzbar",
+        "text": "Python 3, Node.js, Git, ein C-Compiler, curl, jq und ImageMagick sind schon installiert."
+      },
+      "root": {
+        "title": "Root-Zugriff",
+        "text": "Installiere mit apt oder npm, was der Job sonst noch braucht."
+      },
+      "size": {
+        "title": "Die passende Größe",
+        "text": "Von 1 CPU und 2 GB Arbeitsspeicher bis {vcpu} CPUs und {ram} GB, mit Downloads bis {gbps} Gbit/s."
+      },
+      "time": {
+        "title": "Kurze und lange Jobs",
+        "text": "Warte bis zu 5 Minuten auf die Ausgabe eines Befehls, oder starte einen längeren im Hintergrund und schau später nach."
+      },
+      "screen": {
+        "title": "Bildschirm und Browser",
+        "text": "Mach Screenshots, klick und tippe über die API, oder öffne die Maschine und schau zu."
+      },
+      "saved": {
+        "title": "Dateien, die bleiben",
+        "text": "Pausiere eine Maschine, um ihre Dateien zu behalten, im Gratisplan bis zu 14 Tage. Pausierte Zeit wird nicht berechnet. Löschst du sie, sind die Dateien weg."
+      }
+    },
+    "faq": {
+      "title": "Bevor du startest",
+      "parallel": {
+        "q": "Kann ich mehrere Maschinen gleichzeitig nutzen?",
+        "a": "Jeder Plan betreibt eine Maschine zur selben Zeit. Du kannst ihr viele Befehle schicken oder einen zweiten Plan für eine zweite Maschine hinzufügen."
+      },
+      "crash": {
+        "q": "Was, wenn mein Code abbricht, bevor er die Maschine löscht?",
+        "a": "Eine Gratismaschine schläft nach 15 Minuten ohne Aktivität ein. Eine bezahlte läuft weiter und kostet weiter, bis du sie löschst oder pausierst. Die Beispiele auf dieser Seite löschen sie auch dann, wenn der Job fehlschlägt."
+      },
+      "billing": {
+        "q": "Wie funktioniert die Zahlung pro Stunde?",
+        "a": "Bei der Anmeldung zahlst du nichts. Deine Karte wird einmal im Monat für die Laufzeit deiner Maschinen belastet, minutengenau gezählt, ab {hourly} pro Stunde."
+      },
+      "speed": {
+        "q": "Wie lange dauert der Start einer Maschine?",
+        "a": "Meist unter 30 Sekunden. Für viele kurze Jobs startest du eine Maschine und schickst ihr alle Befehle."
+      },
+      "agent": {
+        "q": "Kann mein KI-Agent sie ohne meinen Code nutzen?",
+        "a": "Ja. Claude Code, Codex, Gemini CLI und andere Agenten verbinden sich mit Cyqle und nutzen die Maschine direkt. Du bringst deinen Agenten und dessen KI-Abo mit."
+      },
+      "need": {
+        "q": "Was brauche ich für die Anmeldung?",
+        "a": "Eine E-Mail-Adresse, die du bestätigen kannst. Für die Gratisstunden brauchst du keine Karte."
+      }
+    },
+    "final": {
+      "title": "Führ deinen ersten Befehl auf einer Maschine aus, die du löschen kannst"
+    }
+  },
   "footer": {
     "description": "Der eigene Cloud-Computer für deinen KI-Agenten. Sieh ihm zu und übernimm, wenn er hängen bleibt.",
     "product": {
