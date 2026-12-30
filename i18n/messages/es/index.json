@@ -144,7 +144,7 @@
     },
     "demo": {
       "title": "Míralo trabajar. Toma el control.",
-      "caption": "Un patrón que vemos todos los días: Factor trabaja, llega a un login que no le corresponde y pregunta. Intervienes con tu propio cursor y después le devuelves el control. Mismo escritorio, sin ceremonia.",
+      "caption": "Un patrón que vemos todos los días: Factor trabaja, llega a un login que no le corresponde y pregunta. Tomas el control con tu propio cursor y después se lo devuelves. Mismo escritorio, sin ceremonia.",
       "labels": {
         "agent": "Factor",
         "human": "tú",
@@ -316,7 +316,7 @@
         },
         {
           "label": "supervisión",
-          "title": "Míralo e intervén",
+          "title": "Míralo y toma el control",
           "description": "Abre el escritorio en tu navegador y mira a tu agente trabajar con su propio cursor. Ante un inicio de sesión, un código 2FA o un captcha, toma tu cursor, resuelve ese paso y devuélvele el control."
         },
         {
@@ -392,7 +392,7 @@
           "description": "Tu agente abre el navegador, la terminal y las apps que necesita, con su propio cursor. Tú lo miras en vivo desde tu navegador."
         },
         {
-          "title": "Intervén cuando te lo pida",
+          "title": "Ayúdalo cuando te lo pida",
           "description": "Cuando tu agente necesita a una persona, por un código 2FA o una decisión, abre el escritorio y haz ese paso tú. Después devuélvele el control."
         }
       ]
