@@ -279,13 +279,15 @@ export async function fetchPricing(): Promise<PricingData> {
 }
 
 /**
- * The prices for a page, read when the site is built. Falls back to shipped
- * defaults if the platform is unavailable.
+ * The prices for a page, read when the site is built. If the platform is
+ * unavailable, a local build uses the shipped defaults and a published one
+ * fails, which keeps the last good site up.
  */
 export async function getPricing(): Promise<PricingData> {
   try {
     return await fetchPricing();
-  } catch {
+  } catch (error) {
+    if (process.env.CI) throw error;
     return FALLBACK_PRICING;
   }
 }

@@ -4,6 +4,10 @@ on:
   push:
     branches: ['main']
 
+  # Prices inside sentences are written at build time, so rebuild every day.
+  schedule:
+    - cron: '17 6 * * *'
+
   workflow_dispatch:
 
 permissions:

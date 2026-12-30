@@ -25,6 +25,7 @@ import {
 } from '@/components/ui/dialog';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
+import { useLivePricing } from '@/hooks/use-live-pricing';
 import { usePlanCurrency } from '@/hooks/use-plan-currency';
 import { fmtMoney, plansIn, type Currency, type PlanData, type PricingData } from '@/lib/pricing';
 
@@ -69,7 +70,8 @@ const MODE_TAB =
 // pricing UI uses rather than a locale-formatted number.
 const fmtCredits = (n: number) => String(n);
 
-export default function PricingSection({ pricing }: { pricing: PricingData }) {
+export default function PricingSection({ pricing: builtPricing }: { pricing: PricingData }) {
+  const pricing = useLivePricing(builtPricing);
   const t = useTranslations('pricing');
   const locale = useLocale();
   const currency = usePlanCurrency(pricing);

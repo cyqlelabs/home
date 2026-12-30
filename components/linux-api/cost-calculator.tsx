@@ -1,10 +1,11 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { useLocale } from 'next-intl';
 import { PRIMARY, planSignup, KEY_SIGNUP } from '@/components/linux-api/links';
 import TrackedLink from '@/components/tracked-link';
-import { fetchPricing, fmtMoney, type PlanKey, type PricingData } from '@/lib/pricing';
+import { useLivePricing } from '@/hooks/use-live-pricing';
+import { fmtMoney, type PlanKey, type PricingData } from '@/lib/pricing';
 
 export interface CostLabels {
   size: string;
@@ -62,15 +63,10 @@ export default function CostCalculator({
   labels: CostLabels;
 }) {
   const locale = useLocale();
-  const [pricing, setPricing] = useState(builtPricing);
+  const pricing = useLivePricing(builtPricing);
   const [plan, setPlan] = useState<PaidPlan>('lite');
   const [jobs, setJobs] = useState(20);
   const [minutes, setMinutes] = useState(4);
-
-  // The page is built ahead of time, so its prices can be older than today's.
-  useEffect(() => {
-    fetchPricing().then(setPricing, () => {});
-  }, []);
 
   const hours = (jobs * minutes * DAYS) / 60;
   const { kind, total, machines } = quote(hours, plan, pricing);

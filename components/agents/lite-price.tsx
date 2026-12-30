@@ -1,10 +1,12 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
+import { useLivePricing } from '@/hooks/use-live-pricing';
 import { usePlanCurrency } from '@/hooks/use-plan-currency';
 import { fmtMoney, plansIn, type PricingData } from '@/lib/pricing';
 
-export function LitePrice({ pricing }: { pricing: PricingData }) {
+export function LitePrice({ pricing: builtPricing }: { pricing: PricingData }) {
+  const pricing = useLivePricing(builtPricing);
   const t = useTranslations('agentsPage.pricing.paid');
   const tPlans = useTranslations('pricing');
   const locale = useLocale();
@@ -29,7 +31,8 @@ export function LitePrice({ pricing }: { pricing: PricingData }) {
   );
 }
 
-export function LiteNote({ pricing }: { pricing: PricingData }) {
+export function LiteNote({ pricing: builtPricing }: { pricing: PricingData }) {
+  const pricing = useLivePricing(builtPricing);
   const t = useTranslations('agentsPage.finalCta');
   const currency = usePlanCurrency(pricing);
   const { monthly } = plansIn(currency, pricing.plans).lite;
