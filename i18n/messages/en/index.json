@@ -563,6 +563,10 @@
         "title": "Root access",
         "text": "Install anything else the job needs with apt or npm."
       },
+      "snapshot": {
+        "title": "Set it up once",
+        "text": "On a paid plan, save the machine as a snapshot and start each new one from it, with your packages and files already there. The snapshot stays when you delete the machine."
+      },
       "size": {
         "title": "The size you need",
         "text": "From 1 CPU and 2 GB of memory up to {vcpu} CPUs and {ram} GB, with downloads at up to {gbps} Gbps."
@@ -574,6 +578,10 @@
       "screen": {
         "title": "A screen and a browser",
         "text": "Take screenshots, click and type through the API, or open the machine and watch."
+      },
+      "together": {
+        "title": "Work on it together",
+        "text": "Share the running machine from the app and your team opens it in the browser, each person with their own cursor. Included in every plan, the free one too."
       },
       "saved": {
         "title": "Files you can keep",

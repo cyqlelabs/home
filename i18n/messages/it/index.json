@@ -563,6 +563,10 @@
         "title": "Accesso root",
         "text": "Installa con apt o npm tutto ciò che serve al lavoro."
       },
+      "snapshot": {
+        "title": "Configurala una volta sola",
+        "text": "Con un piano a pagamento, salva la macchina come snapshot e avvia ogni nuova macchina da lì, con pacchetti e file già pronti. Lo snapshot resta anche se elimini la macchina."
+      },
       "size": {
         "title": "La dimensione che ti serve",
         "text": "Da 1 CPU e 2 GB di memoria fino a {vcpu} CPU e {ram} GB, con download fino a {gbps} Gbps."
@@ -574,6 +578,10 @@
       "screen": {
         "title": "Schermo e browser",
         "text": "Cattura schermate, fai clic e scrivi tramite l'API, oppure apri la macchina e guarda."
+      },
+      "together": {
+        "title": "Lavorateci insieme",
+        "text": "Condividi la macchina in funzione dall'app e il tuo team la apre nel browser, ognuno con il proprio cursore. Incluso in tutti i piani, anche in quello gratuito."
       },
       "saved": {
         "title": "File che puoi conservare",

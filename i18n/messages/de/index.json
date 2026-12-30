@@ -563,6 +563,10 @@
         "title": "Root-Zugriff",
         "text": "Installiere mit apt oder npm, was der Job sonst noch braucht."
       },
+      "snapshot": {
+        "title": "Einmal einrichten",
+        "text": "In einem bezahlten Plan speicherst du die Maschine als Snapshot und startest jede neue daraus, mit deinen Paketen und Dateien. Der Snapshot bleibt, auch wenn du die Maschine löschst."
+      },
       "size": {
         "title": "Die passende Größe",
         "text": "Von 1 CPU und 2 GB Arbeitsspeicher bis {vcpu} CPUs und {ram} GB, mit Downloads bis {gbps} Gbit/s."
@@ -574,6 +578,10 @@
       "screen": {
         "title": "Bildschirm und Browser",
         "text": "Mach Screenshots, klick und tippe über die API, oder öffne die Maschine und schau zu."
+      },
+      "together": {
+        "title": "Gemeinsam daran arbeiten",
+        "text": "Teile die laufende Maschine aus der App, und dein Team öffnet sie im Browser, jede Person mit eigenem Cursor. In jedem Plan enthalten, auch im Gratisplan."
       },
       "saved": {
         "title": "Dateien, die bleiben",

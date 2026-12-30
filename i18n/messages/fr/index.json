@@ -563,6 +563,10 @@
         "title": "Accès root",
         "text": "Installez avec apt ou npm tout ce dont la tâche a besoin."
       },
+      "snapshot": {
+        "title": "Configurez-la une seule fois",
+        "text": "Avec une offre payante, enregistrez la machine comme snapshot et démarrez-en chaque nouvelle machine, avec vos paquets et vos fichiers déjà en place. Le snapshot reste, même si vous supprimez la machine."
+      },
       "size": {
         "title": "La taille qu'il vous faut",
         "text": "De 1 CPU et 2 Go de mémoire à {vcpu} CPU et {ram} Go, avec des téléchargements jusqu'à {gbps} Gbit/s."
@@ -574,6 +578,10 @@
       "screen": {
         "title": "Un écran et un navigateur",
         "text": "Faites des captures, cliquez et tapez via l'API, ou ouvrez la machine et regardez."
+      },
+      "together": {
+        "title": "Travaillez-y à plusieurs",
+        "text": "Partagez la machine en marche depuis l'application et votre équipe l'ouvre dans le navigateur, chacun avec son propre curseur. Inclus dans toutes les offres, gratuite comprise."
       },
       "saved": {
         "title": "Des fichiers à conserver",

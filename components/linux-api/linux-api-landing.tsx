@@ -35,7 +35,16 @@ export default async function LinuxApiLanding({ locale }: { locale: string }) {
   };
   const minuteCost = `$${(hourly / 60).toFixed(4)}`;
   const places = t.raw('places.items') as Array<{ where: string; limit: string; answer: string }>;
-  const facts = ['installed', 'root', 'size', 'time', 'screen', 'saved'] as const;
+  const facts = [
+    'installed',
+    'root',
+    'snapshot',
+    'saved',
+    'screen',
+    'together',
+    'size',
+    'time',
+  ] as const;
   const questions = ['parallel', 'crash', 'billing', 'speed', 'agent', 'need'] as const;
 
   return (
