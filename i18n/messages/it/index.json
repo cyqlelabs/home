@@ -604,7 +604,7 @@
       },
       "speed": {
         "q": "Quanto impiega una macchina ad avviarsi?",
-        "a": "Di solito meno di 30 secondi. Per molti lavori brevi, avvia una sola macchina e inviale tutti i comandi."
+        "a": "Di solito circa 5 secondi, o circa mezzo minuto nei momenti di forte richiesta. Per molti lavori brevi, avvia una sola macchina e inviale tutti i comandi."
       },
       "agent": {
         "q": "Il mio agente IA può usarla senza il mio codice?",

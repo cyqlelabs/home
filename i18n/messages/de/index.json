@@ -604,7 +604,7 @@
       },
       "speed": {
         "q": "Wie lange dauert der Start einer Maschine?",
-        "a": "Meist unter 30 Sekunden. Für viele kurze Jobs startest du eine Maschine und schickst ihr alle Befehle."
+        "a": "Meist etwa 5 Sekunden, bei großem Andrang rund eine halbe Minute. Für viele kurze Jobs startest du eine Maschine und schickst ihr alle Befehle."
       },
       "agent": {
         "q": "Kann mein KI-Agent sie ohne meinen Code nutzen?",

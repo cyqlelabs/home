@@ -604,7 +604,7 @@
       },
       "speed": {
         "q": "How long does a machine take to start?",
-        "a": "Usually under 30 seconds. For many short jobs, start one machine and send all the commands to it."
+        "a": "Usually about 5 seconds, or about half a minute at busy times. For many short jobs, start one machine and send all the commands to it."
       },
       "agent": {
         "q": "Can my AI agent use it without my code?",

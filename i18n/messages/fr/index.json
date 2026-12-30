@@ -604,7 +604,7 @@
       },
       "speed": {
         "q": "Combien de temps une machine met-elle à démarrer ?",
-        "a": "En général moins de 30 secondes. Pour de nombreuses tâches courtes, démarrez une seule machine et envoyez-lui toutes les commandes."
+        "a": "En général environ 5 secondes, ou près d'une demi-minute quand la demande est forte. Pour de nombreuses tâches courtes, démarrez une seule machine et envoyez-lui toutes les commandes."
       },
       "agent": {
         "q": "Mon agent IA peut-il l'utiliser sans mon code ?",

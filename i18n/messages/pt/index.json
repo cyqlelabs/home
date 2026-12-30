@@ -604,7 +604,7 @@
       },
       "speed": {
         "q": "Quanto tempo uma máquina leva para iniciar?",
-        "a": "Normalmente menos de 30 segundos. Para muitas tarefas curtas, inicie uma máquina e envie todos os comandos para ela."
+        "a": "Normalmente cerca de 5 segundos, ou cerca de meio minuto em momentos de muita procura. Para muitas tarefas curtas, inicie uma máquina e envie todos os comandos para ela."
       },
       "agent": {
         "q": "Meu agente de IA pode usar sem o meu código?",
