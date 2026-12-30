@@ -286,45 +286,25 @@
       }
     },
     "compare": {
-      "title": "Where should your agent run?",
-      "intro": "An agent that clicks and types needs a whole computer. The question is whose.",
-      "columns": {
-        "laptop": "Your laptop",
-        "headless": "Headless browser service",
-        "cyqle": "Cyqle desktop"
-      },
-      "rows": [
-        {
-          "label": "What it can reach",
-          "laptop": "Your files, your signed-in accounts, your network",
-          "headless": "A browser, and nothing else",
-          "cyqle": "A desktop of its own, holding only what you put there"
+      "title": "Your agent needs a computer. Don't give it yours.",
+      "intro": "Sooner or later it will make a mistake or get stuck at a login. Where it runs decides how bad that is.",
+      "places": {
+        "laptop": {
+          "name": "Your laptop",
+          "mistake": "A mistake hits your own files and accounts",
+          "stuck": "When it gets stuck, you see it and step in"
         },
-        {
-          "label": "When it gets stuck",
-          "laptop": "You drop what you're doing to untangle it",
-          "headless": "Read the logs, guess, run it again",
-          "cyqle": "You open the same desktop and take the controls"
+        "server": {
+          "name": "A VPS",
+          "mistake": "A mistake stays on the server",
+          "stuck": "When it gets stuck, you can't see the screen"
         },
-        {
-          "label": "Starting point",
-          "laptop": "Whatever is on your machine today",
-          "headless": "Clean, but browser-only",
-          "cyqle": "A snapshot you set up once, identical every run"
-        },
-        {
-          "label": "Ten runs at once",
-          "laptop": "One machine, one run",
-          "headless": "Yes",
-          "cyqle": "Yes, one clone per run"
-        },
-        {
-          "label": "When a run goes wrong",
-          "laptop": "It went wrong on your machine",
-          "headless": "Contained",
-          "cyqle": "Contained. Close it and boot a fresh copy"
+        "cyqle": {
+          "name": "A Cyqle desktop",
+          "mistake": "A mistake stays on that desktop",
+          "stuck": "When it gets stuck, you see it and step in"
         }
-      ]
+      }
     },
     "features": {
       "title": "What every desktop gives your agent",

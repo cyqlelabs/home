@@ -286,45 +286,25 @@
       }
     },
     "compare": {
-      "title": "Où faire tourner votre agent ?",
-      "intro": "Un agent qui clique et tape a besoin d'un ordinateur entier. Reste à savoir lequel.",
-      "columns": {
-        "laptop": "Votre portable",
-        "headless": "Service de navigateur headless",
-        "cyqle": "Bureau Cyqle"
-      },
-      "rows": [
-        {
-          "label": "Ce qu'il peut atteindre",
-          "laptop": "Vos fichiers, vos comptes connectés, votre réseau",
-          "headless": "Un navigateur, et rien d'autre",
-          "cyqle": "Un bureau à lui, avec seulement ce que vous y mettez"
+      "title": "Votre agent a besoin d'un ordinateur. Ne lui donnez pas le vôtre.",
+      "intro": "Tôt ou tard, il fera une erreur ou restera bloqué à une connexion. La gravité dépend de l'endroit où il tourne.",
+      "places": {
+        "laptop": {
+          "name": "Votre portable",
+          "mistake": "Une erreur touche vos propres fichiers et comptes",
+          "stuck": "S'il bloque, vous le voyez et prenez la main"
         },
-        {
-          "label": "Quand il bloque",
-          "laptop": "Vous lâchez tout pour le débloquer",
-          "headless": "Lire les logs, deviner, relancer",
-          "cyqle": "Vous ouvrez le même bureau et prenez la main"
+        "server": {
+          "name": "Un VPS",
+          "mistake": "Une erreur reste sur le serveur",
+          "stuck": "S'il bloque, vous ne voyez pas l'écran"
         },
-        {
-          "label": "Point de départ",
-          "laptop": "Ce qui traîne sur votre machine aujourd'hui",
-          "headless": "Propre, mais uniquement un navigateur",
-          "cyqle": "Un snapshot préparé une fois, identique à chaque exécution"
-        },
-        {
-          "label": "Dix exécutions à la fois",
-          "laptop": "Une machine, une exécution",
-          "headless": "Oui",
-          "cyqle": "Oui, un clone par exécution"
-        },
-        {
-          "label": "Quand une exécution tourne mal",
-          "laptop": "Ça s'est passé sur votre machine",
-          "headless": "C'est contenu",
-          "cyqle": "C'est contenu. Fermez-le et lancez une copie propre"
+        "cyqle": {
+          "name": "Un bureau Cyqle",
+          "mistake": "Une erreur reste sur ce bureau",
+          "stuck": "S'il bloque, vous le voyez et prenez la main"
         }
-      ]
+      }
     },
     "features": {
       "title": "Ce que chaque bureau apporte à votre agent",

@@ -286,45 +286,25 @@
       }
     },
     "compare": {
-      "title": "Dove dovrebbe girare il tuo agente?",
-      "intro": "Un agente che clicca e scrive ha bisogno di un computer intero. Resta da capire di chi.",
-      "columns": {
-        "laptop": "Il tuo portatile",
-        "headless": "Servizio di browser headless",
-        "cyqle": "Desktop Cyqle"
-      },
-      "rows": [
-        {
-          "label": "Cosa può raggiungere",
-          "laptop": "I tuoi file, i tuoi account connessi, la tua rete",
-          "headless": "Un browser, e nient'altro",
-          "cyqle": "Un desktop tutto suo, con solo quello che ci metti tu"
+      "title": "Il tuo agente ha bisogno di un computer. Non dargli il tuo.",
+      "intro": "Prima o poi farà un errore o si bloccherà a un login. Quanto è grave dipende da dove gira.",
+      "places": {
+        "laptop": {
+          "name": "Il tuo portatile",
+          "mistake": "Un errore colpisce i tuoi file e i tuoi account",
+          "stuck": "Se si blocca, lo vedi e prendi il controllo"
         },
-        {
-          "label": "Quando si blocca",
-          "laptop": "Molli tutto per sbloccarlo",
-          "headless": "Leggi i log, tiri a indovinare, lo rilanci",
-          "cyqle": "Apri lo stesso desktop e prendi il controllo"
+        "server": {
+          "name": "Un VPS",
+          "mistake": "Un errore resta sul server",
+          "stuck": "Se si blocca, non vedi lo schermo"
         },
-        {
-          "label": "Punto di partenza",
-          "laptop": "Quello che c'è oggi sulla tua macchina",
-          "headless": "Pulito, ma solo browser",
-          "cyqle": "Uno snapshot preparato una volta, identico a ogni esecuzione"
-        },
-        {
-          "label": "Dieci esecuzioni insieme",
-          "laptop": "Una macchina, un'esecuzione",
-          "headless": "Sì",
-          "cyqle": "Sì, un clone per esecuzione"
-        },
-        {
-          "label": "Quando un'esecuzione va storta",
-          "laptop": "È andata storta sulla tua macchina",
-          "headless": "Resta isolata",
-          "cyqle": "Resta isolata. Chiudila e avvia una copia pulita"
+        "cyqle": {
+          "name": "Un desktop Cyqle",
+          "mistake": "Un errore resta su quel desktop",
+          "stuck": "Se si blocca, lo vedi e prendi il controllo"
         }
-      ]
+      }
     },
     "features": {
       "title": "Cosa dà ogni desktop al tuo agente",

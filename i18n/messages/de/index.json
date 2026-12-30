@@ -286,45 +286,25 @@
       }
     },
     "compare": {
-      "title": "Wo soll dein Agent laufen?",
-      "intro": "Ein Agent, der klickt und tippt, braucht einen ganzen Computer. Die Frage ist nur: wessen?",
-      "columns": {
-        "laptop": "Dein Laptop",
-        "headless": "Headless-Browser-Dienst",
-        "cyqle": "Cyqle-Desktop"
-      },
-      "rows": [
-        {
-          "label": "Worauf er zugreifen kann",
-          "laptop": "Deine Dateien, deine angemeldeten Konten, dein Netzwerk",
-          "headless": "Einen Browser, sonst nichts",
-          "cyqle": "Einen eigenen Desktop, mit nur dem, was du dort ablegst"
+      "title": "Dein Agent braucht einen Computer. Gib ihm nicht deinen.",
+      "intro": "Früher oder später macht er einen Fehler oder bleibt an einem Login hängen. Wie schlimm das ist, hängt davon ab, wo er läuft.",
+      "places": {
+        "laptop": {
+          "name": "Dein Laptop",
+          "mistake": "Ein Fehler trifft deine eigenen Dateien und Konten",
+          "stuck": "Hängt er fest, siehst du es und greifst ein"
         },
-        {
-          "label": "Wenn er hängen bleibt",
-          "laptop": "Du lässt alles stehen und entwirrst es",
-          "headless": "Logs lesen, raten, neu starten",
-          "cyqle": "Du öffnest denselben Desktop und übernimmst"
+        "server": {
+          "name": "Ein VPS",
+          "mistake": "Ein Fehler bleibt auf dem Server",
+          "stuck": "Hängt er fest, siehst du den Bildschirm nicht"
         },
-        {
-          "label": "Ausgangszustand",
-          "laptop": "Was heute eben auf deinem Rechner liegt",
-          "headless": "Sauber, aber nur ein Browser",
-          "cyqle": "Ein Snapshot, einmal eingerichtet, bei jedem Lauf identisch"
-        },
-        {
-          "label": "Zehn Läufe gleichzeitig",
-          "laptop": "Ein Rechner, ein Lauf",
-          "headless": "Ja",
-          "cyqle": "Ja, ein Klon pro Lauf"
-        },
-        {
-          "label": "Wenn ein Lauf schiefgeht",
-          "laptop": "Es ist auf deinem Rechner passiert",
-          "headless": "Es bleibt eingegrenzt",
-          "cyqle": "Es bleibt eingegrenzt. Schließen und eine saubere Kopie starten"
+        "cyqle": {
+          "name": "Ein Cyqle-Desktop",
+          "mistake": "Ein Fehler bleibt auf diesem Desktop",
+          "stuck": "Hängt er fest, siehst du es und greifst ein"
         }
-      ]
+      }
     },
     "features": {
       "title": "Was jeder Desktop deinem Agenten mitgibt",

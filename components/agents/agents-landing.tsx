@@ -15,6 +15,7 @@ import {
 } from '@/components/ui/accordion';
 import { Reveal, Stagger, StaggerItem } from '@/components/about/reveal';
 import SandboxDemo, { type SandboxLabels } from '@/components/agents/sandbox-demo';
+import ComparePanels from '@/components/agents/compare-panels';
 import CollabDemo, { type CollabLabels } from '@/components/agents/collab-demo';
 import { AGENT_MARKS, WorksWith } from '@/components/agents/agent-marks';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
@@ -45,12 +46,6 @@ export default async function AgentsLanding({ locale, variant }: Props) {
   const pricing = await getPricing();
   const { free, max } = pricing.plans;
 
-  const compareRows = t.raw('compare.rows') as Array<{
-    label: string;
-    laptop: string;
-    headless: string;
-    cyqle: string;
-  }>;
   const features = t.raw('features.items') as Array<{
     label: string;
     title: string;
@@ -65,7 +60,6 @@ export default async function AgentsLanding({ locale, variant }: Props) {
     description: string;
   }>;
   const collabLabels = t.raw('collab.demo') as CollabLabels;
-  const columns = ['laptop', 'headless', 'cyqle'] as const;
 
   return (
     <div className="min-h-screen overflow-hidden bg-transparent text-foreground">
@@ -134,96 +128,19 @@ export default async function AgentsLanding({ locale, variant }: Props) {
         </div>
       </section>
 
-      {/* Where should your agent run? */}
+      {/* Why not your laptop or a VPS */}
       <section className="relative z-10 bg-gradient-to-b from-[#08182b] to-black/70 py-24">
         <div className="container mx-auto max-w-6xl px-4">
           <Reveal>
-            <h2 className="mb-4 text-center text-3xl font-bold text-white md:text-4xl">
+            <h2 className="mb-4 text-balance text-center text-3xl font-bold text-white md:text-4xl">
               {t('compare.title')}
             </h2>
-            <p className="mx-auto mb-14 max-w-2xl text-center text-lg text-gray-400">
+            <p className="mx-auto mb-14 max-w-2xl text-balance text-center text-lg text-gray-400">
               {t('compare.intro')}
             </p>
           </Reveal>
           <Reveal delay={0.1}>
-            <table className="hidden w-full table-fixed border-separate border-spacing-0 text-left md:table">
-              <thead>
-                <tr>
-                  <td className="w-[19%] pb-4 pt-4" />
-                  <th scope="col" className="px-5 pb-4 pt-4 text-sm font-semibold text-gray-400">
-                    {t('compare.columns.laptop')}
-                  </th>
-                  <th scope="col" className="px-5 pb-4 pt-4 text-sm font-semibold text-gray-400">
-                    {t('compare.columns.headless')}
-                  </th>
-                  <th
-                    scope="col"
-                    className="rounded-t-xl border-x border-t border-dashed border-teal-400/50 bg-teal-400/[0.04] px-5 pb-4 pt-4 text-sm font-semibold text-teal-200"
-                  >
-                    {t('compare.columns.cyqle')}
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {compareRows.map((row, index) => {
-                  const last = index === compareRows.length - 1;
-                  return (
-                    <tr key={row.label}>
-                      <th
-                        scope="row"
-                        className="border-t border-gray-800 py-5 pr-4 align-top font-mono text-xs font-normal uppercase tracking-wider text-gray-400"
-                      >
-                        {row.label}
-                      </th>
-                      <td className="border-t border-gray-800 px-5 py-5 align-top text-gray-400">
-                        {row.laptop}
-                      </td>
-                      <td className="border-t border-gray-800 px-5 py-5 align-top text-gray-400">
-                        {row.headless}
-                      </td>
-                      <td
-                        className={`border-x border-t border-dashed border-x-teal-400/50 border-t-gray-800 bg-teal-400/[0.04] px-5 py-5 align-top text-gray-100 ${
-                          last ? 'rounded-b-xl border-b border-b-teal-400/50' : ''
-                        }`}
-                      >
-                        {row.cyqle}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-            <dl className="space-y-4 md:hidden">
-              {compareRows.map((row) => (
-                <div
-                  key={row.label}
-                  className="rounded-xl border border-gray-800 bg-gray-900/40 p-5"
-                >
-                  <dt className="mb-3 font-mono text-xs uppercase tracking-wider text-gray-400">
-                    {row.label}
-                  </dt>
-                  {columns.map((column) => (
-                    <dd
-                      key={column}
-                      className={`mt-2 text-sm ${
-                        column === 'cyqle'
-                          ? 'rounded-lg border border-dashed border-teal-400/50 bg-teal-400/[0.04] p-3 text-gray-100'
-                          : 'text-gray-400'
-                      }`}
-                    >
-                      <span
-                        className={`block text-xs font-semibold ${
-                          column === 'cyqle' ? 'text-teal-200' : 'text-gray-400'
-                        }`}
-                      >
-                        {t(`compare.columns.${column}`)}
-                      </span>
-                      {row[column]}
-                    </dd>
-                  ))}
-                </div>
-              ))}
-            </dl>
+            <ComparePanels labels={demoLabels} />
           </Reveal>
         </div>
       </section>

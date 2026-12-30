@@ -286,45 +286,25 @@
       }
     },
     "compare": {
-      "title": "Onde seu agente deveria rodar?",
-      "intro": "Um agente que clica e digita precisa de um computador inteiro. A questão é de quem.",
-      "columns": {
-        "laptop": "Seu notebook",
-        "headless": "Serviço de navegador headless",
-        "cyqle": "Desktop Cyqle"
-      },
-      "rows": [
-        {
-          "label": "O que ele alcança",
-          "laptop": "Seus arquivos, suas contas logadas, sua rede",
-          "headless": "Um navegador, e nada mais",
-          "cyqle": "Um desktop só dele, com apenas o que você colocar lá"
+      "title": "Seu agente precisa de um computador. Não dê o seu a ele.",
+      "intro": "Mais cedo ou mais tarde ele vai errar ou travar em um login. Onde ele roda decide o tamanho do problema.",
+      "places": {
+        "laptop": {
+          "name": "Seu notebook",
+          "mistake": "Um erro atinge seus próprios arquivos e contas",
+          "stuck": "Se ele travar, você vê e assume o controle"
         },
-        {
-          "label": "Quando ele trava",
-          "laptop": "Você larga tudo para destravar",
-          "headless": "Ler logs, chutar, rodar de novo",
-          "cyqle": "Você abre o mesmo desktop e assume o controle"
+        "server": {
+          "name": "Uma VPS",
+          "mistake": "Um erro fica no servidor",
+          "stuck": "Se ele travar, você não vê a tela"
         },
-        {
-          "label": "Ponto de partida",
-          "laptop": "O que estiver na sua máquina hoje",
-          "headless": "Limpo, mas só navegador",
-          "cyqle": "Um snapshot configurado uma vez, idêntico em toda execução"
-        },
-        {
-          "label": "Dez execuções ao mesmo tempo",
-          "laptop": "Uma máquina, uma execução",
-          "headless": "Sim",
-          "cyqle": "Sim, um clone por execução"
-        },
-        {
-          "label": "Quando uma execução dá errado",
-          "laptop": "Deu errado na sua máquina",
-          "headless": "Fica contido",
-          "cyqle": "Fica contido. Feche e inicie uma cópia limpa"
+        "cyqle": {
+          "name": "Um desktop Cyqle",
+          "mistake": "Um erro fica nesse desktop",
+          "stuck": "Se ele travar, você vê e assume o controle"
         }
-      ]
+      }
     },
     "features": {
       "title": "O que cada desktop dá ao seu agente",

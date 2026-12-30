@@ -286,45 +286,25 @@
       }
     },
     "compare": {
-      "title": "¿Dónde debería correr tu agente?",
-      "intro": "Un agente que hace clic y escribe necesita una computadora entera. La pregunta es de quién.",
-      "columns": {
-        "laptop": "Tu laptop",
-        "headless": "Servicio de navegador headless",
-        "cyqle": "Escritorio de Cyqle"
-      },
-      "rows": [
-        {
-          "label": "A qué puede llegar",
-          "laptop": "Tus archivos, tus cuentas abiertas, tu red",
-          "headless": "Un navegador y nada más",
-          "cyqle": "Un escritorio propio, con solo lo que tú pongas ahí"
+      "title": "Tu agente necesita una computadora. No le des la tuya.",
+      "intro": "Tarde o temprano va a cometer un error o atascarse en un inicio de sesión. Dónde corre decide qué tan grave es.",
+      "places": {
+        "laptop": {
+          "name": "Tu laptop",
+          "mistake": "Un error llega a tus propios archivos y cuentas",
+          "stuck": "Si se atasca, lo ves y tomas el control"
         },
-        {
-          "label": "Cuando se atasca",
-          "laptop": "Dejas lo que estás haciendo para desatascarlo",
-          "headless": "Leer logs, adivinar, volver a correrlo",
-          "cyqle": "Abres el mismo escritorio y tomas el control"
+        "server": {
+          "name": "Un VPS",
+          "mistake": "Un error se queda en el servidor",
+          "stuck": "Si se atasca, no puedes ver la pantalla"
         },
-        {
-          "label": "Punto de partida",
-          "laptop": "Lo que haya hoy en tu máquina",
-          "headless": "Limpio, pero solo navegador",
-          "cyqle": "Un snapshot que configuras una vez, idéntico en cada ejecución"
-        },
-        {
-          "label": "Diez ejecuciones a la vez",
-          "laptop": "Una máquina, una ejecución",
-          "headless": "Sí",
-          "cyqle": "Sí, un clon por ejecución"
-        },
-        {
-          "label": "Cuando una ejecución sale mal",
-          "laptop": "Salió mal en tu máquina",
-          "headless": "Queda contenida",
-          "cyqle": "Queda contenida. La cierras e inicias una copia limpia"
+        "cyqle": {
+          "name": "Un escritorio de Cyqle",
+          "mistake": "Un error se queda en ese escritorio",
+          "stuck": "Si se atasca, lo ves y tomas el control"
         }
-      ]
+      }
     },
     "features": {
       "title": "Lo que cada escritorio le da a tu agente",
