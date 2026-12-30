@@ -17,9 +17,9 @@
     "title": "Ein Preismodell, das mit dir skaliert",
     "descriptionMonthly": "Starte kostenlos. Monatstarife ab {from}/Monat pro Desktop — KI-Credits inklusive.",
     "descriptionYearly": "Starte kostenlos. Jahrestarife ab {from}/Monat pro Desktop — KI-Credits inklusive.",
-    "descriptionPayAsYouGo": "Starte kostenlos. Pay as you go ab {from} $/Credit — {hours} Stunden Cloud-Desktop für weniger als einen Kaffee. KI-Credits inklusive.",
+    "descriptionPayAsYouGo": "Starte kostenlos. Danach zahlst du ab {from} pro Stunde, nur für die genutzte Zeit. KI-Credits inklusive.",
     "monthly": "/Monat",
-    "credit": "/Credit",
+    "hour": "/Stunde",
     "monthlyLabel": "Monatlich",
     "yearlyLabel": "Jährlich",
     "yearlySaving": "{months} Monate gratis",
@@ -29,7 +29,7 @@
     "yearlyRefund": "Volle Rückerstattung innerhalb von 14 Tagen",
     "noCard": "Keine Kreditkarte",
     "payAsYouGoLabel": "Pay as you go",
-    "billingLegend": "Tägliche Abrechnung nach tatsächlicher Nutzung",
+    "billingLegend": "0 $ heute. Deine Karte wird einmal im Monat belastet, nur für die genutzten Stunden.",
     "perDesktop": "pro Desktop",
     "perDesktopTaxIncluded": "pro Desktop, inkl. Steuern",
     "plans": {
@@ -90,7 +90,7 @@
         }
       }
     },
-    "creditEqualsHours": "1 Credit = {hours} Std. Desktop-Zeit",
+    "creditEqualsHours": "Auf deiner Rechnung: {price} pro Credit, 1 Credit = {hours} Stunden",
     "aiCreditsTooltip": "Monatliche Credits für den eingebauten KI-Agenten von Cyqle. Jederzeit mit Credit-Packs aufladen.",
     "creditPacks": {
       "title": "KI-Credit-Packs",

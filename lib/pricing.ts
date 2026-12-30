@@ -58,9 +58,16 @@ export type Currency = 'usd' | 'inr';
 // no paise, so ₹374.25 shows as ₹375.
 export function fmtMoney(amount: number, currency: Currency, locale?: string): string {
   if (currency === 'inr') return `₹${Math.ceil(amount).toLocaleString('en-IN')}`;
-  const price = amount.toFixed(Number.isInteger(amount) ? 0 : 2);
-  return locale === 'fr' || locale === 'de' ? `${price} $` : `$${price}`;
+  return dollars(amount.toFixed(Number.isInteger(amount) ? 0 : 2), locale);
 }
+
+// What an hour costs on a plan. It can include a fraction of a cent: $0.02, but $0.077.
+export function fmtHourly(plan: PlanData, creditHours: number, locale?: string): string {
+  return dollars((plan.creditPrice / creditHours).toFixed(3).replace(/0$/, ''), locale);
+}
+
+const dollars = (price: string, locale?: string) =>
+  locale === 'fr' || locale === 'de' ? `${price} $` : `$${price}`;
 
 // The plans with their monthly and yearly prices in one currency.
 export function plansIn(currency: Currency, plans: PricingData['plans']): PricingData['plans'] {

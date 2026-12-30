@@ -17,9 +17,9 @@
     "title": "随团队规模灵活伸缩的定价",
     "descriptionMonthly": "免费起步。包月方案每桌面 {from}/月起——内含 AI 积分。",
     "descriptionYearly": "免费起步。按年方案每桌面 {from}/月起——内含 AI 积分。",
-    "descriptionPayAsYouGo": "免费起步。按量付费低至 ${from}/积分——不到一杯咖啡的价格，畅享 {hours} 小时云桌面。内含 AI 积分。",
+    "descriptionPayAsYouGo": "免费起步。之后每小时 {from} 起，只按实际使用时长付费。内含 AI 积分。",
     "monthly": "/月",
-    "credit": "/积分",
+    "hour": "/小时",
     "monthlyLabel": "包月",
     "yearlyLabel": "按年",
     "yearlySaving": "送 {months} 个月",
@@ -29,7 +29,7 @@
     "yearlyRefund": "14 天内可全额退款",
     "noCard": "无需信用卡",
     "payAsYouGoLabel": "按量付费",
-    "billingLegend": "按实际用量每日计费",
+    "billingLegend": "今天支付 $0。每月从你的银行卡扣款一次，只收取实际使用时长的费用。",
     "perDesktop": "每桌面",
     "perDesktopTaxIncluded": "每台桌面，含税",
     "plans": {
@@ -90,7 +90,7 @@
         }
       }
     },
-    "creditEqualsHours": "1 积分 = {hours} 小时桌面使用时长",
+    "creditEqualsHours": "账单上显示：每积分 {price}，1 积分 = {hours} 小时",
     "aiCreditsTooltip": "Cyqle 内置 AI 智能体的每月积分。可随时通过积分包充值。",
     "creditPacks": {
       "title": "AI 积分包",

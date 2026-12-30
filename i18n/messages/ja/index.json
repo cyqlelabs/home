@@ -17,9 +17,9 @@
     "title": "あなたとともにスケールする料金",
     "descriptionMonthly": "無料でスタート。月額プランはデスクトップあたり月額{from}から——AIクレジット込み。",
     "descriptionYearly": "無料でスタート。年額プランはデスクトップあたり月額換算{from}から——AIクレジット込み。",
-    "descriptionPayAsYouGo": "無料でスタート。従量課金は1クレジット${from}から——コーヒー1杯より安く、クラウドデスクトップを{hours}時間。AIクレジット込み。",
+    "descriptionPayAsYouGo": "無料でスタート。その後は1時間{from}から、使った時間分だけのお支払い。AIクレジット込み。",
     "monthly": "/月",
-    "credit": "/クレジット",
+    "hour": "/時間",
     "monthlyLabel": "月額",
     "yearlyLabel": "年額",
     "yearlySaving": "{months}か月分無料",
@@ -29,7 +29,7 @@
     "yearlyRefund": "14日以内なら全額返金",
     "noCard": "クレジットカード不要",
     "payAsYouGoLabel": "従量課金",
-    "billingLegend": "実際の使用量に応じて日次課金",
+    "billingLegend": "本日のお支払いは $0。使った時間分だけを月に一度カードに請求します。",
     "perDesktop": "デスクトップあたり",
     "perDesktopTaxIncluded": "デスクトップ1台あたり・税込",
     "plans": {
@@ -90,7 +90,7 @@
         }
       }
     },
-    "creditEqualsHours": "1クレジット = デスクトップ利用{hours}時間",
+    "creditEqualsHours": "請求書の表記: 1クレジット {price}、1クレジット = {hours}時間",
     "aiCreditsTooltip": "Cyqleの内蔵AIエージェント用の月間クレジット。クレジットパックでいつでもチャージできます。",
     "creditPacks": {
       "title": "AIクレジットパック",

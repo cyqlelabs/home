@@ -17,9 +17,9 @@
     "title": "Precios que escalan contigo",
     "descriptionMonthly": "Empieza gratis. Planes mensuales desde {from}/mes por escritorio — con créditos de IA incluidos.",
     "descriptionYearly": "Empieza gratis. Planes anuales desde {from}/mes por escritorio — con créditos de IA incluidos.",
-    "descriptionPayAsYouGo": "Empieza gratis. Paga desde ${from}/crédito — {hours} horas de escritorio cloud por menos que un café. Con créditos de IA incluidos.",
+    "descriptionPayAsYouGo": "Empieza gratis. Después paga desde {from} la hora, solo por el tiempo que uses. Con créditos de IA incluidos.",
     "monthly": "/mes",
-    "credit": "/crédito",
+    "hour": "/hora",
     "monthlyLabel": "Mensual",
     "yearlyLabel": "Anual",
     "yearlySaving": "{months} meses gratis",
@@ -29,7 +29,7 @@
     "yearlyRefund": "Reembolso completo en los primeros 14 días",
     "noCard": "Sin tarjeta de crédito",
     "payAsYouGoLabel": "Pagas lo que usas",
-    "billingLegend": "Se cobra a diario, solo por uso real",
+    "billingLegend": "$0 hoy. Cobramos a tu tarjeta una vez al mes, solo por las horas que uses.",
     "perDesktop": "por escritorio",
     "perDesktopTaxIncluded": "por escritorio, impuestos incluidos",
     "plans": {
@@ -90,7 +90,7 @@
         }
       }
     },
-    "creditEqualsHours": "1 crédito = {hours} hs de escritorio",
+    "creditEqualsHours": "En tu factura: {price} por crédito, 1 crédito = {hours} horas",
     "aiCreditsTooltip": "Créditos mensuales para el agente de IA integrado de Cyqle. Recarga cuando quieras con packs de créditos.",
     "creditPacks": {
       "title": "Packs de créditos de IA",

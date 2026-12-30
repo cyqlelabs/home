@@ -17,9 +17,9 @@
     "title": "Pricing That Scales With You",
     "descriptionMonthly": "Start free. Monthly plans from {from}/month per desktop — AI credits included.",
     "descriptionYearly": "Start free. Yearly plans from {from}/month per desktop — AI credits included.",
-    "descriptionPayAsYouGo": "Start free. Pay as you go from ${from}/credit — {hours} hours of cloud desktop for less than a coffee. AI credits included.",
+    "descriptionPayAsYouGo": "Start free. Then pay from {from} an hour, only for the time you use. AI credits included.",
     "monthly": "/month",
-    "credit": "/credit",
+    "hour": "/hour",
     "monthlyLabel": "Monthly",
     "yearlyLabel": "Yearly",
     "yearlySaving": "{months} months free",
@@ -29,7 +29,7 @@
     "yearlyRefund": "Full refund within 14 days",
     "noCard": "No credit card",
     "payAsYouGoLabel": "Pay as You Go",
-    "billingLegend": "Billed daily for actual usage",
+    "billingLegend": "$0 today. Your card is charged once a month, only for the hours you use.",
     "perDesktop": "per desktop",
     "perDesktopTaxIncluded": "per desktop, tax included",
     "plans": {
@@ -90,7 +90,7 @@
         }
       }
     },
-    "creditEqualsHours": "1 credit = {hours} hrs of desktop time",
+    "creditEqualsHours": "On your bill: {price} per credit, 1 credit = {hours} hours",
     "aiCreditsTooltip": "Monthly credits for Cyqle's built-in AI agent. Top up anytime with credit packs.",
     "creditPacks": {
       "title": "AI credit packs",

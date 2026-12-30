@@ -12,7 +12,7 @@ import {
 import CodeRun, { type CodeRunLabels } from '@/components/linux-api/code-run';
 import CostCalculator, { type CostLabels } from '@/components/linux-api/cost-calculator';
 import { DOCS, KEY_SIGNUP, PRIMARY } from '@/components/linux-api/links';
-import { fmtMoney, getPricing } from '@/lib/pricing';
+import { fmtHourly, getPricing } from '@/lib/pricing';
 
 const WRAP = 'mx-auto w-full max-w-6xl px-5 sm:px-8';
 const H2 =
@@ -28,7 +28,7 @@ export default async function LinuxApiLanding({ locale }: { locale: string }) {
 
   const values = {
     hours: free.monthlyMinutes / 60,
-    hourly: fmtMoney(hourly, 'usd', locale),
+    hourly: fmtHourly(lite, pricing.creditHours, locale),
     vcpu: max.vcpu,
     ram: max.ramGB,
     gbps: lite.bandwidthMbps / 1000,

@@ -5,7 +5,7 @@ import { useLocale } from 'next-intl';
 import { PRIMARY, planSignup, KEY_SIGNUP } from '@/components/linux-api/links';
 import TrackedLink from '@/components/tracked-link';
 import { useLivePricing } from '@/hooks/use-live-pricing';
-import { fmtMoney, type PlanKey, type PricingData } from '@/lib/pricing';
+import { fmtHourly, fmtMoney, type PlanKey, type PricingData } from '@/lib/pricing';
 
 export interface CostLabels {
   size: string;
@@ -70,10 +70,10 @@ export default function CostCalculator({
 
   const hours = (jobs * minutes * DAYS) / 60;
   const { kind, total, machines } = quote(hours, plan, pricing);
-  const { monthly, creditPrice, vcpu, ramGB } = pricing.plans[plan];
+  const { monthly, vcpu, ramGB } = pricing.plans[plan];
   const values = {
     price: fmtMoney(monthly, 'usd', locale),
-    hourly: fmtMoney(creditPrice / pricing.creditHours, 'usd', locale),
+    hourly: fmtHourly(pricing.plans[plan], pricing.creditHours, locale),
     freeHours: pricing.plans.free.monthlyMinutes / 60,
     count: machines,
   };

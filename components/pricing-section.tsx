@@ -27,7 +27,14 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { useLivePricing } from '@/hooks/use-live-pricing';
 import { usePlanCurrency } from '@/hooks/use-plan-currency';
-import { fmtMoney, plansIn, type Currency, type PlanData, type PricingData } from '@/lib/pricing';
+import {
+  fmtHourly,
+  fmtMoney,
+  plansIn,
+  type Currency,
+  type PlanData,
+  type PricingData,
+} from '@/lib/pricing';
 
 type ProTier = 'standard' | 'turbo' | 'max';
 type PlanId = 'free' | 'lite' | 'pro';
@@ -166,8 +173,7 @@ export default function PricingSection({ pricing: builtPricing }: { pricing: Pri
             })}
           {pricingMode === 'payAsYouGo' &&
             t('descriptionPayAsYouGo', {
-              from: pricing.plans.lite.creditPrice.toFixed(2),
-              hours: pricing.creditHours,
+              from: fmtHourly(pricing.plans.lite, pricing.creditHours, locale),
             })}
         </p>
 
@@ -436,11 +442,11 @@ type PaidPriceProps = {
 const PRICE = 'text-5xl font-bold tracking-tight tabular-nums text-white';
 
 function PaidPrice(props: PaidPriceProps) {
-  const { t, mode, currency, planData } = props;
+  const { t, mode, currency, planData, creditHours } = props;
   const price = {
     monthly: fmtMoney(planData.monthly, currency),
     yearly: fmtMoney(planData.yearly / 12, currency),
-    payAsYouGo: `$${planData.creditPrice.toFixed(2)}`,
+    payAsYouGo: fmtHourly(planData, creditHours),
   }[mode];
 
   return (
@@ -452,7 +458,7 @@ function PaidPrice(props: PaidPriceProps) {
             <del className="mr-1.5">{fmtMoney(planData.monthly, currency)}</del>
           )}
           {mode === 'payAsYouGo' ? (
-            t('credit')
+            t('hour')
           ) : (
             <>
               {t('monthly')}
@@ -479,7 +485,10 @@ function PriceNote(props: PaidPriceProps) {
     return (
       <div className="mt-4 text-sm">
         <p className="font-semibold text-green-400">
-          {t('creditEqualsHours', { hours: creditHours })}
+          {t('creditEqualsHours', {
+            price: fmtMoney(planData.creditPrice, 'usd'),
+            hours: creditHours,
+          })}
         </p>
         <p className="mt-1 text-gray-400">{t('billingLegend')}</p>
       </div>

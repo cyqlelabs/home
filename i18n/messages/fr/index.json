@@ -17,9 +17,9 @@
     "title": "Des tarifs qui s'adaptent à vous",
     "descriptionMonthly": "Commencez gratuitement. Formules mensuelles à partir de {from}/mois par bureau — crédits IA inclus.",
     "descriptionYearly": "Commencez gratuitement. Formules annuelles à partir de {from}/mois par bureau — crédits IA inclus.",
-    "descriptionPayAsYouGo": "Commencez gratuitement. Payez à l'usage dès {from} $/crédit — {hours} heures de bureau cloud pour moins cher qu'un café. Crédits IA inclus.",
+    "descriptionPayAsYouGo": "Commencez gratuitement. Payez ensuite à partir de {from} l'heure, uniquement pour le temps utilisé. Crédits IA inclus.",
     "monthly": "/mois",
-    "credit": "/crédit",
+    "hour": "/heure",
     "monthlyLabel": "Mensuel",
     "yearlyLabel": "Annuel",
     "yearlySaving": "{months} mois offerts",
@@ -29,7 +29,7 @@
     "yearlyRefund": "Remboursement intégral sous 14 jours",
     "noCard": "Sans carte bancaire",
     "payAsYouGoLabel": "Paiement à l'usage",
-    "billingLegend": "Facturation quotidienne selon l'usage réel",
+    "billingLegend": "0 $ aujourd'hui. Votre carte est débitée une fois par mois, uniquement pour les heures utilisées.",
     "perDesktop": "par bureau",
     "perDesktopTaxIncluded": "par bureau, taxes comprises",
     "plans": {
@@ -90,7 +90,7 @@
         }
       }
     },
-    "creditEqualsHours": "1 crédit = {hours} h d'utilisation du bureau",
+    "creditEqualsHours": "Sur votre facture : {price} par crédit, 1 crédit = {hours} heures",
     "aiCreditsTooltip": "Crédits mensuels pour l'agent IA intégré de Cyqle. Rechargez à tout moment avec des packs de crédits.",
     "creditPacks": {
       "title": "Packs de crédits IA",
