@@ -6,6 +6,7 @@ import ParallaxBackground from '@/components/parallax-background';
 import PricingSection from '@/components/pricing-section';
 import { LiteNote, LitePrice } from '@/components/agents/lite-price';
 import TrackedLink from '@/components/tracked-link';
+import { emphasis } from '@/components/emphasis';
 import { Button } from '@/components/ui/button';
 import {
   Accordion,
@@ -91,7 +92,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
             </div>
             <div className="reveal-on-load [animation-delay:0.18s]">
               <p className="mx-auto mt-6 max-w-xl text-pretty text-lg text-gray-300 md:text-xl lg:mx-0">
-                {t('hero.subtitle')}
+                {t.rich('hero.subtitle', emphasis)}
               </p>
             </div>
             <div className="reveal-on-load [animation-delay:0.28s]">
@@ -136,7 +137,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
               {t('compare.title')}
             </h2>
             <p className="mx-auto mb-14 max-w-2xl text-balance text-center text-lg text-gray-400">
-              {t('compare.intro')}
+              {t.rich('compare.intro', emphasis)}
             </p>
           </Reveal>
           <Reveal delay={0.1}>
@@ -180,7 +181,7 @@ export default async function AgentsLanding({ locale, variant }: Props) {
               <h2 className="mb-4 text-3xl font-bold text-white md:text-4xl">
                 {t('collab.title')}
               </h2>
-              <p className="mb-8 text-lg text-gray-400">{t('collab.intro')}</p>
+              <p className="mb-8 text-lg text-gray-400">{t.rich('collab.intro', emphasis)}</p>
               <ul className="space-y-6">
                 {collabItems.map((item) => (
                   <li key={item.label} className="border-t border-gray-800 pt-5">
@@ -356,7 +357,9 @@ export default async function AgentsLanding({ locale, variant }: Props) {
               <h2 className="text-3xl font-bold text-white [text-wrap:balance] md:text-4xl">
                 {t('api.title')}
               </h2>
-              <p className="text-lg leading-relaxed text-gray-300">{t('api.description')}</p>
+              <p className="text-lg leading-relaxed text-gray-300">
+                {t.rich('api.description', emphasis)}
+              </p>
             </Reveal>
           </div>
 

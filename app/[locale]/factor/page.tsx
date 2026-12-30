@@ -14,6 +14,7 @@ import Navbar from '@/components/navbar';
 import Footer from '@/components/footer';
 import ParallaxBackground from '@/components/parallax-background';
 import TrackedLink from '@/components/tracked-link';
+import { emphasis } from '@/components/emphasis';
 import { Button } from '@/components/ui/button';
 import {
   Accordion,
@@ -151,7 +152,7 @@ export default async function FactorPage({ params: { locale } }: Props) {
             </div>
           </div>
           <div className="reveal-on-load [animation-delay:0.5s]">
-            <p className="mt-8 text-sm text-gray-500">{t('hero.creditsNote')}</p>
+            <p className="mt-8 text-sm text-gray-500">{t.rich('hero.creditsNote', emphasis)}</p>
           </div>
         </div>
       </section>
@@ -164,7 +165,9 @@ export default async function FactorPage({ params: { locale } }: Props) {
             <h2 className="mb-3 text-center text-3xl font-bold text-white md:text-4xl">
               {t('demo.title')}
             </h2>
-            <p className="mx-auto mb-12 max-w-2xl text-center text-gray-400">{t('demo.caption')}</p>
+            <p className="mx-auto mb-12 max-w-2xl text-center text-gray-400">
+              {t.rich('demo.caption', emphasis)}
+            </p>
           </Reveal>
           <Reveal delay={0.15}>
             <CodriveDemo labels={demoLabels} />
@@ -239,7 +242,9 @@ export default async function FactorPage({ params: { locale } }: Props) {
                   {t('oversight.title')}
                 </h2>
               </div>
-              <p className="text-lg leading-relaxed text-gray-300">{t('oversight.description')}</p>
+              <p className="text-lg leading-relaxed text-gray-300">
+                {t.rich('oversight.description', emphasis)}
+              </p>
               <p className="mt-5 border-l-2 border-gray-700 pl-4 text-sm text-gray-500">
                 {t('oversight.byoNote')}
               </p>

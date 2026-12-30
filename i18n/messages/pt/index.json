@@ -140,11 +140,11 @@
       "ctaPrimary": "Ligar um desktop",
       "ctaSecondary": "Veja-o dirigir junto",
       "endorsement": "by Cyqle",
-      "creditsNote": "Funciona com créditos de IA pré-pagos. Quando eles acabam, as execuções param — você nunca é cobrado retroativamente."
+      "creditsNote": "Funciona com créditos de IA pré-pagos. Quando eles acabam, as execuções param — você <em>nunca</em> é cobrado retroativamente."
     },
     "demo": {
       "title": "Veja-o trabalhar. Assuma o volante.",
-      "caption": "Um padrão que vemos todo dia: o Factor trabalha, encontra um login que não deve ser dele e pergunta. Você entra com o seu próprio cursor e depois devolve. Mesmo desktop, sem cerimônia.",
+      "caption": "Um padrão que vemos todo dia: o Factor trabalha, encontra um login que não deve ser dele e <em>pergunta</em>. Você entra com o seu próprio cursor e depois devolve. Mesmo desktop, sem cerimônia.",
       "labels": {
         "agent": "Factor",
         "human": "você",
@@ -205,7 +205,7 @@
     },
     "oversight": {
       "title": "Supervisão humana por design",
-      "description": "O Factor foi feito para delegação supervisionada: visibilidade ao vivo de cada ação, tomada de controle a qualquer momento e registros de sessão reproduzíveis — o padrão de trabalho por trás dos requisitos modernos de supervisão humana, incluindo o EU AI Act. Você continua sendo a autoridade na sua máquina.",
+      "description": "O Factor foi feito para delegação supervisionada: visibilidade ao vivo de cada ação, tomada de controle a qualquer momento e registros de sessão reproduzíveis — o padrão de trabalho por trás dos requisitos modernos de supervisão humana, incluindo o EU AI Act. <em>Você</em> continua sendo a autoridade na sua máquina.",
       "byoNote": "O Cyqle também é um sandbox para os seus próprios agentes — traga-os quando quiser e combine-os com o Factor."
     },
     "faq": {
@@ -246,7 +246,7 @@
     "hero": {
       "eyebrowAds": "Um sandbox para seus agentes de IA",
       "title": "Um <box>computador</box> só para o seu agente",
-      "subtitle": "Um desktop na nuvem onde Claude Code, Codex, OpenClaw ou Hermes trabalha longe do seu notebook. Acompanhe ao vivo e assuma o controle quando ele travar em um login.",
+      "subtitle": "Um desktop na nuvem onde Claude Code, Codex, OpenClaw ou Hermes trabalha longe do seu notebook. <em>Acompanhe ao vivo</em> e <em>assuma o controle</em> quando ele travar em um login.",
       "ctaPrimary": "Conecte seu agente grátis",
       "ctaSecondary": "Ver a API",
       "note": "Plano gratuito: {hours} horas por mês. Sem cartão."
@@ -287,7 +287,7 @@
     },
     "compare": {
       "title": "Seu agente precisa de um computador. Não dê o seu a ele.",
-      "intro": "Mais cedo ou mais tarde ele vai errar ou travar em um login. Onde ele roda decide o tamanho do problema.",
+      "intro": "Mais cedo ou mais tarde ele vai errar ou travar em um login. <em>Onde</em> ele roda decide <em>o tamanho</em> do problema.",
       "places": {
         "laptop": {
           "name": "Seu notebook",
@@ -329,7 +329,7 @@
     "collab": {
       "eyebrow": "Juntos",
       "title": "Compartilhe o desktop, não a sua tela",
-      "intro": "Envie um link e outras pessoas entram no desktop que você e seu agente estão usando. Cada uma tem o próprio cursor, então ninguém espera a vez do mouse.",
+      "intro": "Envie um link e outras pessoas entram no desktop que você e seu agente estão usando. Cada uma tem <em>o próprio cursor</em>, então ninguém espera a vez do mouse.",
       "items": [
         {
           "label": "um link",
@@ -360,7 +360,7 @@
     "api": {
       "eyebrow": "API REST",
       "title": "Ou controle pelo seu próprio código",
-      "description": "Cada desktop é um endpoint da API. Seu agente lê a tela, move o próprio cursor, digita e executa comandos de shell. Seu código decide quando clonar um desktop e quando pausá-lo ou fechá-lo.",
+      "description": "Cada desktop é um endpoint da API. Seu agente lê a tela, move o próprio cursor, digita e executa comandos de shell. Seu código decide <em>quando</em> clonar um desktop e <em>quando</em> pausá-lo ou fechá-lo.",
       "codeLabel": "agent-run.sh",
       "comments": {
         "boot": "Inicie uma cópia limpa do seu snapshot",
@@ -532,11 +532,11 @@
     "problem": {
       "badge": "O problema",
       "title": "Toda ferramenta de colaboração é uma gambiarra",
-      "intro": "“Estão vendo minha tela?” não é colaboração. É narração.",
+      "intro": "“Estão vendo minha tela?” não é colaboração. É <em>narração</em>.",
       "scenario1": "Você já viveu isso. Uma pessoa controla, quatro descrevem onde clicar. Arquivos são exportados, enviados por e-mail e importados de novo. O controle é “solicitado”.",
       "scenario2": "Desenvolvedores levam a pior: ambientes que se desalinham até “na minha máquina funciona” virar um dar de ombros, bugs que só existem no CI, tardes inteiras reconstruindo um setup que funcionava na semana passada.",
       "scenario3": "E não é só com engenheiros. Agentes de suporte descrevem correções que poderiam simplesmente fazer. Equipes administrativas passam uma planilha de mão em mão na chamada, como o bastão de uma corrida de revezamento.",
-      "truth": "Parecem problemas diferentes. É um só: todo computador que você já usou foi projetado para um único usuário, e tudo que foi construído em cima herda esse pressuposto.",
+      "truth": "Parecem problemas diferentes. É <em>um só</em>: todo computador que você já usou foi projetado para um único usuário, e tudo que foi construído em cima herda esse pressuposto.",
       "solution": "Então quebramos o pressuposto."
     },
     "story": {
@@ -559,12 +559,12 @@
         "Pause uma sessão e a cobrança para; retome exatamente de onde parou",
         "Grave sessões e reproduza depois, para revisões, auditorias ou treinamento"
       ],
-      "note": "A colaboração está em todos os planos, inclusive no gratuito. Não é um extra pago. É a razão de ser do produto."
+      "note": "A colaboração está em todos os planos, inclusive no gratuito. Não é um extra pago. É <em>a razão de ser</em> do produto."
     },
     "agents": {
       "badge": "Para agentes de IA",
       "title": "No fim, os agentes precisavam da mesma coisa",
-      "paragraph1": "Um agente preso numa caixa de chat só consegue falar sobre o trabalho. Dê a ele um computador e ele faz o trabalho: abre aplicativos, roda comandos, navega, gerencia arquivos.",
+      "paragraph1": "Um agente preso numa caixa de chat só consegue <em>falar</em> sobre o trabalho. Dê a ele um computador e ele <em>faz</em> o trabalho: abre aplicativos, roda comandos, navega, gerencia arquivos.",
       "paragraph2": "No Cyqle, cada agente tem um desktop de verdade. Suba uma máquina limpa por execução. Configure uma vez, tire um snapshot e clone para execuções em paralelo. Coloque desktops pré-aquecidos nos seus pipelines de CI. Derrube tudo quando o trabalho terminar.",
       "paragraph3": "E como o desktop é multiplayer, o agente é só mais um usuário na máquina. Você vê o cursor dele se mover em tempo real. Se ele travar, você pega o seu próprio cursor e assume — mesma sessão, sem cerimônia.",
       "proof": "Factor, nosso agente integrado, funciona assim, e você também pode trazer seus próprios agentes.",
@@ -619,7 +619,7 @@
     "vision": {
       "badge": "Para onde vamos",
       "title": "Multiplayer não deveria ser um recurso",
-      "intro": "Todos os desktops dos últimos quarenta anos presumiram um único usuário. Achamos que os próximos presumem muitos — máquinas que pessoas e agentes compartilham, invocam e descartam com a facilidade de uma aba do navegador. Estamos construindo nessa direção:",
+      "intro": "Todos os desktops dos últimos quarenta anos presumiram <em>um único</em> usuário. Achamos que os próximos presumem <em>muitos</em> — máquinas que pessoas e agentes compartilham, invocam e descartam com a facilidade de uma aba do navegador. Estamos construindo nessa direção:",
       "future": [
         "Iniciar uma sessão do seu editor ou direto de um pull request",
         "Políticas de organização e perfis de máquina, de runners mínimos a estações com GPU",

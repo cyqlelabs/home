@@ -140,11 +140,11 @@
       "ctaPrimary": "Desktop einschalten",
       "ctaSecondary": "Sieh ihn mitsteuern",
       "endorsement": "by Cyqle",
-      "creditsNote": "Läuft auf vorausbezahlten KI-Credits. Sind sie aufgebraucht, stoppen die Läufe – dir wird nie nachträglich etwas berechnet."
+      "creditsNote": "Läuft auf vorausbezahlten KI-Credits. Sind sie aufgebraucht, stoppen die Läufe – dir wird <em>nie</em> nachträglich etwas berechnet."
     },
     "demo": {
       "title": "Sieh ihm bei der Arbeit zu. Übernimm das Steuer.",
-      "caption": "Ein Muster, das wir jeden Tag sehen: Factor arbeitet, stößt auf einen Login, der ihm nicht gehören sollte, und fragt nach. Du greifst mit deinem eigenen Cursor ein und gibst dann wieder ab. Gleicher Desktop, ohne Umstände.",
+      "caption": "Ein Muster, das wir jeden Tag sehen: Factor arbeitet, stößt auf einen Login, der ihm nicht gehören sollte, und <em>fragt nach</em>. Du greifst mit deinem eigenen Cursor ein und gibst dann wieder ab. Gleicher Desktop, ohne Umstände.",
       "labels": {
         "agent": "Factor",
         "human": "du",
@@ -205,7 +205,7 @@
     },
     "oversight": {
       "title": "Menschliche Aufsicht, von Grund auf",
-      "description": "Factor ist für beaufsichtigtes Delegieren gebaut: jede Aktion live sichtbar, Übernahme jederzeit möglich, Session-Aufzeichnungen zum Abspielen – das Arbeitsmuster hinter modernen Anforderungen an menschliche Aufsicht, einschließlich der EU-KI-Verordnung. Du bleibst die Autorität auf deiner Maschine.",
+      "description": "Factor ist für beaufsichtigtes Delegieren gebaut: jede Aktion live sichtbar, Übernahme jederzeit möglich, Session-Aufzeichnungen zum Abspielen – das Arbeitsmuster hinter modernen Anforderungen an menschliche Aufsicht, einschließlich der EU-KI-Verordnung. <em>Du</em> bleibst die Autorität auf deiner Maschine.",
       "byoNote": "Cyqle ist auch eine Sandbox für deine eigenen Agenten – bring sie jederzeit mit und kombiniere sie mit Factor."
     },
     "faq": {
@@ -246,7 +246,7 @@
     "hero": {
       "eyebrowAds": "Eine Sandbox für deine KI-Agenten",
       "title": "Ein eigener <box>Computer</box> für deinen Agenten",
-      "subtitle": "Ein Cloud-Desktop, auf dem Claude Code, Codex, OpenClaw oder Hermes fern von deinem Laptop arbeitet. Sieh live zu und übernimm, wenn er an einem Login hängen bleibt.",
+      "subtitle": "Ein Cloud-Desktop, auf dem Claude Code, Codex, OpenClaw oder Hermes fern von deinem Laptop arbeitet. <em>Sieh live zu</em> und <em>übernimm</em>, wenn er an einem Login hängen bleibt.",
       "ctaPrimary": "Agent kostenlos verbinden",
       "ctaSecondary": "Zur API",
       "note": "Kostenloser Tarif: {hours} Stunden pro Monat. Keine Kreditkarte nötig."
@@ -287,7 +287,7 @@
     },
     "compare": {
       "title": "Dein Agent braucht einen Computer. Gib ihm nicht deinen.",
-      "intro": "Früher oder später macht er einen Fehler oder bleibt an einem Login hängen. Wie schlimm das ist, hängt davon ab, wo er läuft.",
+      "intro": "Früher oder später macht er einen Fehler oder bleibt an einem Login hängen. <em>Wie schlimm</em> das ist, hängt davon ab, <em>wo</em> er läuft.",
       "places": {
         "laptop": {
           "name": "Dein Laptop",
@@ -329,7 +329,7 @@
     "collab": {
       "eyebrow": "Gemeinsam",
       "title": "Teile den Desktop, nicht deinen Bildschirm",
-      "intro": "Schick einen Link, und andere kommen auf den Desktop, den du und dein Agent nutzen. Jede Person hat ihren eigenen Cursor, niemand wartet auf die Maus.",
+      "intro": "Schick einen Link, und andere kommen auf den Desktop, den du und dein Agent nutzen. Jede Person hat <em>ihren eigenen Cursor</em>, niemand wartet auf die Maus.",
       "items": [
         {
           "label": "per Link",
@@ -360,7 +360,7 @@
     "api": {
       "eyebrow": "REST-API",
       "title": "Oder steuere ihn aus deinem eigenen Code",
-      "description": "Jeder Desktop ist ein API-Endpoint. Dein Agent liest den Bildschirm, bewegt seinen eigenen Cursor, tippt und führt Shell-Befehle aus. Dein Code entscheidet, wann ein Desktop geklont, pausiert oder geschlossen wird.",
+      "description": "Jeder Desktop ist ein API-Endpoint. Dein Agent liest den Bildschirm, bewegt seinen eigenen Cursor, tippt und führt Shell-Befehle aus. Dein Code entscheidet, <em>wann</em> ein Desktop geklont, pausiert oder geschlossen wird.",
       "codeLabel": "agent-run.sh",
       "comments": {
         "boot": "Eine saubere Kopie deines Snapshots starten",
@@ -532,11 +532,11 @@
     "problem": {
       "badge": "Das Problem",
       "title": "Jedes Kollaborationstool ist eine Notlösung",
-      "intro": "„Siehst du meinen Bildschirm?“ ist keine Zusammenarbeit. Das ist Kommentieren.",
+      "intro": "„Siehst du meinen Bildschirm?“ ist keine Zusammenarbeit. Das ist <em>Kommentieren</em>.",
       "scenario1": "Du kennst es. Eine Person steuert, vier beschreiben, wo geklickt werden soll. Dateien werden exportiert, gemailt, wieder importiert. Die Steuerung wird „angefordert“.",
       "scenario2": "Entwickler trifft es am härtesten: Umgebungen, die driften, bis „läuft auf meiner Maschine“ nur noch ein Schulterzucken ist, Bugs, die nur in der CI existieren, ganze Nachmittage, um ein Setup neu zu bauen, das letzte Woche noch lief.",
       "scenario3": "Und es betrifft nicht nur Engineers. Support-Mitarbeiter beschreiben Lösungen, die sie einfach ausführen könnten. Backoffice-Teams reichen eine Tabelle im Call herum wie einen Staffelstab.",
-      "truth": "Das sieht nach verschiedenen Problemen aus. Es ist eines: Jeder Computer, den du je benutzt hast, wurde für einen einzigen Nutzer entworfen — und alles, was darauf aufbaut, erbt diese Annahme.",
+      "truth": "Das sieht nach verschiedenen Problemen aus. Es ist <em>eines</em>: Jeder Computer, den du je benutzt hast, wurde für einen einzigen Nutzer entworfen — und alles, was darauf aufbaut, erbt diese Annahme.",
       "solution": "Also haben wir die Annahme gebrochen."
     },
     "story": {
@@ -559,12 +559,12 @@
         "Pausiere eine Session und die Abrechnung stoppt; mach genau dort weiter, wo du warst",
         "Zeichne Sessions auf und spiele sie ab — für Reviews, Audits oder Schulungen"
       ],
-      "note": "Zusammenarbeit gibt es in jedem Tarif, auch im kostenlosen. Sie ist kein Upsell — sie ist der ganze Sinn der Sache."
+      "note": "Zusammenarbeit gibt es in jedem Tarif, auch im kostenlosen. Sie ist kein Upsell — sie ist <em>der ganze Sinn</em> der Sache."
     },
     "agents": {
       "badge": "Für KI-Agenten",
       "title": "Es stellte sich heraus: Agenten brauchten dasselbe",
-      "paragraph1": "Ein Agent, der in einer Chatbox festsitzt, kann über Arbeit nur reden. Gib ihm einen Computer, und er kann sie erledigen: Apps öffnen, Befehle ausführen, browsen, Dateien verwalten.",
+      "paragraph1": "Ein Agent, der in einer Chatbox festsitzt, kann über Arbeit nur <em>reden</em>. Gib ihm einen Computer, und er kann sie <em>erledigen</em>: Apps öffnen, Befehle ausführen, browsen, Dateien verwalten.",
       "paragraph2": "Auf Cyqle bekommt jeder Agent einen echten Desktop. Starte pro Lauf eine saubere Maschine. Einmal konfigurieren, Snapshot erstellen, für parallele Läufe klonen. Häng vorgewärmte Desktops in deine CI-Pipelines. Reiß alles ab, wenn der Job erledigt ist.",
       "paragraph3": "Und weil der Desktop Multiplayer ist, ist der Agent einfach ein weiterer Nutzer an der Maschine. Du siehst seinen Cursor in Echtzeit. Bleibt er hängen, greifst du zu deinem eigenen Cursor und übernimmst — gleiche Session, ohne Umstände.",
       "proof": "Factor, unser integrierter Agent, arbeitet genau so, und du kannst auch deine eigenen Agenten mitbringen.",
@@ -619,7 +619,7 @@
     "vision": {
       "badge": "Wohin wir gehen",
       "title": "Multiplayer sollte kein Feature sein",
-      "intro": "Jeder Desktop der letzten vierzig Jahre ging von einem Nutzer aus. Wir glauben, die nächsten gehen von vielen aus — Maschinen, die Menschen und Agenten so leicht teilen, herbeirufen und wegwerfen wie einen Browser-Tab. Daran bauen wir:",
+      "intro": "Jeder Desktop der letzten vierzig Jahre ging von <em>einem</em> Nutzer aus. Wir glauben, die nächsten gehen von <em>vielen</em> aus — Maschinen, die Menschen und Agenten so leicht teilen, herbeirufen und wegwerfen wie einen Browser-Tab. Daran bauen wir:",
       "future": [
         "Eine Session direkt aus deinem Editor oder aus einem Pull Request starten",
         "Organisationsweite Richtlinien und Maschinenprofile, vom kleinen Runner bis zur GPU-Workstation",

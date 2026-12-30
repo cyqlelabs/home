@@ -140,11 +140,11 @@
       "ctaPrimary": "Accendi un desktop",
       "ctaSecondary": "Guardalo guidare con te",
       "endorsement": "by Cyqle",
-      "creditsNote": "Funziona con crediti AI prepagati. Quando finiscono, le esecuzioni si fermano — non ti viene mai addebitato nulla a posteriori."
+      "creditsNote": "Funziona con crediti AI prepagati. Quando finiscono, le esecuzioni si fermano — non ti viene <em>mai</em> addebitato nulla a posteriori."
     },
     "demo": {
       "title": "Guardalo lavorare. Prendi il volante.",
-      "caption": "Uno schema che vediamo ogni giorno: Factor lavora, incontra un login che non gli spetta e chiede. Tu intervieni con il tuo cursore, poi gli restituisci il controllo. Stesso desktop, senza cerimonie.",
+      "caption": "Uno schema che vediamo ogni giorno: Factor lavora, incontra un login che non gli spetta e <em>chiede</em>. Tu intervieni con il tuo cursore, poi gli restituisci il controllo. Stesso desktop, senza cerimonie.",
       "labels": {
         "agent": "Factor",
         "human": "tu",
@@ -205,7 +205,7 @@
     },
     "oversight": {
       "title": "Supervisione umana fin dalla progettazione",
-      "description": "Factor è costruito per la delega supervisionata: visibilità in tempo reale di ogni azione, subentro in qualsiasi momento e registrazioni delle sessioni riproducibili — lo schema di lavoro alla base dei moderni requisiti di supervisione umana, incluso l'EU AI Act. L'autorità sulla tua macchina resti tu.",
+      "description": "Factor è costruito per la delega supervisionata: visibilità in tempo reale di ogni azione, subentro in qualsiasi momento e registrazioni delle sessioni riproducibili — lo schema di lavoro alla base dei moderni requisiti di supervisione umana, incluso l'EU AI Act. L'autorità sulla tua macchina resti <em>tu</em>.",
       "byoNote": "Cyqle è anche una sandbox per i tuoi agenti — portali quando vuoi e affiancali a Factor."
     },
     "faq": {
@@ -246,7 +246,7 @@
     "hero": {
       "eyebrowAds": "Una sandbox per i tuoi agenti AI",
       "title": "Un <box>computer</box> tutto per il tuo agente",
-      "subtitle": "Un desktop nel cloud dove Claude Code, Codex, OpenClaw o Hermes lavora lontano dal tuo portatile. Guardalo dal vivo e prendi il controllo quando si blocca a un login.",
+      "subtitle": "Un desktop nel cloud dove Claude Code, Codex, OpenClaw o Hermes lavora lontano dal tuo portatile. <em>Guardalo dal vivo</em> e <em>prendi il controllo</em> quando si blocca a un login.",
       "ctaPrimary": "Collega il tuo agente gratis",
       "ctaSecondary": "Vedi l'API",
       "note": "Piano gratuito: {hours} ore al mese. Senza carta."
@@ -287,7 +287,7 @@
     },
     "compare": {
       "title": "Il tuo agente ha bisogno di un computer. Non dargli il tuo.",
-      "intro": "Prima o poi farà un errore o si bloccherà a un login. Quanto è grave dipende da dove gira.",
+      "intro": "Prima o poi farà un errore o si bloccherà a un login. <em>Quanto</em> è grave dipende da <em>dove</em> gira.",
       "places": {
         "laptop": {
           "name": "Il tuo portatile",
@@ -329,7 +329,7 @@
     "collab": {
       "eyebrow": "Insieme",
       "title": "Condividi il desktop, non lo schermo",
-      "intro": "Invia un link e altre persone entrano nel desktop che usi con il tuo agente. Ognuna ha il proprio cursore, così nessuno aspetta il mouse.",
+      "intro": "Invia un link e altre persone entrano nel desktop che usi con il tuo agente. Ognuna ha <em>il proprio cursore</em>, così nessuno aspetta il mouse.",
       "items": [
         {
           "label": "un link",
@@ -360,7 +360,7 @@
     "api": {
       "eyebrow": "API REST",
       "title": "Oppure guidalo dal tuo codice",
-      "description": "Ogni desktop è un endpoint dell'API. Il tuo agente legge lo schermo, muove il suo cursore, scrive ed esegue comandi shell. Il tuo codice decide quando clonare un desktop e quando metterlo in pausa o chiuderlo.",
+      "description": "Ogni desktop è un endpoint dell'API. Il tuo agente legge lo schermo, muove il suo cursore, scrive ed esegue comandi shell. Il tuo codice decide <em>quando</em> clonare un desktop e <em>quando</em> metterlo in pausa o chiuderlo.",
       "codeLabel": "agent-run.sh",
       "comments": {
         "boot": "Avvia una copia pulita del tuo snapshot",
@@ -532,11 +532,11 @@
     "problem": {
       "badge": "Il problema",
       "title": "Ogni strumento di collaborazione è un ripiego",
-      "intro": "«Vedi il mio schermo?» non è collaborazione. È telecronaca.",
+      "intro": "«Vedi il mio schermo?» non è collaborazione. È <em>telecronaca</em>.",
       "scenario1": "Lo hai vissuto anche tu. Una persona guida, quattro descrivono dove cliccare. I file vengono esportati, spediti via mail, reimportati. Il controllo si «richiede».",
       "scenario2": "Gli sviluppatori hanno la peggio: ambienti che vanno alla deriva finché «sulla mia macchina funziona» diventa un'alzata di spalle, bug che esistono solo in CI, interi pomeriggi a ricostruire un setup che la settimana scorsa funzionava.",
       "scenario3": "E non riguarda solo gli ingegneri. Gli agenti di supporto descrivono soluzioni che potrebbero semplicemente applicare. I team amministrativi si passano un foglio di calcolo durante la call come il testimone di una staffetta.",
-      "truth": "Sembrano problemi diversi. Sono uno solo: ogni computer che hai usato è stato progettato per un singolo utente, e tutto ciò che ci è stato costruito sopra eredita quell'assunto.",
+      "truth": "Sembrano problemi diversi. Sono <em>uno solo</em>: ogni computer che hai usato è stato progettato per un singolo utente, e tutto ciò che ci è stato costruito sopra eredita quell'assunto.",
       "solution": "Così abbiamo rotto l'assunto."
     },
     "story": {
@@ -559,12 +559,12 @@
         "Metti in pausa una sessione e la fatturazione si ferma; riprendi esattamente da dove eri",
         "Registra le sessioni e riproducile per review, audit o formazione"
       ],
-      "note": "La collaborazione c'è in ogni piano, incluso quello gratuito. Non è l'extra che ti vendiamo dopo: è il cuore del prodotto."
+      "note": "La collaborazione c'è in ogni piano, incluso quello gratuito. Non è l'extra che ti vendiamo dopo: è <em>il cuore</em> del prodotto."
     },
     "agents": {
       "badge": "Per gli agenti AI",
       "title": "A quanto pare, gli agenti avevano bisogno della stessa cosa",
-      "paragraph1": "Un agente chiuso in una chat può solo parlare del lavoro. Dagli un computer e il lavoro lo fa: apre applicazioni, esegue comandi, naviga, gestisce file.",
+      "paragraph1": "Un agente chiuso in una chat può solo <em>parlare</em> del lavoro. Dagli un computer e il lavoro lo <em>fa</em>: apre applicazioni, esegue comandi, naviga, gestisce file.",
       "paragraph2": "Su Cyqle ogni agente ha un desktop vero. Avvia una macchina pulita per ogni esecuzione. Configura una volta, fai lo snapshot e clonalo per esecuzioni parallele. Inserisci desktop preriscaldati nelle tue pipeline di CI. Smantella tutto quando il lavoro è finito.",
       "paragraph3": "E siccome il desktop è multiplayer, l'agente è solo un altro utente della macchina. Guardi il suo cursore muoversi in tempo reale. Se si blocca, prendi il tuo cursore e subentri — stessa sessione, senza cerimonie.",
       "proof": "Factor, il nostro agente integrato, funziona così, e puoi portare anche i tuoi agenti.",
@@ -619,7 +619,7 @@
     "vision": {
       "badge": "Dove stiamo andando",
       "title": "Il multiplayer non dovrebbe essere una funzionalità",
-      "intro": "Tutti i desktop degli ultimi quarant'anni presupponevano un solo utente. Crediamo che i prossimi ne presuppongano molti — macchine che persone e agenti condividono, evocano e scartano con la facilità di una scheda del browser. Stiamo costruendo in quella direzione:",
+      "intro": "Tutti i desktop degli ultimi quarant'anni presupponevano <em>un solo</em> utente. Crediamo che i prossimi ne presuppongano <em>molti</em> — macchine che persone e agenti condividono, evocano e scartano con la facilità di una scheda del browser. Stiamo costruendo in quella direzione:",
       "future": [
         "Avviare una sessione dal tuo editor o direttamente da una pull request",
         "Policy a livello di organizzazione e profili macchina, dai runner minimi alle workstation con GPU",

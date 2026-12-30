@@ -140,11 +140,11 @@
       "ctaPrimary": "Power On a Desktop",
       "ctaSecondary": "See it co-drive",
       "endorsement": "by Cyqle",
-      "creditsNote": "Runs on prepaid AI credits. When they run out, runs stop — you're never billed after the fact."
+      "creditsNote": "Runs on prepaid AI credits. When they run out, runs stop — you're <em>never billed</em> after the fact."
     },
     "demo": {
       "title": "Watch it work. Take the wheel.",
-      "caption": "A pattern we see every day: Factor works, hits a login it shouldn't own, and asks. You step in with your own cursor, then hand back. Same desktop, no ceremony.",
+      "caption": "A pattern we see every day: Factor works, hits a login it shouldn't own, and <em>asks</em>. You step in with your own cursor, then hand back. Same desktop, no ceremony.",
       "labels": {
         "agent": "Factor",
         "human": "you",
@@ -205,7 +205,7 @@
     },
     "oversight": {
       "title": "Human oversight by design",
-      "description": "Factor is built for supervised delegation: live visibility of every action, takeover at any moment, and replayable session records — the working pattern behind modern human-oversight requirements, including the EU AI Act. You stay the authority on your machine.",
+      "description": "Factor is built for supervised delegation: live visibility of every action, takeover at any moment, and replayable session records — the working pattern behind modern human-oversight requirements, including the EU AI Act. <em>You</em> stay the authority on your machine.",
       "byoNote": "Cyqle is also a sandbox for your own agents — bring them anytime and mix them with Factor."
     },
     "faq": {
@@ -246,7 +246,7 @@
     "hero": {
       "eyebrowAds": "A Sandbox for Your AI Agents",
       "title": "Your agent's own <box>computer</box>",
-      "subtitle": "A cloud desktop where Claude Code, Codex, OpenClaw or Hermes works away from your laptop. Watch it live, and step in when it gets stuck at a login.",
+      "subtitle": "A cloud desktop where Claude Code, Codex, OpenClaw or Hermes works away from your laptop. <em>Watch it live</em>, and <em>step in</em> when it gets stuck at a login.",
       "ctaPrimary": "Connect your agent, free",
       "ctaSecondary": "See the API",
       "note": "Free plan: {hours} hours a month. No card needed."
@@ -287,7 +287,7 @@
     },
     "compare": {
       "title": "Your agent needs a computer. Don't give it yours.",
-      "intro": "Sooner or later it will make a mistake or get stuck at a login. Where it runs decides how bad that is.",
+      "intro": "Sooner or later it will make a mistake or get stuck at a login. <em>Where</em> it runs decides <em>how bad</em> that is.",
       "places": {
         "laptop": {
           "name": "Your laptop",
@@ -329,7 +329,7 @@
     "collab": {
       "eyebrow": "Work together",
       "title": "Share the desktop, not your screen",
-      "intro": "Send a link and other people join the desktop you and your agent are using. Each of them gets their own cursor, so nobody waits for the mouse.",
+      "intro": "Send a link and other people join the desktop you and your agent are using. Each of them gets <em>their own cursor</em>, so nobody waits for the mouse.",
       "items": [
         {
           "label": "share a link",
@@ -360,7 +360,7 @@
     "api": {
       "eyebrow": "REST API",
       "title": "Or drive it from your own code",
-      "description": "Every desktop is an API endpoint. Your agent reads the screen, moves its own cursor, types, and runs shell commands. Your code decides when to clone a desktop and when to pause or close it.",
+      "description": "Every desktop is an API endpoint. Your agent reads the screen, moves its own cursor, types, and runs shell commands. Your code decides <em>when</em> to clone a desktop and <em>when</em> to pause or close it.",
       "codeLabel": "agent-run.sh",
       "comments": {
         "boot": "Boot a fresh copy of your snapshot",
@@ -532,11 +532,11 @@
     "problem": {
       "badge": "The Problem",
       "title": "Every collaboration tool is a workaround",
-      "intro": "\"Can you see my screen?\" is not collaboration. It's narration.",
+      "intro": "\"Can you see my screen?\" is not collaboration. It's <em>narration</em>.",
       "scenario1": "You've lived it. One person drives, four people describe what to click. Files get exported, mailed, re-imported. Control gets \"requested\".",
       "scenario2": "Developers get the worst of it: environments that drift until \"works on my machine\" becomes a shrug, bugs that only exist in CI, whole afternoons rebuilding a setup that worked last week.",
       "scenario3": "And it's not just engineers. Support agents describe fixes they could just perform. Back-office teams pass one spreadsheet around a call like a talking stick.",
-      "truth": "These look like different problems. They're one problem: every computer you've ever used was designed for a single user, and everything built on top inherits that assumption.",
+      "truth": "These look like different problems. They're <em>one</em> problem: every computer you've ever used was designed for a single user, and everything built on top inherits that assumption.",
       "solution": "So we broke the assumption."
     },
     "story": {
@@ -559,12 +559,12 @@
         "Pause a session and billing stops; resume exactly where you left off",
         "Record sessions and replay them for reviews, audits, or training"
       ],
-      "note": "Collaboration is on every tier, including the free one. It's not the upsell. It's the point."
+      "note": "Collaboration is on every tier, including the free one. It's not the upsell. It's <em>the point</em>."
     },
     "agents": {
       "badge": "For AI Agents",
       "title": "It turns out agents needed the same thing",
-      "paragraph1": "An agent trapped in a chat box can only talk about work. Give it a computer and it can do the work: open apps, run commands, browse, manage files.",
+      "paragraph1": "An agent trapped in a chat box can only <em>talk about</em> work. Give it a computer and it can <em>do</em> the work: open apps, run commands, browse, manage files.",
       "paragraph2": "On Cyqle, every agent gets a real desktop. Boot a clean machine per run. Configure once, snapshot, and clone it for parallel runs. Drop pre-warmed desktops into CI pipelines. Tear it all down when the job is done.",
       "paragraph3": "And because the desktop is multiplayer, the agent is just another user at the machine. You watch its cursor move in real time. If it stalls, you grab your own cursor and take over — same session, no ceremony.",
       "proof": "Factor, our built-in agent, works this way, and you can bring your own agents too.",
@@ -619,7 +619,7 @@
     "vision": {
       "badge": "Where We're Headed",
       "title": "Multiplayer shouldn't be a feature",
-      "intro": "Every desktop of the last forty years assumed one user. We think the next ones assume many — machines that people and agents share, summon, and discard as easily as a browser tab. We're building toward that:",
+      "intro": "Every desktop of the last forty years assumed <em>one</em> user. We think the next ones assume <em>many</em> — machines that people and agents share, summon, and discard as easily as a browser tab. We're building toward that:",
       "future": [
         "Start a session from your editor or straight from a pull request",
         "Org-wide policies and machine profiles, from tiny runners to GPU workstations",

@@ -2,6 +2,7 @@ import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 import Navbar from '@/components/navbar';
 import Footer from '@/components/footer';
 import ParallaxBackground from '@/components/parallax-background';
+import { emphasis } from '@/components/emphasis';
 import { Badge } from '@/components/ui/badge';
 import { type Metadata } from 'next';
 import { getSEOAlternates, localeTags, siteMetadata, type SiteLocale } from '@/lib/site-metadata';
@@ -118,7 +119,7 @@ export default async function AboutPage({ params: { locale } }: Props) {
             </Badge>
             <h2 className="mb-6 text-3xl font-bold text-white md:text-4xl">{t('problem.title')}</h2>
             <p className="mb-10 border-l-2 border-[#FF7600] pl-4 text-lg italic text-gray-400">
-              {t('problem.intro')}
+              {t.rich('problem.intro', emphasis)}
             </p>
           </Reveal>
           <Stagger className="space-y-6" stagger={0.15}>
@@ -133,8 +134,8 @@ export default async function AboutPage({ params: { locale } }: Props) {
             </StaggerItem>
           </Stagger>
           <Reveal delay={0.1}>
-            <p className="mt-10 text-lg font-medium leading-relaxed text-gray-200">
-              {t('problem.truth')}
+            <p className="mt-10 text-lg leading-relaxed text-gray-200">
+              {t.rich('problem.truth', emphasis)}
             </p>
             <p className="mt-6 text-2xl font-bold text-white">{t('problem.solution')}</p>
           </Reveal>
@@ -195,7 +196,7 @@ export default async function AboutPage({ params: { locale } }: Props) {
             ))}
           </Stagger>
           <Reveal delay={0.15}>
-            <p className="mt-10 text-lg italic text-gray-400">{t('humans.note')}</p>
+            <p className="mt-10 text-lg italic text-gray-400">{t.rich('humans.note', emphasis)}</p>
           </Reveal>
         </div>
       </section>
@@ -215,7 +216,9 @@ export default async function AboutPage({ params: { locale } }: Props) {
               </Reveal>
               <Stagger className="space-y-5" stagger={0.15}>
                 <StaggerItem>
-                  <p className="text-lg leading-relaxed text-gray-300">{t('agents.paragraph1')}</p>
+                  <p className="text-lg leading-relaxed text-gray-300">
+                    {t.rich('agents.paragraph1', emphasis)}
+                  </p>
                 </StaggerItem>
                 <StaggerItem>
                   <p className="text-lg leading-relaxed text-gray-300">{t('agents.paragraph2')}</p>
@@ -343,7 +346,9 @@ export default async function AboutPage({ params: { locale } }: Props) {
               {t('vision.badge')}
             </Badge>
             <h2 className="mb-6 text-3xl font-bold text-white md:text-4xl">{t('vision.title')}</h2>
-            <p className="mb-10 text-lg leading-relaxed text-gray-300">{t('vision.intro')}</p>
+            <p className="mb-10 text-lg leading-relaxed text-gray-300">
+              {t.rich('vision.intro', emphasis)}
+            </p>
           </Reveal>
           <Stagger className="grid grid-cols-1 gap-4 sm:grid-cols-2" stagger={0.1}>
             {t.raw('vision.future').map((point: string, i: number) => (

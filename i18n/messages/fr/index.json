@@ -140,11 +140,11 @@
       "ctaPrimary": "Allumer un bureau",
       "ctaSecondary": "Voyez-le copiloter",
       "endorsement": "by Cyqle",
-      "creditsNote": "Fonctionne avec des crédits IA prépayés. Quand ils sont épuisés, les exécutions s'arrêtent — vous n'êtes jamais facturé a posteriori."
+      "creditsNote": "Fonctionne avec des crédits IA prépayés. Quand ils sont épuisés, les exécutions s'arrêtent — vous n'êtes <em>jamais</em> facturé a posteriori."
     },
     "demo": {
       "title": "Regardez-le travailler. Prenez le volant.",
-      "caption": "Un scénario que nous voyons tous les jours : Factor travaille, tombe sur une authentification qui ne lui revient pas, et demande. Vous intervenez avec votre propre curseur, puis lui rendez la main. Même bureau, sans cérémonie.",
+      "caption": "Un scénario que nous voyons tous les jours : Factor travaille, tombe sur une authentification qui ne lui revient pas, et <em>demande</em>. Vous intervenez avec votre propre curseur, puis lui rendez la main. Même bureau, sans cérémonie.",
       "labels": {
         "agent": "Factor",
         "human": "vous",
@@ -205,7 +205,7 @@
     },
     "oversight": {
       "title": "La supervision humaine, dès la conception",
-      "description": "Factor est conçu pour la délégation supervisée : visibilité en direct de chaque action, reprise en main à tout moment et enregistrements de session rejouables — le schéma de travail derrière les exigences modernes de supervision humaine, y compris le règlement européen sur l'IA. Vous restez l'autorité sur votre machine.",
+      "description": "Factor est conçu pour la délégation supervisée : visibilité en direct de chaque action, reprise en main à tout moment et enregistrements de session rejouables — le schéma de travail derrière les exigences modernes de supervision humaine, y compris le règlement européen sur l'IA. <em>Vous</em> restez l'autorité sur votre machine.",
       "byoNote": "Cyqle est aussi un sandbox pour vos propres agents — amenez-les quand vous voulez et combinez-les avec Factor."
     },
     "faq": {
@@ -246,7 +246,7 @@
     "hero": {
       "eyebrowAds": "Un sandbox pour vos agents IA",
       "title": "Un <box>ordinateur</box> rien que pour votre agent",
-      "subtitle": "Un bureau dans le cloud où Claude Code, Codex, OpenClaw ou Hermes travaille loin de votre portable. Regardez-le en direct et prenez la main quand il bloque sur une connexion.",
+      "subtitle": "Un bureau dans le cloud où Claude Code, Codex, OpenClaw ou Hermes travaille loin de votre portable. <em>Regardez-le en direct</em> et <em>prenez la main</em> quand il bloque sur une connexion.",
       "ctaPrimary": "Connectez votre agent gratuitement",
       "ctaSecondary": "Voir l'API",
       "note": "Formule gratuite : {hours} heures par mois. Sans carte bancaire."
@@ -287,7 +287,7 @@
     },
     "compare": {
       "title": "Votre agent a besoin d'un ordinateur. Ne lui donnez pas le vôtre.",
-      "intro": "Tôt ou tard, il fera une erreur ou restera bloqué à une connexion. La gravité dépend de l'endroit où il tourne.",
+      "intro": "Tôt ou tard, il fera une erreur ou restera bloqué à une connexion. La <em>gravité</em> dépend de <em>l'endroit</em> où il tourne.",
       "places": {
         "laptop": {
           "name": "Votre portable",
@@ -329,7 +329,7 @@
     "collab": {
       "eyebrow": "À plusieurs",
       "title": "Partagez le bureau, pas votre écran",
-      "intro": "Envoyez un lien et d'autres personnes rejoignent le bureau que vous utilisez avec votre agent. Chacune a son propre curseur : personne n'attend la souris.",
+      "intro": "Envoyez un lien et d'autres personnes rejoignent le bureau que vous utilisez avec votre agent. Chacune a <em>son propre curseur</em> : personne n'attend la souris.",
       "items": [
         {
           "label": "un lien",
@@ -360,7 +360,7 @@
     "api": {
       "eyebrow": "API REST",
       "title": "Ou pilotez-le depuis votre propre code",
-      "description": "Chaque bureau est un endpoint d'API. Votre agent lit l'écran, déplace son propre curseur, tape du texte et exécute des commandes shell. Votre code décide quand cloner un bureau, et quand le mettre en pause ou le fermer.",
+      "description": "Chaque bureau est un endpoint d'API. Votre agent lit l'écran, déplace son propre curseur, tape du texte et exécute des commandes shell. Votre code décide <em>quand</em> cloner un bureau, et <em>quand</em> le mettre en pause ou le fermer.",
       "codeLabel": "agent-run.sh",
       "comments": {
         "boot": "Démarrer une copie propre de votre snapshot",
@@ -532,11 +532,11 @@
     "problem": {
       "badge": "Le problème",
       "title": "Chaque outil de collaboration est un pis-aller",
-      "intro": "« Vous voyez mon écran ? » n'est pas de la collaboration. C'est de la narration.",
+      "intro": "« Vous voyez mon écran ? » n'est pas de la collaboration. C'est de la <em>narration</em>.",
       "scenario1": "Vous l'avez vécu. Une personne pilote, quatre décrivent où cliquer. Les fichiers sont exportés, envoyés par e-mail, réimportés. Le contrôle se « demande ».",
       "scenario2": "Les développeurs sont les plus mal lotis : des environnements qui dérivent jusqu'à ce que « ça marche sur ma machine » devienne un haussement d'épaules, des bugs qui n'existent que dans la CI, des après-midi entières à reconstruire une configuration qui marchait la semaine dernière.",
       "scenario3": "Et il n'y a pas que les ingénieurs. Les agents de support décrivent des correctifs qu'ils pourraient simplement appliquer. Les équipes administratives se passent un tableur pendant l'appel comme un bâton de parole.",
-      "truth": "Ces problèmes semblent différents. C'est le même : chaque ordinateur que vous avez utilisé a été conçu pour un seul utilisateur, et tout ce qui est construit par-dessus hérite de ce postulat.",
+      "truth": "Ces problèmes semblent différents. C'est <em>le même</em> : chaque ordinateur que vous avez utilisé a été conçu pour un seul utilisateur, et tout ce qui est construit par-dessus hérite de ce postulat.",
       "solution": "Alors nous avons brisé le postulat."
     },
     "story": {
@@ -559,12 +559,12 @@
         "Mettez une session en pause et la facturation s'arrête ; reprenez exactement où vous en étiez",
         "Enregistrez des sessions et rejouez-les pour des revues, des audits ou de la formation"
       ],
-      "note": "La collaboration est incluse dans toutes les formules, y compris la gratuite. Ce n'est pas une option premium. C'est le principe même."
+      "note": "La collaboration est incluse dans toutes les formules, y compris la gratuite. Ce n'est pas une option premium. C'est <em>le principe même</em>."
     },
     "agents": {
       "badge": "Pour les agents IA",
       "title": "Il s'avère que les agents avaient besoin de la même chose",
-      "paragraph1": "Un agent coincé dans une fenêtre de chat ne peut que parler du travail. Donnez-lui un ordinateur et il peut le faire : ouvrir des applications, lancer des commandes, naviguer, gérer des fichiers.",
+      "paragraph1": "Un agent coincé dans une fenêtre de chat ne peut que <em>parler</em> du travail. Donnez-lui un ordinateur et il peut le <em>faire</em> : ouvrir des applications, lancer des commandes, naviguer, gérer des fichiers.",
       "paragraph2": "Sur Cyqle, chaque agent dispose d'un vrai bureau. Démarrez une machine propre par exécution. Configurez une fois, prenez un snapshot et clonez-le pour des exécutions parallèles. Intégrez des bureaux préchauffés dans vos pipelines de CI. Détruisez tout quand le travail est terminé.",
       "paragraph3": "Et comme le bureau est multi-utilisateur, l'agent n'est qu'un utilisateur parmi d'autres sur la machine. Vous regardez son curseur bouger en temps réel. S'il bloque, vous prenez votre propre curseur et reprenez la main — même session, sans cérémonie.",
       "proof": "Factor, notre agent intégré, fonctionne ainsi, et vous pouvez aussi amener vos propres agents.",
@@ -619,7 +619,7 @@
     "vision": {
       "badge": "Notre cap",
       "title": "Travailler à plusieurs ne devrait pas être une fonctionnalité",
-      "intro": "Tous les bureaux des quarante dernières années ont supposé un utilisateur unique. Nous pensons que les prochains en supposent plusieurs — des machines que les humains comme les agents partagent, invoquent et jettent aussi facilement qu'un onglet de navigateur. Nous construisons dans cette direction :",
+      "intro": "Tous les bureaux des quarante dernières années ont supposé <em>un</em> utilisateur unique. Nous pensons que les prochains en supposent <em>plusieurs</em> — des machines que les humains comme les agents partagent, invoquent et jettent aussi facilement qu'un onglet de navigateur. Nous construisons dans cette direction :",
       "future": [
         "Démarrer une session depuis votre éditeur ou directement depuis une pull request",
         "Des politiques d'organisation et des profils de machine, du petit runner à la station GPU",
